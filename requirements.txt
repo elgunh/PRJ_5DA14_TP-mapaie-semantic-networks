@@ -1,0 +1,29 @@
+# Concept-Centered Semantic Network Analysis
+# Dependencies for PRJ_5DA14_TP
+
+# NLP Processing
+spacy>=3.0.0
+
+# Network Analysis
+networkx>=2.6.0
+
+# Data Processing
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Progress bars
+tqdm>=4.62.0
+
+# PDF parsing (for text extraction if needed)
+PyPDF2>=2.0.0
+
+# HTML parsing
+beautifulsoup4>=4.9.0
+
+# File type detection
+python-magic-bin>=0.4.14;sys_platform=='win32'
+python-magic>=0.4.24;sys_platform!='win32'
+

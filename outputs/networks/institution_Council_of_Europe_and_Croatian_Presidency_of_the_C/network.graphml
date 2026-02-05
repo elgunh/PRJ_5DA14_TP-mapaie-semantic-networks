@@ -1,0 +1,325 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="digital(a)" />
+    <node id="part(n)" />
+    <node id="development(n)" />
+    <node id="science(n)" />
+    <node id="art(n)" />
+    <node id="imaginary(a)" />
+    <node id="work(n)" />
+    <node id="mythology(n)" />
+    <node id="fiction(n)" />
+    <node id="last(a)" />
+    <node id="field(n)" />
+    <node id="early(a)" />
+    <node id="middle(a)" />
+    <node id="age(n)" />
+    <node id="elaborate(v)" />
+    <node id="programmable(a)" />
+    <node id="humanoid(a)" />
+    <node id="automata(n)" />
+    <node id="islamic(a)" />
+    <node id="time(n)" />
+    <node id="genius(n)" />
+    <node id="human(a)" />
+    <node id="infinite(n)" />
+    <node id="innate(n)" />
+    <node id="inventiveness(n)" />
+    <node id="creativity(n)" />
+    <node id="power(n)" />
+    <node id="self(n)" />
+    <node id="manifest(a)" />
+    <node id="right(n)" />
+    <node id="citizen(n)" />
+    <node id="production(n)" />
+    <node id="cultural(a)" />
+    <node id="increase(v)" />
+    <node id="basic(a)" />
+    <node id="combination(n)" />
+    <node id="education(n)" />
+    <node id="internet(n)" />
+    <node id="-centred(a)" />
+    <node id="life(n)" />
+    <node id="new(a)" />
+    <node id="practice(n)" />
+    <node id="interaction(n)" />
+    <node id="much(a)" />
+    <node id="contemporary(a)" />
+    <node id="critical(a)" />
+    <node id="medium(n)" />
+    <node id="aim(v)" />
+    <node id="speculative(a)" />
+    <node id="scenario(n)" />
+    <node id="business(n)" />
+    <node id="social(a)" />
+    <node id="interest(n)" />
+    <node id="derive(v)" />
+    <node id="sub(n)" />
+    <node id="-system(n)" />
+    <node id="influence(v)" />
+    <node id="relation(n)" />
+    <node id="alternative(a)" />
+    <node id="model(n)" />
+    <node id="datum(n)" />
+    <node id="process(n)" />
+    <node id="need(n)" />
+    <node id="genuine(a)" />
+    <node id="approach(n)" />
+    <node id="big(a)" />
+    <node id="avoid(v)" />
+    <node id="pitfall(n)" />
+    <node id="surveillance(n)" />
+    <node id="capitalism(n)" />
+    <node id="total(a)" />
+    <node id="government(n)" />
+    <node id="control(n)" />
+    <node id="rec(2018(n)" />
+    <node id="culture(n)" />
+    <node id="contribution(n)" />
+    <node id="strengthen(v)" />
+    <node id="emancipatory(n)" />
+    <node id="inspire(v)" />
+    <node id="policy(n)" />
+    <node id="maker(n)" />
+    <node id="practitioner(n)" />
+    <edge source="digital(a)" target="part(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="development(n)" target="science(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="imaginary(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="work(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="mythology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="fiction(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="last(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="field(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="art(n)" target="combination(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="education(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="human(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="much(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="contemporary(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="practice(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="critical(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="art(n)" target="medium(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="art(n)" target="aim(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="speculative(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="art(n)" target="scenario(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mythology(n)" target="early(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="early(a)" target="middle(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="early(a)" target="age(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="early(a)" target="elaborate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="early(a)" target="programmable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="early(a)" target="humanoid(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="early(a)" target="automata(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="early(a)" target="islamic(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="early(a)" target="time(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="genius(n)" target="human(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="infinite(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="innate(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="inventiveness(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="creativity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="power(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="self(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="manifest(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="right(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="cultural(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="increase(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="basic(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="internet(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="practice(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="interaction(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="power(n)" target="social(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="citizen(n)" target="production(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="citizen(n)" target="-centred(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="production(n)" target="cultural(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="combination(n)" target="education(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="internet(n)" target="rec(2018(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="internet(n)" target="culture(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="internet(n)" target="contribution(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="internet(n)" target="strengthen(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="internet(n)" target="emancipatory(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="internet(n)" target="inspire(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="internet(n)" target="policy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="internet(n)" target="maker(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="internet(n)" target="practitioner(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="life(n)" target="new(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="critical(a)" target="medium(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="business(n)" target="social(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="interest(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="derive(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="sub(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="-system(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="influence(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="relation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="alternative(a)" target="model(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="process(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="need(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="genuine(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="approach(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="big(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="avoid(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="pitfall(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="surveillance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="capitalism(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="total(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="government(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="control(n)">
+      <data key="d0">2</data>
+    </edge>
+  </graph>
+</graphml>

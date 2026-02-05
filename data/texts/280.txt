@@ -1,0 +1,1060 @@
+European Parliament
+2014-2019
+TEXTS ADOPTED
+P8_TA(2019)0081
+A comprehensive European industrial policy on artificial intelligence and 
+robotics 
+European Parliament resolution of 12 February 2019 on a comprehensive European 
+industrial policy on artificial intelligence and robotics (2018/2088(INI))
+The European Parliament,
+– having regard to its resolution of 16 February 2017 with recommendations to the 
+Commission on Civil Law Rules on Robotics1,
+– having regard to its resolution of 1 June 2017 on digitising European industry2,
+– having regard to its resolution of 12 September 2018 on autonomous weapon systems3,
+– having regard to its resolution of 11 September 2018 on language equality in the digital 
+age4,
+– having regard to the Commission proposal of 6 June 2018 establishing the Digital 
+Europe programme for the period 2021-2027 (COM(2018)0434),
+– having regard to Council Regulation (EU) 2018/1488 of 28 September 2018 
+establishing the European High Performance Computing Joint Undertaking5,
+– having regard to Rule 52 of its Rules of Procedure,
+– having regard to the report of the Committee on Industry, Research and Energy and the 
+opinions of the Committee on the Internal Market and Consumer Protection, the 
+Committee on Legal Affairs, the Committee on Civil Liberties, Justice and Home 
+Affairs and the Committee on the Environment, Public Health and Food Safety (A8-
+0019/2019),
+A. whereas transparent, ethics-embedded artificial intelligence (AI) and robotics have the 
+1 OJ C 252, 18.7.2018, p. 239.
+2 OJ C 307, 30.8.2018, p. 163.
+3 Texts adopted, P8_TA(2018)0341.
+4 Texts adopted, P8_TA(2018)0332.
+5 OJ L 252, 8.10.2018, p. 1.
+potential to enrich our lives and further our capabilities, for both individuals and the 
+common good;
+B. whereas developments in AI are unfolding at a fast pace, and whereas AI has already 
+played a part in our daily lives for a number of years; whereas AI and robotics are 
+boosting innovation, leading to new business models and playing a key role in 
+transforming our societies and digitalising our economies in many sectors, such as 
+industry, healthcare, construction and transport; 
+C. whereas the increasing integration of robotics in human systems requires strong policy 
+guidance on how to maximise the benefits and minimise the risks for society and ensure 
+a safe, equitable development of artificial intelligence; 
+D. whereas artificial intelligence is one of the strategic technologies for the 21st century 
+both globally and in Europe, bringing positive change for the European economy, 
+enabling innovation, productivity, competitiveness and wellbeing;
+E. whereas around a quarter of all industrial robots and half of all professional service 
+robots in the world are produced by European companies, and whereas the EU therefore 
+already has important assets on which it should base its European industrial policy; 
+F. whereas AI and robotics have the potential to reshape multiple industries and lead to 
+greater efficiencies in production as well as making European industry and SMEs more 
+competitive globally; whereas the availability of large-scale datasets and testing and 
+experimentation facilities are of major importance for the development of artificial 
+intelligence;
+G. whereas a common approach will facilitate the development of AI technologies for the 
+benefit of society, while also addressing the challenges presented by these technologies 
+in order to foster innovation, enhance the quality of AI-enabled products and services, 
+improve consumer experience and trust in AI technologies and robotics, and avoid 
+fragmentation of the internal market; 
+H. whereas computing performance must be maintained at a leading level in the Union, 
+which should provide opportunities for the EU supply industry and increase its 
+effectiveness in turning technological developments into demand-oriented, application-
+driven products and services, leading to their uptake in large-scale and emerging 
+applications underpinned by artificial intelligence;
+I. whereas a coordinated approach at European level is urgently needed for the EU to be 
+able to compete with the massive investments made by third countries, especially the 
+US and China;
+J. whereas on 25 April 20181 the Commission committed to proposing a European 
+approach to artificial intelligence by developing draft AI guidelines in cooperation with 
+stakeholders within the AI alliance, a group of artificial intelligence experts, in order to 
+boost AI-powered applications and businesses in Europe;
+K. whereas existing rules and processes ought to be reviewed, and if necessary modified, to 
+account for artificial intelligence and robotics;
+1 COM(2018)0237.
+L. whereas the European framework for AI must be developed with full respect for the 
+rights enshrined in the Charter of Fundamental Rights, and in particular with respect to 
+the principles of data protection, privacy and security;
+M. whereas developments in artificial intelligence can and should be designed in such a 
+way that they preserve the dignity, autonomy and self-determination of the individual;
+N. whereas in its resolution of 16 February 2017 with recommendations to the Commission 
+on Civil Law Rules on Robotics, Parliament called on the Commission to propose a 
+coherent legal framework regarding the development of robotics, including autonomous 
+systems and smart autonomous robots;
+O. whereas the development of AI and robotics needs to include society as a whole; 
+whereas, however, in 2017, rural areas remained largely excluded from the benefits of 
+AI, as 8 % of homes were not covered by any fixed network, and 53 % were not 
+covered by any ‘next-generation access’ technology (VDSL, Cable Docsis 3.0 or 
+FTTP); 
+P. whereas development of AI-enabled services and products requires connectivity, free 
+flow of data and accessibility of data within the EU; whereas use of advanced data 
+mining techniques in products and services may help to increase the quality of 
+decision‐making, and hence consumer choice, and improve business performance; 
+Q. whereas technological developments in smart products and services can benefit the 
+knowledge economy, which is based on the quantity, quality and accessibility of 
+information available, and can thus lead to better adaptation to consumer needs;
+R. whereas cybersecurity is vital for ensuring that data is not maliciously corrupted or 
+misused to make AI function in a way that is detrimental to citizens or companies, 
+which would undermine industry and consumer trust in AI; whereas developments in AI 
+increase reliance on these systems for actions and decisions, which in turn necessitates 
+high standards of cyber resilience in the EU to protect against cybersecurity breaches 
+and failures;
+S. whereas the trend towards automation requires that those involved in the development 
+and commercialisation of artificial intelligence applications build in security and ethics 
+at the outset, thereby recognising that they must be prepared to accept legal liability for 
+the quality of the technology they produce;
+T. whereas the building of a trusted ecosystem for the development of AI technology 
+should be based on data policy architecture; whereas this implies the creation of smooth 
+and simplified data collection and management programmes for educational research 
+purposes to enable the development of AI in many domains: medical, financial, 
+biological, energy, industrial, chemical or public sector; whereas a data-driven AI 
+ecosystem could comprise pan-European initiatives launched on open standards and 
+based on mutual recognition of certificates and transparent rules of interoperability;
+U. whereas the use of AI alone does not ensure truth or fairness, as bias can emerge in how 
+the data is collected and how the algorithm is written and can stem from bias present in 
+society; whereas data quality, together with algorithmic design and constant re-
+evaluation processes, should prevent bias;
+V. whereas AI and robotics should be developed and deployed in a human-centred 
+approach with the aim of supporting humans at work and at home; whereas AI can also 
+be used to avoid people having to do dangerous jobs;
+W. whereas further development and increased use of automated and algorithmic decision-
+making undoubtedly has an impact on the choices that an individual (such as a 
+businessperson or an internet user) and an administrative, judicial or other public 
+authority make in reaching a final decision of a consumer, business or authoritative 
+nature; whereas safeguards and the possibility of human control and verification need to 
+be built in to the process of automated and algorithmic decision-making;
+X. whereas machine learning also raises challenges in terms of ensuring non-
+discrimination, due process, transparency and understandability in decision-making 
+processes;
+Y. whereas AI constitutes a significant tool for addressing global societal challenges, and 
+whereas the Member States should, therefore, through their public policy, promote 
+investment, make funds available for R&D and address barriers in the development and 
+adoption of AI;
+Z. whereas commercial artificial intelligence platforms have moved from testing to real 
+applications in health, the environment, energy and transport; whereas machine-learning 
+techniques are at the heart of all main web platforms and big data applications;
+AA. whereas Europe’s researchers and companies are involved in a wide variety of 
+blockchain topics, ranging from the supply chain, government services, finance, internet 
+of things (IoT), healthcare, media, smart cities, energy and transport; whereas Europe is 
+a strong player in important blockchain-related fields such as AI; whereas blockchain 
+can play an important role in enhancing European innovation;
+AB. whereas cybersecurity technologies such as digital identities, cryptography or intrusion 
+detection, and their application in areas such as finance, industry 4.0, energy, 
+transportation, healthcare and e-government, are essential to safeguard security and trust 
+in online activity and transactions by citizens, public administrations and companies 
+alike;
+AC. whereas text and data mining serves as a foundation for AI and machine learning 
+applications, and are vital for SMEs and start-ups because they allow them to access 
+large quantities of data to train AI algorithms;
+AD. whereas AI could prove to be very energy intensive; whereas, in light of this, it is 
+important that the use of AI advances in keeping with the EU’s existing energy 
+efficiency and circular economy targets;
+AE. whereas AI should fully support all European languages to provide all Europeans with 
+equal opportunities to benefit from modern AI developments within the multilingual 
+European information society;
+AF. whereas, in industry and services associated with high technology, AI is key to turning 
+Europe into a ‘start-up continent’ by exploiting the latest technologies to generate 
+growth in Europe, in particular in the areas of health technology, healthcare services and 
+programmes, drug discovery, robotic and robot-assisted surgery, treatment of chronic 
+diseases, and medical imaging and records, as well as securing a sustainable 
+environment and safe food production; whereas Europe is currently lagging behind 
+North America and Asia in terms of research and patents in the field of artificial 
+intelligence; 
+AG. whereas the development of AI technologies may help to improve the lives of people 
+with chronic illnesses and disabilities and address social challenges such as our ageing 
+population by making health technology more precise and effective in providing 
+healthcare; 
+AH. whereas there is a broad catalogue of possible applications of AI and robotics in 
+medical care, such as managing medical records and data, performing repetitive jobs 
+(analysing tests, X-rays, CT scans, data entry), treatment design, digital consultation 
+(such as medical consultation based on personal medical history and common medical 
+knowledge), virtual nurses, medication management, drug creation, precision medicine 
+(as genetics and genomics look for mutations and links to disease from the information 
+in DNA), health monitoring and healthcare system analysis, among other applications; 
+AI. whereas accessibility does not mean the same services and appliances for all; whereas 
+the accessibility of AI and robotics is based on inclusive planning and design; whereas 
+the user’s needs, wishes and experiences need to be the starting point of the design; 
+AJ. whereas there are strong ethical, psychological and legal concerns about the autonomy 
+of robots, their obvious lack of human empathy and their impact on the doctor-patient 
+relationship, which have not yet been properly addressed at EU level, in particular as 
+regards the protection of patients’ personal data, liability, and the new economic and 
+employment relationships that will be brought about; whereas ‘autonomy’ as such can 
+only by fully attributed to human beings; whereas there is a need for a robust legal and 
+ethical framework for artificial intelligence; 
+AK. whereas the introduction of artificial intelligence in the area of health in particular must 
+always be based on the ‘man operates machine’ principle of responsibility; 
+1. A society supported by artificial intelligence and robotics
+1.1. Labour in the era of artificial intelligence and robotics 
+1. Stresses that automation combined with artificial intelligence will increase productivity 
+and therefore increase output; notes that, as in previous technological revolutions, some 
+jobs will be replaced but new jobs will also be created transforming lives and work 
+practices; stresses that increased use of robotics and AI should also reduce human 
+exposure to harmful and hazardous conditions and should also help to create more 
+quality and decent jobs and improve productivity;
+2. Urges Member States to focus on retraining workers in the industries most affected by 
+the automation of tasks; stresses that new education programmes should focus on 
+developing the skills of workers so that they can seize job opportunities within the new 
+jobs created by AI; encourages the development of digital literacy programmes in 
+schools, the development of apprenticeships and vocational training priorities to help 
+workers adapt to technological changes;
+3. Recommends that Member States, alongside private sector actors, identify the risks and 
+develop strategies to ensure that relevant retraining and reskilling programmes are 
+developed; underlines that companies themselves must invest in the training and 
+reskilling of their existing workforce in order to meet their needs;
+4. Stresses that the development of robotics in the EU will have a strong impact on 
+industrial relations; believes that this impact should be addressed in a balanced manner 
+so as to promote reindustrialisation and allow workers to also enjoy the productivity 
+gains;
+5. Notes that in the current industrial landscape there is a delicate balance between the 
+owners and the workers; considers that advances in implementing AI in industry should 
+be made with broad consultation of social partners, as the potential shift in the number 
+of people working in the industry requires proactive policies to help workers adapt to 
+the new demands and to ensure that the gains are broadly shared; notes that this requires 
+re-thinking and re-designing labour market policies, social security schemes and 
+taxation;
+6. Urges the Member States to address barriers to entry in the labour force such as 
+excessive qualifications;
+7. Believes that digital literacy is one of the most important factors for future AI 
+development and urges the Commission and the Member States to develop and pursue 
+digital skills training and retraining strategies; notes that digital literacy can support 
+wide and inclusive participation in data economy solutions and facilitate 
+communication and cooperation with all stakeholders;
+8. Notes that, as citizens of all ages will be impacted, education curricula must be adapted, 
+including through the establishment of new learning paths and the use of new delivery 
+technologies; stresses that education aspects should be properly addressed; considers in 
+particular the need for digital skills, including coding, to be included in teaching and 
+training from the early school years to life-long learning;
+1.2. Malicious use of artificial intelligence and fundamental rights 
+9. Highlights the fact that malicious or negligent use of AI could threaten digital security 
+and physical and public safety, as it could be used to conduct large-scale, finely targeted 
+and highly efficient attacks on information society services and connected machinery, 
+as well as disinformation campaigns, and generally diminish the right of individuals to 
+self-determination; stresses that the malicious or negligent use of AI might also pose a 
+risk to democracy and fundamental rights;
+10. Calls on the Commission to propose a framework that penalises perception 
+manipulation practices when personalised content or news feeds lead to negative 
+feelings and distortion of the perception of reality that might lead to negative 
+consequences (for example, election outcomes, or distorted perceptions on social 
+matters such as migration);
+11. Stresses the importance of recognising, identifying and monitoring disruptive 
+developments in and around the development of AI; encourages research into AI to also 
+focus on the detection of accidentally or maliciously corrupted AI and robotics; 
+12. Urges the Commission to take note of the social challenges arising from practices 
+resulting from the ranking of citizens; stresses that citizens should not be subjected to 
+discrimination on the basis of their ranking and that they should be entitled to ‘another 
+chance’;
+13. Expresses great concern about the employment of AI applications, including facial and 
+voice recognition, in ‘emotional surveillance’ programmes, i.e. monitoring the mental 
+conditions of workers and citizens in order to increase productivity and preserve social 
+stability, sometimes coupled with ‘social credit’ systems, as already seen in China, for 
+instance; stresses that such programmes are inherently at odds with European values 
+and norms protecting the rights and freedoms of individuals;
+2. The technological path towards artificial intelligence and robotics
+2.1. Research and development
+14. Recalls the fact that Europe has a world-leading AI research community, which 
+accounts for 32 % of AI research institutions worldwide; 
+15. Welcomes the Commission’s proposal on the digital Europe programme and the budget 
+of EUR 2,5 billion pledged to artificial intelligence as well as increased funding under 
+the Horizon 2020 programme; understands the importance of EU funding 
+complementing Member State and industry research budgets for AI and the need for 
+collaboration between public, private and EU research programmes;
+16. Supports the operational objectives of the Digital Europe Programme to build up and 
+strengthen core artificial intelligence capacities in the Union, to make them accessible to 
+all businesses and public administrations and to reinforce and network existing artificial 
+intelligence testing and experimentation facilities in Member States;
+17. Encourages Member States to develop multi-stakeholder partnerships across industry 
+and research institutes as well as joint AI centres of excellence;
+18. Stresses that AI research should invest not only in AI technology and innovation 
+developments but also in AI-related social, ethical and liability areas; believes that any 
+AI model deployed should have ethics by design;
+19. Stresses that, while encouraging progress for the benefit of society and the environment, 
+AI research and other related activities should be conducted in accordance with the 
+precautionary principle and fundamental rights; stresses that everyone involved in the 
+development, implementation, dissemination and use of AI should consider and respect 
+human dignity and the self-determination and wellbeing – both physical and 
+psychological – of the individual and society at large, anticipate potential safety impacts 
+and take due precautions proportionate to the level of protection, including the prompt 
+disclosure of factors that might endanger the public or the environment;
+20. Stresses that a competitive research environment is also key to developing artificial 
+intelligence; underlines the importance of supporting excellent research, including 
+fundamental science and high-risk high-reward projects, and of fostering a European 
+research area with attractive conditions for funding, mobility and access to 
+infrastructure and technology across the Union, based on the principle of openness 
+towards third countries and expertise from outside the Union, provided that it does not 
+undermine EU cyber security;
+21. Underlines the fact that EU researchers continue to earn significantly less than their 
+counterparts in the US and China, which is known to be the primary reason for them to 
+leave Europe; calls on the Commission and the Member States to focus on attracting top 
+talent to European companies, and on the Member States to create attractive conditions;
+22. Stresses that Europe must dedicate the new FET1 flagship to artificial intelligence, with 
+a particular emphasis on a human-centric approach and language technologies;
+23. Believes that artificial intelligence, machine learning and exponential leaps in data 
+availability and cloud computing fuel research initiatives aimed at understanding 
+biology at molecular and cellular level, guiding the development of medical treatments 
+and analysing data streams to detect health threats, predicting disease outbreaks and 
+counselling patients; notes that data mining and data-navigation techniques can be used 
+to identify care gaps, risks, trends and patterns;
+24. Highlights that, where risks arise as an unavoidable and integral element of AI research, 
+robust risk assessment and management protocols should be developed and complied 
+with, taking into account that the risk of harm should be no greater than that 
+encountered in ordinary life, (i.e. people should not be exposed to risks greater than or 
+additional to those to which they are exposed in their normal lifestyles);
+2.2. Investments
+25. Notes the importance of greater investment in this field in order to remain competitive; 
+recognises that while most of the investment and innovation in this area comes from 
+private sector ventures, Member States and the Commission should also be encouraged 
+to continue investing in research in this sector and outline their development priorities; 
+welcomes the InvestEU proposal and other public-private partnerships that will foster 
+private funding; considers that the coordination of private- and public-sector investment 
+should be encouraged to ensure that development is focused;
+26. Stresses that investments in AI, which can be characterised by significant uncertainty, 
+should be complemented by EU funding for example from the European Investment 
+Bank (EIB) or the European Investment Fund (EIF), or through InvestEU and the 
+European Fund for Strategic Investments (EFSI), schemes which can help with regard 
+to risk sharing;
+27. Urges the Commission to not allow EU funding for weaponised AI; urges the 
+Commission to exclude from EU funding companies that are researching and 
+developing artificial consciousness;
+28. Recommends that the Commission ensure that the intellectual property of research 
+conducted with EU funding remains in the EU and in European universities;
+2.3. Innovation, societal acceptance and responsibility
+29. Notes that all major technological advancements required a transition period, one where 
+the majority of society needed to gain a deeper understanding of the technology and 
+integrate it into their daily life;
+1 Future and Emerging Technologies.
+30. Notes that the future of this technology is contingent on societal acceptance and that 
+greater emphasis must be placed on adequately communicating its benefits to ensure 
+greater understanding of the technology and its applications; also notes that if society is 
+not informed about AI technology, there will be less drive for innovation in this sector;
+31. Considers that public acceptance relies on how the public is informed about the 
+opportunities, challenges and developments of artificial intelligence; recommends that 
+the Member States and the Commission facilitate access to credible information 
+addressing the main concerns about AI and robotics such as privacy, safety and 
+transparency in decision-making;
+32. Welcomes the use of regulatory sandboxes to introduce, in cooperation with regulators, 
+innovative new ideas, allowing safeguards to be built into the technology from the start, 
+thus facilitating and encouraging its market entry; highlights the need to introduce AI-
+specific regulatory sandboxes to test the safe and effective use of AI technologies in a 
+real-world environment;
+33. Notes that for greater societal acceptance of artificial intelligence, there must be 
+assurances that the systems being used are safe and secure;
+34. Notes that Artificial intelligence and language technology can provide important 
+applications to foster Europe’s unity in its diversity: automated translation, 
+conversational agents and personal assistants, spoken-language interfaces for robots and 
+the internet of things, smart analytics, automated identification of online propaganda, 
+fake news, hate speech;
+2.4. Supporting conditions: connectivity, data accessibility and high-performance 
+computing, and cloud infrastructure
+35. Stresses that the integration of robotics and AI technology within the economy and 
+society require digital infrastructure that provides ubiquitous connectivity;
+36. Stresses that connectivity is a precondition for Europe to become part of the gigabit 
+society and that AI is a clear example of the exponential growth of a demand for high-
+quality, fast, secure and pervasive connectivity; believes that the Union and the Member 
+States should continue to foster measures to stimulate investment in and take-up of very 
+high capacity networks in the EU;
+37. Underlines that a rapid, safe and secure development of 5G is essential to guarantee that 
+the Union can reap the full benefits of AI and protect against cyber security threats, 
+making it possible to renew and develop industries and services, which are the 
+backbone of the European economy, and to support the emergence of new services, 
+production and markets, which is essential in order to safeguard new jobs and a high 
+level of employment;
+38. Recalls that the availability of high quality and meaningful data is essential for real 
+competitiveness in the AI industry, and calls for public authorities to ensure ways of 
+producing, sharing and governing data by making public data a common good while 
+safeguarding privacy and sensitive data;
+39. Stresses the importance of the quality of data used in deep learning; notes that the use of 
+low-quality, outdated, incomplete or incorrect data may lead to poor predictions and in 
+turn discrimination and bias;
+40. Believes that the new set of rules governing the free flow of non-personal data in the 
+Union allows for more and more data to become available for data-driven innovation, 
+making it easier for SMEs and start-ups to develop innovative AI-enabled services and 
+to enter new markets, while allowing citizens and businesses to benefit from better 
+products and services;
+41. Notes that AI has the potential to increase efficiency, comfort and welfare in many 
+sectors, if the established industrial stakeholders cooperate with AI developers; notes, 
+furthermore, that a large volume of data that is not personal in nature is currently in the 
+possession of stakeholders and through partnerships could be used to increase their 
+efficiency; considers that, for that to become a reality, cooperation between the users 
+and the developers of AI is a prerequisite;
+42. Stresses the importance of interoperability and data accuracy in order to ensure a high 
+level of reliability and security standards in the new technologies;
+43. Believes that the success of AI applications, tailored to users across the EU, often 
+requires extensive knowledge of local markets, as well as access to and use of adequate 
+local data for the datasets training, system testing and validation, especially in sectors 
+related to natural language processing; asks the Member States to encourage the 
+availability of high-quality, interoperable and open public-sector and privately-held 
+data;
+44. Stresses the need to ensure the utmost consistency with the EU’s big data policy;
+45. Welcomes measures to facilitate and support the exchange and sharing of data across 
+borders;
+46. Notes that at present the sharing of data is well below its potential and that large 
+quantities of data are underutilised;
+47. Recognises that there is a reluctance to share data and underlines the need for action to 
+encourage it; notes that the lack of common standards also has a large role to play in the 
+ability to share data;
+48. Welcomes regulations such as the Free Flow of Data Regulation and the importance it 
+has in fields such as AI to allow for more effective and efficient processes;
+49. Recognises that greater market-based incentives need to be put in place to encourage 
+access to and the sharing of data; notes the risk that data openness poses to investing in 
+data in the first place;
+50. Calls for greater clarity on data ownership rules and the legal frameworks in place; 
+notes that regulatory uncertainty has led to over-cautious responses from industry;
+51. Highlights the significance of European initiatives on cloud computing and high-
+performance computing, which will further enhance the development of deep-learning 
+algorithms and the processing of big data; strongly believes that for these initiatives to 
+be successful and relevant to the development of AI, the infrastructure needs to be open 
+to both public and private entities based in the Union and elsewhere, and to be governed 
+by least-restrictive access criteria;
+52. Welcomes the establishment of the European High-Performance Computing Joint 
+Undertaking; underlines that supercomputing and data infrastructure are essential to 
+ensure competitive innovation ecosystem for the development of AI technologies and 
+applications;
+53. Highlights that cloud computing has a key role to play in driving the uptake of AI; 
+underlines that access to cloud services allows private companies, public institutions, 
+research and academic institutions, and users to develop and use AI in an efficient and 
+economically viable way;
+3. Industrial policy
+54. Recalls that while AI and robotics already have long-established industrial applications, 
+advancements in the field are expanding and providing wide and diverse applications in 
+all human activities; believes that any regulatory framework must include flexibility that 
+allows for innovation and free development of new technologies and uses for AI;
+55. Underlines that identifying the scope and applications for AI should be the result of a 
+design process led by needs and guided by principles that take into account the intended 
+result and the best path to achieve it, from an economic and social point of view; 
+believes that the existence of clear policies at all stages of development will lead to fit-
+for-purpose implementation and address the risks and downsides;
+56. Recommends the use and promotion of public-private partnerships to explore solutions 
+to key challenges such as building a data ecosystem and promoting the access, sharing 
+and flow of data while safeguarding people’s rights to privacy;
+57. Stresses that a significant challenge to the future of AI systems is the inconsistent 
+quality of software production technology, and underlines therefore the great need for 
+standardisation in the construction and use of AI systems;
+58. Notes the work being conducted globally and recognises the need to work proactively 
+with partners, especially at the OECD and G20, in shaping the direction this industry 
+moves in to ensure that the EU remains competitive and safeguards equal access among 
+nations, as well as sharing the benefits of AI development as widely as possible;
+59. Notes with concern that a number of non-European companies and entities from third 
+countries are increasingly employing AI-based predictive models to provide services 
+and extract the added value on EU markets, especially at local level, and to monitor and 
+possibly influence political sentiment, thus posing potential threats to the technological 
+sovereignty of EU citizens;
+60. Stresses that public support for AI should be focused on those strategic sectors in which 
+EU industry has the greatest opportunities to play a leading role at a global level and 
+which have added value in the general public interest;
+3.1. Priority sectors
+3.1.1.Public sector
+61. Highlights that there are a number of benefits to be gained from AI and robotics in the 
+public sector, and welcomes greater investment in research and development to ensure 
+that this thrives;
+62. Stresses that Member States should also invest in education and AI training 
+programmes in order to assist public sector employees in adopting the use of AI and 
+robotics; notes that there should also be information campaigns intended for the citizens 
+who will use public sector services provided by AI systems and robotics in order to 
+calm their fears over loss of control of their personal data and to establish trust;
+63. Stresses that public sector information represents an extraordinary source of data that 
+can contribute to rapid progress and create a new strategy to embrace new digital 
+technologies, especially artificial intelligence;
+64. Believes that public sector adoption of trustworthy artificial intelligence can strongly 
+support the reform of public administration in decision-making and improve public 
+services, as well as power the more widespread adoption of AI in other industries;
+65. Acknowledges the use of robotic process automation and the impact it has had in 
+improving public sector processes; notes its interoperability with legacy systems;
+66. Asks the Member States to lead this digital transformation by positioning themselves as 
+primary responsible users and buyers of AI technology; stresses in this context that 
+Member States must adapt their data policies pertaining to public data collection, use, 
+repositories or annotation, among other related subjects, to allow AI deployment in all 
+public sectors;
+67. Emphasises the need to include the public in the AI development process; calls on the 
+Commission, therefore, to publish any algorithms, tools or technology funded or co-
+funded by the public as open source;
+68. Believes that AI will be a great asset in terms of implementing the ‘once only’ principle, 
+enabling databases and information from different sources to be combined, and thereby 
+facilitating citizens’ interaction with public administrations;
+69. Calls on the Commission to guarantee the protection of citizens from any AI ranking 
+decision systems in public administrations, similar to those planned to be used in China;
+3.1.2.Health
+70. Stresses that human contact is a crucial aspect of human care;
+71. Notes that AI and robotics have potential benefits in the care-giving sector as life 
+expectancy increases, for instance helping doctors and nurses to have more time for 
+high value activities(e.g. patient interaction);
+72. Notes the impact that AI has already had on wellbeing, prevention, diagnosis and 
+research and its great potential for designing personalised care; considers that this 
+ultimately leads to a more sustainable, efficient and outcome-based healthcare 
+ecosystem;
+73. Notes that when AI is combined with human diagnosis, the error rate tends to be 
+significantly lower than for diagnosis by human doctors alone1;
+74. Stresses that the use of data in the health sector must be monitored carefully and 
+ethically and must not in any way obstruct access to social protection or insurance;
+75. Believes that when AI is being used in implanted medical devices, the bearer should 
+have the right to inspect and modify the source code used in the device;
+76. Special attention should be paid to the use of big data in health with the aim of 
+maximising the opportunities it can bring – such as improving the health of individual 
+patients, as well as the performance of Member States’ public health systems – without 
+lowering ethical standards and without threatening the privacy or safety of citizens;
+77. Stresses, however, that the existing system for the approval of medical devices may not 
+be adequate for AI technologies; calls on the Commission to closely monitor progress 
+on these technologies and to propose changes to the regulatory framework if necessary 
+in order to establish the framework for determining the respective liability of the user 
+(doctor/professional), the producer of the technological solution, and the healthcare 
+facility offering the treatment; points out that legal liability for damage is a central issue 
+in the health sector where the use of AI is concerned; stresses the need therefore to 
+ensure that users will not be led invariably to back the diagnostic solution or treatment 
+suggested by a technological instrument for fear of being sued for damages if, on the 
+basis of their informed professional judgement, they were to reach conclusions that 
+diverged even in part;
+78. Calls on the Member States and the Commission to increase funding in health-related 
+AI technologies in the public and private sectors; welcomes, in this context, the 
+declaration of cooperation signed by 24 EU Member States and Norway with a view to 
+boosting the impact of investments in AI at European level; calls on the Member States 
+and the Commission to consider whether training programmes for medical and 
+healthcare personnel should be updated and standardised on a Europe-wide basis so as 
+to ensure high levels of expertise and a level playing field in the Member States as 
+regards knowledge and use of the most advanced technological instruments in robotic 
+surgery, biomedicine, and AI-based biomedical imaging;
+79. Calls on the Commission to work on strategies and policies that can position the EU as 
+a world leader in the growing field of healthcare technology, while ensuring that 
+patients have access to seamless and effective medical care;
+80. Recognises that better diagnostics could save millions of lives as, according to the 
+World Health Organisation, 89 % of premature deaths across Europe are caused by non-
+communicable diseases;
+81. Highlights the contribution made by AI and robotics to innovative preventive, clinical 
+and rehabilitation practices and techniques in the health sector, with particular reference 
+to the benefits they have for patients with disabilities;
+82. Recognises that the increased use of sensors in the field of robotics has enhanced the 
+scope of care-giving and enables patients to have more personalised treatment and 
+1 OECD Digital Economy Outlook 2017.
+services and receive care remotely from their own homes, while also generating more 
+meaningful data;
+83. Recognises that, according to the Eurobarometer survey of May 20171, at present EU 
+citizens still feel uncomfortable with the idea of robots being used in everyday 
+healthcare; calls on the Commission and Member States to develop strategies and 
+communication campaigns to raise awareness of the benefits of day-to-day use of 
+robots; notes in particular the ambition of Japan’s Robot Strategy;
+3.1.3.Energy
+84. Notes that AI allows energy suppliers to move from preventive to predictive asset 
+maintenance and to achieve more efficient energy production by improving reliability in 
+particular, for renewables, and by identifying the most effective locations for new 
+installations, thus ensuring better demand response management;
+85. Recognises that more accurate data produced by AI on the potential of renewable 
+energy production will create higher investment certainty for businesses and 
+individuals, thus accelerating the energy transition towards renewable energy sources 
+and contributing to the Union’s long-term strategy for a climate neutral economy;
+86. Notes that solutions involving sensors are already being used to manage energy usage in 
+houses and that this has resulted inconsiderable energy and monetary savings;
+87. Welcomes the potential of AI in modelling, identifying and mitigating the impact of 
+human activity on climate; notes that, while increased digitalisation also brings new 
+energy needs, it can also bring increased efficiency to energy-intensive sectors and 
+provide for better understanding of processes, leading to their improvement;
+88. Stresses that with more a digitalised energy sector energy networks become larger and 
+more exposed to cyber threats; calls on the Member States and the Commission to 
+accompany the digital transformation in the energy sectors with measures, such as 
+artificial intelligence, that improve cyber security;
+3.1.4.Transport
+89. Welcomes the ability of AI and robotics to greatly improve our transport systems 
+through the introduction of autonomous trains and motor vehicles; calls for greater 
+research and investment in this area to ensure its safe and effective development; 
+highlights the tremendous opportunities for both larger tech companies and SMEs;
+90. Notes that by reducing human error in the transport sector the system can potentially 
+become more efficient, with fewer accidents, thanks to clearer evaluations and the 
+predictive nature of the technology, fewer delays, with the ability to map traffic patterns 
+and run services on schedule, and greater savings, with fewer driver-related faults and 
+streamlined internal processes;
+91. Notes that the prevalence of autonomous vehicles in the future poses risks to data 
+privacy and technical failures and will shift the liability from the driver to the 
+manufacturer, requiring insurance companies to shift how they incorporate risk into 
+1 Special Eurobarometer 460.
+their underwriting;
+92. Notes that voice communication is increasingly used in interaction with vehicles and 
+transport systems but these features are only available for a handful of European 
+languages, so it should be ensured that all Europeans can use these possibilities in their 
+mother tongue;
+3.1.5.Agriculture and the food chain
+93. Notes that AI has the potential to catalyse a disruptive transformation of the current 
+food system towards a more diverse, resilient, regionally adapted and healthy model for 
+the future;
+94. Notes the role that AI can play in efforts to help tackle food security issues, predict 
+famine and foodborne-disease outbreaks, reduce food loss and waste and improve 
+sustainable management of land, water and other environmental resources critical to 
+ecosystem health;
+95. Highlights that AI can intervene at critical points along the food system value chain 
+from production to consumption and enhance our capacity to fundamentally alter the 
+way we produce, process and buy food by better informing land-use planning practices;
+96. Notes that AI can improve resource management and input efficiency, help reduce post-
+harvest waste and influence consumption choices;
+97. Notes that AI in the form of precision farming holds the potential for disruptive 
+transformation of agricultural production, as well as broader land management, by 
+improving land use planning, predicting land use change and monitoring crop health, 
+while also having the potential to transform the prediction of extreme weather events;
+98. Notes that AI can radically alter the delivery of inputs, pest control and farm 
+management, influence farming practices, alter the way insurance products are delivered 
+and help predict and avoid future famine and severe acute malnutrition outbreaks;
+99. Notes that AI can lead to better decisions about how to manage farm systems and 
+stimulate the development of decision-support and recommendation systems by 
+improving farm efficiencies and farm health;
+3.1.6.Cybersecurity
+100. Notes that cybersecurity is an important aspect of AI, especially given the challenges 
+for transparency in high level AI; considers that the technological perspective, including 
+auditing of the source code, and requirements for transparency and accountability 
+should be complemented by an institutional approach dealing with the challenges of 
+introducing AI developed in other countries into the EU single market;
+101. Calls for the swift implementation of the Cybersecurity Act; notes that the development 
+of EU certification schemes should ensure a more resilient development and 
+deployment of safe AI and robotic systems;
+102. Considers that AI can simultaneously be a cybersecurity threat and the tool for fighting 
+cyber-attacks; believes that the EU Agency for Network and Information Security 
+(ENISA) should prepare an action plan on cybersecurity in the area of AI, which should 
+assess and address threats and weaknesses specific to AI;
+103. Underlines the importance of strengthening the industrial base as a strategic component 
+of secure AI development; emphasises that in order to ensure an ambitious level of 
+cybersecurity, data protection and trusted ICT services, Europe must invest in its 
+technological independence; stresses the urgent need for the EU to develop its own 
+infrastructure, data centres, cloud systems and components, such as graphics processors 
+and chips;
+104. Notes that as AI evolves and hackers become more sophisticated, it will be imperative 
+to have strong cybersecurity solutions;
+105. Recognises that implementation of AI solutions in cybersecurity will make the 
+forecasting, prevention and mitigation of threats possible;
+106. Highlights that while AI will be able to provide greater coverage for the detection of 
+threats, it is imperative to have human interpretation of these threats in order to detect 
+whether they are genuine or not;
+107. Calls on the Commission to explore the use of blockchain-based cybersecurity 
+applications that improve the resilience, trust and robustness of AI infrastructures 
+through disintermediated models of data encryption; calls on the Commission to explore 
+the possibility of rewarding citizens for their data by means of tokens;
+108. Calls on the Commission to reinforce the EU’s cybersecurity capacity by further 
+combining and coordinating efforts across Europe;
+3.1.7.SMEs
+109. Recognises the importance of SMEs for the success of AI; welcomes the Commission 
+initiative to create an AI on-demand platform that will boost technology transfer and 
+catalyse the growth of start-ups and SMEs; calls on the Commission to promote digital 
+innovation hubs for AI that do not lead to the creation of additional administration 
+layers but instead focus on accelerating investments in projects that have proved to be 
+efficient;
+110. Notes that the costs of investing in AI leads to high barriers to entry for SMEs; 
+recognises that widespread adoption of AI by consumers would de-risk this investment 
+for SMEs;
+111. Highlights the need to promote both the adoption of AI by SMEs and the use of it by 
+consumers;
+112. Stresses the importance of targeted measures to ensure that SMEs and start-ups are able 
+to adopt and benefit from AI technologies; believes that impact assessments of the 
+effects of new EU legislation on the technological development of AI should be 
+mandatory, and that such impact assessments should also be considered at national 
+level;
+113. Underlines that AI can be an enabler for SMEs but also increases the leverage of big 
+early adopters and developers; points to the need, therefore, from a competition point of 
+view, to ensure that new distortions are properly evaluated and addressed;
+4. Legal framework for artificial intelligence and robotics
+114. Calls on the Commission, with a view to fostering a regulatory environment favourable 
+to the development of AI and in line with the principle of better regulation, to regularly 
+re-evaluate current legislation to ensure that it is fit for purpose with respect to AI while 
+also respecting EU fundamental values, and to seek to amend or substitute new 
+proposals where this is shown not to be the case;
+115. Welcomes the setup of AI-based participative platforms allowing citizens to be 
+successfully heard and to interact with governments by making proposals, including 
+through participatory budgets and other instruments of direct democracy; stresses that 
+bottom-up projects can foster citizen participation and help people make informed 
+decisions in a more effective and democratic way;
+116. Notes that AI is a notion encompassing a wide range of products and applications, from 
+automation, algorithms and narrow artificial intelligence to general artificial 
+intelligence; considers that a comprehensive law or regulation on AI should be 
+approached with caution, as sectoral regulation may provide policies that are general 
+enough but also refined up to the level where they are meaningful for the industrial 
+sector;
+117. Stresses that the policy framework must be designed to encourage the development of 
+all kinds of AI and not only deep learning systems, which require a huge amount of 
+data;
+4.1. An internal market for artificial intelligence
+118. Underlines the importance of the principle of mutual recognition in the cross-border use 
+of smart goods, including robots and robotic systems; recalls that, when necessary, 
+testing, certification and product safety should ensure that certain goods are safe by 
+design and by default; notes in this context the importance of also working on the 
+ethical aspects of AI;
+119. Underlines that EU legislation related to the implementation of the Digital Single 
+Market strategy should remove barriers to the deployment of AI; calls on the 
+Commission to evaluate where it is necessary to update policy and regulatory 
+frameworks in order to build a single European market for AI;
+120. Recognises that robotics and AI technologies are increasingly used in autonomous 
+vehicles, such as autonomous cars and civilian drones; notes that some Member States 
+are already enacting or considering legislation in this area in particular, which could 
+result in a patchwork of national legislation hampering the development of autonomous 
+vehicles; calls, therefore, for a single set of Union rules that strikes the right balance 
+between the interests of and potential risks for users, businesses and other concerned 
+parties, while avoiding over-regulation in robotics and AI systems;
+121. Urges the Member States to modernise their professional training and education systems 
+in order to take into account scientific progress and developments in the field of AI, in 
+line with the Proportionality Test Directive1 and the Professional Qualifications 
+Directive2, and to make EU professional services globally competitive in the coming 
+decades;
+122. Stresses that AI applies to a variety of sectors where standardisation is of high 
+relevance, such as smart manufacturing, robotics, autonomous vehicles, virtual reality, 
+healthcare and data analysis, and believes that EU-wide standardisation for AI will 
+foster innovation and guarantee a high level of consumer protection; acknowledges that, 
+while a significant number of standards on issues such as safety, reliability, 
+interoperability and security exist, further promotion and development of common 
+standards for robotics and AI is necessary and should be part of the Union’s priorities; 
+calls on the Commission, in cooperation with EU standardisation bodies, to continue to 
+engage proactively with international standardisation bodies on improving standards in 
+this field;
+123. Recalls that many policy aspects relevant for AI-enabled services, including rules on 
+consumer protection and policy on ethics and liability, are covered by the existing 
+regulatory framework on services, namely the Services Directive3, the Professional 
+Qualifications Directive and the e-Commerce Directive4; underlines, in this context, that 
+humans must always be ultimately responsible for decision-making, especially for 
+professional services such as the medical, legal and accounting professions; considers 
+that reflection is needed on whether supervision by a qualified professional is necessary, 
+with a view to protecting legitimate public interest objectives and providing high-
+quality services; 
+124. Recognises the importance of improved digital services such as virtual assistants, 
+chatbots and virtual agents, bringing unprecedented operational efficiencies, while duly 
+acknowledging the need to develop a human-centric, market-driven AI to produce better 
+and more reliable decisions in view of the limits to the autonomy of AI and robotics;
+4.2. Personal data and privacy
+125. Stresses that a high level of safety, security and privacy must be ensured with respect to 
+data used for communication between people and robots and artificial intelligence; calls 
+on the Commission and the Member States therefore to integrate the security and 
+privacy by design principles in their policies related to robotics and artificial 
+intelligence;
+126. Reiterates that the right to the protection of private life and the right to the protection of 
+1 Directive (EU) 2018/958 of the European Parliament and of the Council of 28 June 
+2018 on a proportionality test before adoption of new regulation of professions, OJ L 
+173, 9.7.2018, p. 25.
+2 Directive 2013/55/EU of the European Parliament and of the Council of 20 November 
+2013 amending Directive 2005/36/EC on the recognition of professional qualifications 
+and Regulation (EU) No 1024/2012 on administrative cooperation through the Internal 
+Market Information System (‘the IMI Regulation’), OJ L 354, 28.12.2013, p. 132.
+3 Directive 2006/123/EC of the European Parliament and of the Council of 
+12 December 2006 on services in the internal market, OJ L 376, 27.12.2006, p. 36.
+4 Directive 2000/31/EC of the European Parliament and of the Council of 8 June 2000 on 
+certain legal aspects of information society services, in particular electronic commerce, 
+in the Internal Market (‘Directive on electronic commerce’), OJ L 178, 17.7.2000, p. 1.
+personal data as enshrined in Articles 7 and 8 of the Charter of Fundamental Rights and 
+Article 16 of the Treaty on the Functioning of the European Union apply to all areas of 
+robotics and artificial intelligence and that the Union legal framework for data 
+protection must be fully complied with; underlines the responsibility of designers of 
+robotic systems and artificial intelligence to develop products in such a way that they 
+are safe, secure and fit for purpose and follow procedures for data processing compliant 
+with existing legislation, confidentiality, anonymity, fair treatment and due process;
+127. Calls on the Commission to ensure that any Union legislation on artificial intelligence 
+includes measures and rules which take into account the rapid technological evolution 
+in this field, so as to ensure that Union legislation does not lag behind the curve of 
+technological development and deployment; stresses the need for such legislation to be 
+compliant with rules on privacy and data protection; calls for the review of rules, 
+principles and criteria regarding the use of cameras and sensors in robots and with 
+regard to artificial intelligence in accordance with the Union legal framework for data 
+protection;
+128. Calls on the Commission to ensure that any future EU regulatory framework on AI 
+guarantees the privacy and confidentiality of communications, personal data protection, 
+including the principles of lawfulness, fairness and transparency, data protection by 
+design and default, purpose limitation, storage limitation, accuracy, and data 
+minimisation in full compliance with Union data protection law, as well as security, 
+personal safety and other fundamental rights, such as the right to freedom of expression 
+and information;
+129. Stresses that the right to privacy must always be respected and individuals must not be 
+personally identifiable; underlines that an AI developer should always have clear, 
+unambiguous and informed consent and that AI designers have a responsibility to 
+develop and follow procedures for valid consent, confidentiality, anonymity, fair 
+treatment and due process; stresses that designers must comply with any requests that 
+any related data be destroyed and removed from any datasets;
+130. Recalls that Regulation (EU) 2018/1807 of the European Parliament and of the Council 
+of 14 November 2018 on a framework for the free flow of non-personal data in the 
+European Union1 states that ‘if technological developments make it possible to turn 
+anonymised data into personal data, such data are to be treated as personal data, and the 
+General Data Protection Regulation (GDPR)2 is to apply accordingly’;
+4.3. Liability
+131. Welcomes the Commission’s initiative to create the Expert Group on Liability and New 
+Technologies with the aim of providing the EU with expertise on the applicability of the 
+Product Liability Directive3 to traditional products, new technologies and new societal 
+1 OJ L 303, 28.11.2018, p. 59.
+2 Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 
+2016 on the protection of natural persons with regard to the processing of personal data 
+and on the free movement of such data, and repealing Directive 95/46/EC, OJ L 119, 
+4.5.2016, p. 1.
+3 Council Directive 85/374/EEC of 25 July 1985 on the approximation of the laws, 
+regulations and administrative provisions of the Member States concerning liability for 
+defective products, OJ L 210, 7.8.1985, p. 29.
+challenges (Product Liability Directive formation) and assisting the EU in developing 
+principles that can serve as guidelines for possible adaptations of applicable laws at EU 
+and national level relating to new technologies (New Technologies formation);
+132. Regrets, however, that no legislative proposal was put forward during this legislature, 
+thereby delaying the update of the liability rules at EU level and threatening the legal 
+certainty across the EU in this area for both traders and consumers;
+133. Notes that AI engineers or the companies employing them should remain accountable 
+for the social, environmental and human health impacts that AI systems or robotics may 
+have on present and future generations;
+4.4. Consumer protection and empowerment 
+134. Underlines that consumer trust is essential to the development of AI and that AI-based 
+systems deal with more and more consumer data, which makes them prime targets for 
+cyber-attacks; also highlights the fact that AI must function in a way that is not 
+detrimental to citizens and consumers, and considers that the integrity of the data and 
+algorithms it relies on must therefore be ensured;
+135. Considers that AI technologies developed for both manufacturing and individual use 
+should be subject to product safety checks by market surveillance authorities and 
+consumer protection rules ensuring, where appropriate, minimum safety standards and 
+addressing the risk of accidents resulting from interaction with, or working in proximity 
+to, humans; believes that ethical issues and issues of data protection, including third-
+party and personal data, civil liability and cybersecurity, should be considered in any 
+policy on AI;
+4.5. Intellectual property rights 
+136. Recalls its above-mentioned resolution of 16 February 2017 in which it noted that there 
+are no legal provisions that specifically apply to robotics, but that existing legal regimes 
+and doctrines can be readily applied to robotics, although some aspects appear to call 
+for specific consideration; renews the call made in that resolution on the Commission to 
+support a horizontal and technologically neutral approach to intellectual property 
+applicable to the various sectors in which robotics could be employed;
+137. Welcomes in this regard the communication from the Commission to the Institutions on 
+Guidance on certain aspects of Directive 2004/48/EC of the European Parliament and of 
+the Council on the enforcement of intellectual property rights1 (COM(2017)0708) but 
+underlines the need to monitor the relevance and efficiency of rules on intellectual 
+property rights to govern the development of AI; underlines, in this context, the 
+importance of fitness checks;
+5. Ethical aspects
+138. Believes that artificial intelligence actions and applications should comply with ethical 
+principles and relevant national, Union and international law;
+139. Calls for the creation of an ethical charter of best practice for AI and robotics that 
+1 OJ L 195, 2.6.2004, p. 16.
+companies and experts should follow;
+140. Calls on the Commission and the Member States to promote strong and transparent 
+cooperation between the public and private sectors and academia that would reinforce 
+knowledge sharing, and to promote education and training for designers on ethical 
+implications, safety, and respect for fundamental rights, as well as for consumers on the 
+use of robotics and artificial intelligence, with a particular focus on safety and data 
+privacy;
+141. Calls on the Commission to ensure that applications based on AI should not use data 
+collected from various sources without first receiving the consent of the data subject; 
+calls on the Commission to create a framework that makes sure that consent given by 
+the data subject will generate data only for the intended purposes;
+142. Calls on the Commission to respect the right of citizens to an offline life and to ensure 
+that there is no discrimination against citizens on whom no data has been recorded;
+5.1. Human-centric technology
+143. Stresses that ethical rules must be in place to ensure human-centric AI development, the 
+accountability and transparency of algorithmic decision-making systems, clear liability 
+rules and fairness;
+144. Welcomes the Commission’s initiative to set up the High-Level Expert Group on 
+Artificial Intelligence, as well as the EU AI alliance network, with the aim of delivering 
+ethical guidelines for AI; calls on the Commission to ensure the largest possible uptake 
+of those ethical guidelines by the industry, academia and public authorities; 
+recommends that Member States incorporate the guidelines into their national AI 
+strategies and develop real accountability structures for industries and governments as 
+they design and deploy AI;
+145. Considers that continuous follow-up on the implementation of the AI ethical guidelines 
+and its impact on the development of human-centric AI is essential; calls on the 
+Commission to analyse whether the voluntary ethical guidelines are sufficient to ensure 
+that the inclusive, ethically embedded uptake of AI does not generate economic and 
+social divides in EU societies, and suggest regulatory and policy measures if necessary;
+146. Notes the recent developments in monitoring and adapting to behavioural analytics; 
+calls on the Commission to develop an ethical framework that limits its use; urges the 
+Commission to create awareness and launch an information campaign on AI and its use 
+as regards behavioural analytics;
+5.2. Embedded values in technology – ethical-by-design 
+147. Points out that the guiding ethical framework should be based on the principles of 
+beneficence, non-maleficence, autonomy and justice, on the principles and values 
+enshrined in Article 2 of the Treaty on European Union and in the Charter of 
+Fundamental Rights, such as human dignity, equality, justice and equity, non-
+discrimination, informed consent, private and family life and data protection, as well as 
+on other underlying principles and values of Union law, such as non-stigmatisation, 
+transparency, autonomy, individual responsibility and social responsibility, and on 
+existing ethical practices and codes;
+148. Believes that Europe should take the lead on the global stage by deploying only 
+ethically embedded AI; underlines that, to achieve this, the governance of ethics in AI 
+must be ensured at different levels; recommends that the Member States establish AI 
+ethics monitoring and oversight bodies and encourage companies developing AI to set 
+up ethics boards and draw up ethical guidelines for their AI developers;
+149. Stresses that European standards for AI must be based on the principles of digital ethics, 
+human dignity, respect for fundamental rights, data protection, and security, thus 
+contributing to building trust among users; emphasises the importance of capitalising on 
+the EU’s potential for creating a strong infrastructure for AI systems rooted in high 
+standards of data and respect for humans; notes that transparency and explainability 
+need to be embedded in the development of AI;
+150. Notes that automated weapons systems should continue to have a human-in-command 
+approach to artificial intelligence;
+5.3. Decision-making – limits to the autonomy of artificial intelligence and robotics
+151. Stresses the difficulty and complexity of predicting the future behaviours of many 
+complex AI systems and the emerging behaviours of interacting AI systems; asks the 
+Commission to evaluate whether there is a need for specific regulations related to AI-
+enabled decision-making;
+152. Notes that artificial intelligence will remain a useful tool for collaboration in human 
+action to improve its performance and reduce errors;
+153. Calls for people to have a right to know, a right of appeal and a right to redress when AI 
+is used for decisions affecting individuals which carry a significant risk to an 
+individual’s rights or freedom or may cause them harm;
+154. Stresses that algorithms in decision-making systems should not be deployed without a 
+prior algorithmic impact assessment (AIA), unless it is clear that they have no 
+significant impact on the life of individuals;
+155. Believes that artificial intelligence, especially systems with built-in autonomy, including 
+the capability to independently extract, collect and share sensitive information with 
+various stakeholders, and the possibility of self-learning or even evolving to self-
+modify, should be subject to robust principles; stresses that AI systems must not keep or 
+disclose personal confidential information without explicit approval from the source of 
+that information;
+5.4. Transparency, bias and explainability of algorithms
+156. Points out that while AI brings great benefits in automation and decision-making, it also 
+carries an inherent risk when the algorithms are static and opaque; stresses, in this 
+context, the need for greater transparency with regard to algorithms;
+157. Calls on the Commission, the Member States and the data protection authorities to 
+identify and take all possible measures to prevent or minimise algorithmic 
+discrimination and bias and to develop a strong common ethical framework for the 
+transparent processing of personal data and automated decision-making to guide data 
+usage and the enforcement of Union law;
+158. Underlines that any AI system must be developed with respect for the principles of 
+transparency and algorithmic accountability allowing for human understanding of its 
+actions; notes that in order to build trust in and enable the progress of AI, users must be 
+aware of how their data, as well as other data and data inferred from their data, is used 
+when they are communicating or interacting with an AI system or with humans 
+supported by an AI system; believes that this will contribute to better understanding and 
+confidence among users; stresses that the intelligibility of decisions must be an EU 
+standard in accordance with Articles 13, 14 and 15 of the GDPR; recalls that the GDPR 
+already provides for a right to be informed about the logic involved in data processing; 
+stresses that, in accordance with Article 22 of the GDPR, individuals have the right to 
+obtain human intervention when a decision based on automated processing significantly 
+affects them;
+159. Highlights that the Commission, the European Data Protection Board, national data 
+protection authorities and other independent supervisory authorities should henceforth 
+play a crucial role in the promotion of transparency and due process, legal certainty in 
+general and, more specifically, concrete standards protecting fundamental rights and 
+guarantees associated with the use of data processing and analytics; calls for closer 
+collaboration among authorities charged with overseeing or regulating conduct in the 
+digital environment; calls for adequate funding and staffing of such authorities;
+160. Acknowledges that machine learning algorithms are trained to learn by themselves, 
+benefiting automation and decision-making; calls for AI ethics guidelines to address 
+issues related to algorithmic transparency, explainability, accountability and fairness;
+161. Highlights the importance of the explainability of AI systems’ outputs, processes and 
+values, making them understandable to non-technical audiences and providing them 
+with meaningful information, which is necessary to evaluate fairness and gain trust;
+162. Points out that the lack of transparency with respect to these technologies and their 
+applications raises a number of ethical issues;
+163. Notes that AI systems should be explainable to humans and should provide meaningful 
+information so that feedback can be given; recognises that the strength of AI models is 
+dependent on feedback and reassessment and encourages this process;
+164. Notes that citizens are concerned about not knowing when AI is being used and what 
+information will be processed; recommends clear disclosure when AI is being used by 
+citizens; stresses that, in order to maintain consumer trust, it is important that data 
+transmitted remains secure;
+165. Considers that algorithmic accountability should be regulated by policymakers through 
+impact assessments based on established parameters;
+166. Notes that disclosing the computer code itself will not solve the AI transparency issue, 
+because it would not reveal the inherent biases that exist and would fail to explain the 
+machine-learning process; underlines that transparency means not only transparency of 
+code, but also of data and automated decision-making;
+167. Acknowledges that the disclosure of source code could lead to misuse and the gaming 
+of algorithms;
+168. Highlights the importance of tackling developer bias, and thus the need for a diverse 
+workforce in all branches of the IT sector, as well as safeguard mechanisms, to avoid 
+biases based on gender and age embedded into AI systems;
+169. Acknowledges that revealing the code or trade secrets would also discourage companies 
+from R&D of new code since their intellectual property would be at risk; notes that 
+development of AI should encourage instead the interpretability of models and their 
+interaction with the input and training data;
+170. Acknowledges that although transparency and explainability may reveal deficiencies, 
+they do not guarantee reliability, security and fairness; considers accountability, 
+therefore, to be integral to achieving trustworthy artificial intelligence, which can be 
+attained via different means, such as AIAs, auditing and certification;
+171. Stresses the need for the development of protocols for the ongoing monitoring and 
+detection of algorithmic bias;
+172. Points out that designers of algorithms should ensure that essential requirements such as 
+fairness and explainability are adhered to from the beginning of the design phase and 
+throughout the development cycle;
+173.Νotes the need for guidelines describing good development practices;
+174. Stresses the importance of showing lineage in order to be able to trace the history of the 
+AI model; considers that this will improve understanding of the models and help 
+establish trust based on their history;
+175. Stresses that the use of AI systems must be clearly identified in interactions with users;
+176. Stresses that the dissemination of artificial intelligence and robotics should take place 
+while fully respecting human rights and that on no account should stereotypes against 
+women, or any other form of discrimination, be reproduced in machines and robots;
+177. Points out that even high-quality training data can lead to a perpetuation of existing 
+discrimination and injustice when not used carefully and consciously; notes that the use 
+of low-quality, outdated, incomplete or incorrect data at different stages of data 
+processing may lead to poor predictions and assessments and in turn bias, which can 
+eventually result in infringements of the fundamental rights of individuals or purely 
+incorrect conclusions or false outcomes; believes, therefore, that it is important in the 
+age of big data to ensure that algorithms are trained on representative samples of high-
+quality data in order to achieve statistical parity; emphasises that even if accurate high-
+quality data is used, predictive analysis based on AI can only offer a statistical 
+probability; recalls that, under the GDPR, the further processing of personal data for 
+statistical purposes, including AI training, may only result in aggregate data which 
+cannot be re-applied to individuals;
+178. Calls on the Commission to ensure that anyone who produces deepfake material or 
+synthetic videos, or any other realistically made synthetic videos, explicitly states that 
+they are not original;
+179. Notes that AI inherently relies on gathering large amounts of data, and often on the 
+creation of new databases that are used to make assumptions about people; believes that 
+emphasis should be placed on identifying and building response mechanisms for 
+potential threats to ensure mitigation of negative effects;
+180. Reiterates that AI systems should not create or reinforce bias; underlines that, when 
+developing and using algorithms, considerations around bias and fairness must be 
+included at all stages, from design to implementation; underlines that the dataset and 
+algorithm must be assessed and regularly tested to ensure accurate decision-making;
+6. Governance
+6.1. Coordination at Union level
+181. Calls on the Commission to work towards developing strong EU leadership to prevent 
+duplication and fragmentation of efforts and ensure coherent national-level policies and 
+the exchange of best practices for wider usage of AI;
+182. Welcomes the different national strategies developed by the Member States; welcomes 
+the Commission’s Coordinated Plan on Artificial Intelligence, published on 7 December 
+2018; calls for better cooperation between the Member States and the Commission in 
+this regard;
+183. Notes that a number of Member States already have their own national AI strategies and 
+welcomes the fact that all Member States signed a Declaration on Cooperation on 
+Artificial Intelligence in April 2018; welcomes also the upcoming coordinated plan on 
+AI between the Commission and the Member States, but calls on all the parties involved 
+to strive for the highest possible level of cooperation; 
+184. Believes that enhanced cooperation between the Member States and the Commission is 
+necessary in order to guarantee coherent cross-border rules in the Union which 
+encourage collaboration between European industries and allow the deployment across 
+the entire Union of AI which is consistent with the required levels of safety and 
+security, as well as the ethical principles enshrined in Union law;
+185. Stresses that a harmonised, risk-based and progressive EU data policy framework would 
+increase trust and support the path of AI in Europe, thereby ensuring the completion of 
+the Digital Single Market and increasing the productivity of Europe-based businesses;
+186. Recommends that existing and future AI-related initiatives and pilot projects carried out 
+by the Commission should be closely coordinated, possibly under the guidance of the 
+proposed oversight mechanism, so as to realise synergy effects and ensure the creation 
+of real added value while avoiding costly double structures;
+187. Calls on the Commission and the Member States to consider the creation of a European 
+regulatory agency for AI and algorithmic decision-making tasked with:
+– Establishing a risk assessment matrix for classifying algorithm types and 
+application –domains according to their potential for a significant negative impact 
+on citizens;
+ – Investigating the use of algorithmic systems where a case of infringement of 
+human rights is suspected (with evidence provided by a whistle-blower, for 
+example);
+– Advising other regulatory agencies about algorithmic systems falling within their 
+remit;
+– Enhancing the effectiveness of the tort liability mechanism as a means to regulate 
+accountability of algorithmic systems by providing a contact point for citizens 
+who are not familiar with legal procedures;
+– Auditing the AIAs of high-level impact systems to approve or reject the proposed 
+uses of algorithmic decision-making in highly sensitive and/or safety-critical 
+application domains (private health-care, for instance); the AIA for private sector 
+applications could follow a very similar process to the one proposed for the public 
+sector, with the possible difference that the various stages of public disclosure 
+could be handled as confidential communication to the regulatory agency (under a 
+non-disclosure agreement) in order to safeguard vital trade secrets;
+– Investigating suspected cases of rights violations by algorithmic decision-making 
+systems, for both individual decision instances (singular aberrant outcomes, for 
+example) and statistical decision patterns (discriminatory bias, for instance); 
+investigations could be triggered following the lodging of complaints, or on the 
+basis of evidence provided by whistle-blowers, investigative journalists or 
+independent researchers (including NGOs and academics);
+188. Notes the ongoing work on AI by the International Organisation for Standardisation 
+(ISO), and urges the Member States to coordinate their ISO members to ensure that 
+European interests are represented accordingly in the development of standards in this 
+area;
+6.2. International governance
+189. Welcomes the creation of the OECD AI Policy Observatory and calls for greater 
+ambition in developing a roadmap for further cooperation;
+190. Stresses the different models being developed in third countries, specifically in the US, 
+China, Russia and Israel, and highlights the values-based approach used in Europe and 
+the need to work with international partners in bilateral and multilateral settings, for the 
+ethical advancement and adoption of AI; recognises that this technology does not have 
+any borders and requires cooperation beyond that of the EU Member States alone;
+191. Calls on the Commission to work at an international level to ensure the greatest 
+consistency between international players and to advocate EU ethical principles 
+worldwide;
+192. Underlines that AI is a technology with a global impact, providing shared benefits and 
+posing similar challenges; points to the need for a global approach, as in the case of the 
+economic system, and especially in the case of a technology that has a significant 
+impact on the markets; stresses the need for AI to be put on the agenda of existing 
+institutions and organisations, and calls for an assessment of the need for additional 
+fora, which should be created if necessary;
+°
+° °
+193. Instructs its President to forward this resolution to the Council and the Commission.

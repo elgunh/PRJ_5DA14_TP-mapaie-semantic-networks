@@ -1,0 +1,458 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="algorithmic(a)" />
+    <node id="discrimination(n)" />
+    <node id="browser(n)" />
+    <node id="well(a)" />
+    <node id="user(n)" />
+    <node id="experience(n)" />
+    <node id="update(v)" />
+    <node id="more(a)" />
+    <node id="website(n)" />
+    <node id="publication(n)" />
+    <node id="detail(n)" />
+    <node id="gender(n)" />
+    <node id="equality(n)" />
+    <node id="non(a)" />
+    <node id="discrimination(a)" />
+    <node id="report(n)" />
+    <node id="set(n)" />
+    <node id="legal(a)" />
+    <node id="place(n)" />
+    <node id="challenge(v)" />
+    <node id="guarantee(n)" />
+    <node id="combat(v)" />
+    <node id="ensure(v)" />
+    <node id="equal(a)" />
+    <node id="treatment(n)" />
+    <node id="framework(n)" />
+    <node id="legislative(a)" />
+    <node id="redress(v)" />
+    <node id="level(n)" />
+    <node id="national(a)" />
+    <node id="solution(n)" />
+    <node id="view(n)" />
+    <node id="format(n)" />
+    <node id="available(a)" />
+    <node id="citation(n)" />
+    <node id="style(n)" />
+    <node id="language(n)" />
+    <node id="harvard(v)" />
+    <node id="language(v)" />
+    <node id="close(a)" />
+    <node id="pdf(n)" />
+    <node id="pdfx(n)" />
+    <node id="relate(v)" />
+    <node id="publish(v)" />
+    <node id="fundamental(a)" />
+    <node id="right(n)" />
+    <node id="subject(n)" />
+    <node id="anti(a)" />
+    <node id="discriminatory(a)" />
+    <node id="measure(n)" />
+    <node id="number(n)" />
+    <node id="isbn(v)" />
+    <node id="job(n)" />
+    <node id="vacancy(n)" />
+    <node id="labour(n)" />
+    <node id="market(n)" />
+    <node id="machine(n)" />
+    <node id="release(v)" />
+    <node id="download(n)" />
+    <node id="web(n)" />
+    <node id="print(n)" />
+    <node id="quality(n)" />
+    <node id="annotation(n)" />
+    <node id="pop(v)" />
+    <node id="window(n)" />
+    <node id="annotate(v)" />
+    <node id="document(n)" />
+    <node id="share(v)" />
+    <edge source="algorithmic(a)" target="discrimination(n)">
+      <data key="d0">10</data>
+    </edge>
+    <edge source="algorithmic(a)" target="equality(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="algorithmic(a)" target="non(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="algorithmic(a)" target="discrimination(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="algorithmic(a)" target="set(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="algorithmic(a)" target="legal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="algorithmic(a)" target="place(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="algorithmic(a)" target="redress(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="algorithmic(a)" target="solution(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="discrimination(n)" target="non(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="discrimination(n)" target="discrimination(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="discrimination(n)" target="challenge(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="discrimination(n)" target="set(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="discrimination(n)" target="legal(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="discrimination(n)" target="guarantee(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="discrimination(n)" target="place(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="discrimination(n)" target="combat(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="discrimination(n)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="discrimination(n)" target="redress(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="discrimination(n)" target="national(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="discrimination(n)" target="level(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="browser(n)" target="well(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="browser(n)" target="user(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="browser(n)" target="experience(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="browser(n)" target="update(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="more(a)" target="website(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="more(a)" target="publication(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="more(a)" target="view(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="more(a)" target="format(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="more(a)" target="number(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="website(n)" target="publication(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="website(n)" target="isbn(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="website(n)" target="number(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="website(n)" target="view(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="detail(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="gender(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="equality(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="language(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="format(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="publication(n)" target="isbn(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="number(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="publication(n)" target="release(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="view(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="publication(n)" target="available(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="download(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="web(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="detail(n)" target="language(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="detail(n)" target="format(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="gender(n)" target="equality(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="gender(n)" target="non(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="gender(n)" target="discrimination(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="gender(n)" target="fundamental(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="gender(n)" target="right(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="equality(n)" target="non(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="equality(n)" target="discrimination(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="equality(n)" target="fundamental(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="equality(n)" target="right(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="equality(n)" target="number(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="non(a)" target="discrimination(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="report(n)" target="set(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="report(n)" target="legal(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="set(n)" target="legal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="solution(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="equal(a)" target="treatment(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="equal(a)" target="fundamental(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="equal(a)" target="right(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="treatment(n)" target="fundamental(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="treatment(n)" target="right(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="framework(n)" target="legislative(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="level(n)" target="national(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="format(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="view(n)" target="available(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="view(n)" target="number(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="view(n)" target="isbn(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="release(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="download(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="web(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="print(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="citation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="style(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="harvard(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="format(n)" target="language(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="format(n)" target="close(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="format(n)" target="available(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="format(n)" target="language(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="format(n)" target="pdf(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="format(n)" target="pdfx(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="relate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="publish(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="download(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="web(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="print(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="quality(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="language(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="style(n)" target="language(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="harvard(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="language(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="close(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="pdf(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="pdfx(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="relate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="fundamental(a)" target="right(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="fundamental(a)" target="subject(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="fundamental(a)" target="anti(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="fundamental(a)" target="discriminatory(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="fundamental(a)" target="measure(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="right(n)" target="subject(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="right(n)" target="anti(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="right(n)" target="discriminatory(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="right(n)" target="measure(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="number(n)" target="job(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="number(n)" target="vacancy(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="number(n)" target="labour(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="number(n)" target="market(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="number(n)" target="machine(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="number(n)" target="isbn(v)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="number(n)" target="release(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="isbn(v)" target="job(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="isbn(v)" target="vacancy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="isbn(v)" target="labour(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="isbn(v)" target="market(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="isbn(v)" target="machine(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="isbn(v)" target="release(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="annotation(n)" target="pop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="annotation(n)" target="window(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="annotation(n)" target="annotate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="annotation(n)" target="document(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="annotation(n)" target="share(v)">
+      <data key="d0">2</data>
+    </edge>
+  </graph>
+</graphml>

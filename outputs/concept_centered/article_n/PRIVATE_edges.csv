@@ -1,0 +1,13 @@
+source,target,weight,is_ego_edge
+define(v),further(a),2,False
+define(v),article(n),2,True
+own(a),further(a),2,False
+own(a),article(n),2,True
+article(n),further(a),4,True
+article(n),profile(a),2,True
+article(n),policy(n),2,True
+article(n),use(n),2,True
+article(n),artificial(a),2,True
+policy(n),further(a),2,False
+use(n),further(a),2,False
+further(a),profile(a),2,False

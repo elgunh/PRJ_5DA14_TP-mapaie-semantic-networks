@@ -1,0 +1,17 @@
+source,target,weight,is_ego_edge
+error(n),close(a),4,False
+error(n),layer(n),4,True
+error(n),anchor(n),2,False
+error(n),top(n),2,False
+error(n),open(a),2,False
+error(n),occur(v),2,False
+top(n),close(a),2,False
+top(n),layer(n),2,True
+i18n(n),close(a),2,False
+i18n(n),layer(n),2,True
+open(a),close(a),2,False
+open(a),layer(n),2,True
+layer(n),close(a),4,True
+layer(n),anchor(n),2,True
+layer(n),occur(v),2,True
+anchor(n),close(a),2,False

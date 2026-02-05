@@ -1,0 +1,639 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="customer(n)" />
+    <node id="important(a)" />
+    <node id="development(n)" />
+    <node id="responsibility(n)" />
+    <node id="ethical(a)" />
+    <node id="technology(n)" />
+    <node id="rule(n)" />
+    <node id="such(a)" />
+    <node id="intelligence(n)" />
+    <node id="other(a)" />
+    <node id="machine(n)" />
+    <node id="company(n)" />
+    <node id="human(a)" />
+    <node id="system(n)" />
+    <node id="process(n)" />
+    <node id="new(a)" />
+    <node id="opportunity(n)" />
+    <node id="society(n)" />
+    <node id="driver(n)" />
+    <node id="job(n)" />
+    <node id="broad(a)" />
+    <node id="discussion(n)" />
+    <node id="drive(v)" />
+    <node id="vehicle(n)" />
+    <node id="killer(n)" />
+    <node id="life(n)" />
+    <node id="individual(n)" />
+    <node id="way(n)" />
+    <node id="living(n)" />
+    <node id="room(n)" />
+    <node id="develop(v)" />
+    <node id="use(n)" />
+    <node id="base(v)" />
+    <node id="digital(a)" />
+    <node id="stakeholder(n)" />
+    <node id="impact(n)" />
+    <node id="benefit(n)" />
+    <node id="value(n)" />
+    <node id="creation(n)" />
+    <node id="sense(n)" />
+    <node id="enrichment(n)" />
+    <node id="enlargement(n)" />
+    <node id="efficiency(n)" />
+    <node id="focus(v)" />
+    <node id="guideline(n)" />
+    <node id="solution(n)" />
+    <node id="clear(a)" />
+    <node id="partner(n)" />
+    <node id="third(a)" />
+    <node id="party(n)" />
+    <node id="law(n)" />
+    <node id="requirement(n)" />
+    <node id="technical(a)" />
+    <node id="being(n)" />
+    <node id="same(a)" />
+    <node id="high(a)" />
+    <node id="it(n)" />
+    <node id="our(n)" />
+    <node id="security(n)" />
+    <node id="great(a)" />
+    <node id="area(n)" />
+    <node id="usage(n)" />
+    <node id="eir(n)" />
+    <node id="comply(v)" />
+    <node id="societal(a)" />
+    <node id="convention(n)" />
+    <node id="datum(n)" />
+    <node id="help(v)" />
+    <node id="-relate(v)" />
+    <node id="benefit(v)" />
+    <node id="embrace(v)" />
+    <node id="demand(n)" />
+    <node id="aggregation(n)" />
+    <node id="useful(a)" />
+    <node id="purpose(n)" />
+    <node id="interact(v)" />
+    <node id="trust(n)" />
+    <node id="mind(n)" />
+    <node id="process(v)" />
+    <node id="ensure(v)" />
+    <node id="date(n)" />
+    <node id="full(a)" />
+    <node id="overview(n)" />
+    <node id="relate(v)" />
+    <node id="access(n)" />
+    <node id="kind(n)" />
+    <node id="privacy(n)" />
+    <node id="case(n)" />
+    <node id="accompany(v)" />
+    <node id="scenario(n)" />
+    <node id="isk(n)" />
+    <node id="chance(v)" />
+    <node id="reliable(a)" />
+    <node id="disaster(n)" />
+    <node id="able(a)" />
+    <node id="remove(v)" />
+    <node id="decision(n)" />
+    <node id="eye(n)" />
+    <node id="information(n)" />
+    <node id="feed(v)" />
+    <node id="order(n)" />
+    <node id="enhance(v)" />
+    <node id="quality(n)" />
+    <node id="own(a)" />
+    <node id="strength(n)" />
+    <node id="collaboration(n)" />
+    <node id="recognize(v)" />
+    <node id="human(n)" />
+    <node id="unfold(v)" />
+    <node id="potential(n)" />
+    <node id="people(n)" />
+    <node id="engage(v)" />
+    <node id="policy(n)" />
+    <node id="maker(n)" />
+    <node id="education(n)" />
+    <node id="institution(n)" />
+    <node id="deal(v)" />
+    <node id="shift(n)" />
+    <node id="appropriate(a)" />
+    <node id="skill(n)" />
+    <edge source="customer(n)" target="important(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="stakeholder(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="system(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="customer(n)" target="usage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="-relate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="datum(n)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="customer(n)" target="help(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="benefit(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="embrace(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="opportunity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="demand(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="aggregation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="clear(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="useful(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="purpose(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="interact(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="trust(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="other(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="development(n)" target="responsibility(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="responsibility(n)" target="digital(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="responsibility(n)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="ethical(a)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="ethical(a)" target="value(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="technology(n)" target="base(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rule(n)" target="such(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rule(n)" target="system(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rule(n)" target="solution(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rule(n)" target="human(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rule(n)" target="law(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="such(a)" target="system(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="intelligence(n)" target="other(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="intelligence(n)" target="machine(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="intelligence(n)" target="human(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="company(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="other(a)" target="system(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="engage(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="policy(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="maker(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="education(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="institution(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="stakeholder(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="human(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="machine(n)" target="job(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="own(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="strength(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="recognize(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="company(n)" target="value(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="company(n)" target="engage(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="company(n)" target="policy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="company(n)" target="maker(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="company(n)" target="education(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="system(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="human(a)" target="new(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="solution(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="law(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="being(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="own(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="strength(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="human(a)" target="collaboration(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="recognize(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="human(a)" target="human(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="benefit(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="unfold(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="potential(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="process(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="solution(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="system(n)" target="clear(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="law(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="technical(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="system(n)" target="requirement(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="system(n)" target="same(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="high(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="it(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="our(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="security(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="great(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="usage(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="system(n)" target="value(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="datum(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="system(n)" target="help(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="case(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="privacy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="able(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="decision(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="system(n)" target="order(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="opportunity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="society(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="new(a)" target="digital(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="new(a)" target="help(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="deal(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="shift(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="appropriate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="skill(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="job(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="society(n)" target="job(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="society(n)" target="people(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="driver(n)" target="job(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="broad(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="discussion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="drive(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="vehicle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="killer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="life(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="individual(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="way(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="living(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="room(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="impact(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="benefit(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="value(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="creation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="sense(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="job(n)" target="enrichment(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="job(n)" target="enlargement(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="develop(v)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="use(n)" target="datum(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="benefit(n)" target="sense(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="value(n)" target="sense(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="value(n)" target="area(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="value(n)" target="eir(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="value(n)" target="usage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="value(n)" target="comply(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="value(n)" target="societal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="value(n)" target="convention(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="creation(n)" target="sense(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sense(n)" target="enrichment(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sense(n)" target="enlargement(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sense(n)" target="efficiency(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sense(n)" target="focus(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sense(n)" target="guideline(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="solution(n)" target="law(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="clear(a)" target="datum(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="partner(n)" target="third(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="partner(n)" target="party(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="third(a)" target="party(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="requirement(n)" target="technical(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="security(n)" target="datum(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="process(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="datum(n)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="date(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="full(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="overview(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="relate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="access(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="datum(n)" target="kind(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="privacy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="case(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="datum(n)" target="remove(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="trust(n)" target="mind(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="accompany(v)" target="scenario(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="scenario(n)" target="isk(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="scenario(n)" target="chance(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="scenario(n)" target="reliable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="scenario(n)" target="disaster(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="decision(n)" target="eye(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="decision(n)" target="information(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="decision(n)" target="feed(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="decision(n)" target="order(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="decision(n)" target="enhance(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="decision(n)" target="quality(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="own(a)" target="strength(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="strength(n)" target="recognize(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="engage(v)" target="policy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="engage(v)" target="maker(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="engage(v)" target="education(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="policy(n)" target="maker(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="policy(n)" target="education(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="maker(n)" target="education(n)">
+      <data key="d0">2</data>
+    </edge>
+  </graph>
+</graphml>

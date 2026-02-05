@@ -1,0 +1,1389 @@
+2026-02-04 19:23:13,483 - __main__ - INFO - ============================================================
+2026-02-04 19:23:13,485 - __main__ - INFO - CONCEPT-CENTERED SEMANTIC NETWORK ANALYSIS
+2026-02-04 19:23:13,485 - __main__ - INFO - ============================================================
+2026-02-04 19:23:13,485 - __main__ - INFO - Window size: 8
+2026-02-04 19:23:13,485 - __main__ - INFO - Threshold: 2
+2026-02-04 19:23:13,485 - __main__ - INFO - Top percent: 0.15
+2026-02-04 19:23:13,485 - __main__ - INFO - Reference group: EU
+2026-02-04 19:23:13,485 - __main__ - INFO - Focal group: PRIVATE
+2026-02-04 19:23:13,485 - __main__ - INFO - 
+2026-02-04 19:23:13,489 - __main__ - INFO - ============================================================
+2026-02-04 19:23:13,489 - __main__ - INFO - STEP 1: Loading Dataset
+2026-02-04 19:23:13,489 - __main__ - INFO - ============================================================
+2026-02-04 19:23:13,507 - src.data_loader - INFO - Loaded 730 manifesto records
+2026-02-04 19:23:13,508 - src.data_loader - INFO - After status filter: 437 documents
+2026-02-04 19:23:13,511 - src.data_loader - INFO - Loaded 307 institution mappings
+2026-02-04 19:23:13,519 - src.data_loader - INFO - After group filter (['EU', 'PRIVATE']): 136 documents
+2026-02-04 19:23:13,519 - src.data_loader - INFO - Loading texts from C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\data\texts...
+2026-02-04 19:23:13,696 - src.data_loader - INFO - Loaded 78 documents with text (58 empty/short texts removed)
+2026-02-04 19:23:13,711 - __main__ - INFO - Dataset statistics:
+2026-02-04 19:23:13,711 - __main__ - INFO -   total_documents: 78
+2026-02-04 19:23:13,711 - __main__ - INFO -   unique_institutions: 36
+2026-02-04 19:23:13,711 - __main__ - INFO -   documents_by_group: {'EU': 76, 'PRIVATE': 2}
+2026-02-04 19:23:13,711 - __main__ - INFO -   institutions_by_group: {'EU': 34, 'PRIVATE': 2}
+2026-02-04 19:23:13,712 - __main__ - INFO -   total_text_chars: 16643116
+2026-02-04 19:23:13,712 - __main__ - INFO -   avg_text_length: 213373.28205128206
+2026-02-04 19:23:13,724 - __main__ - INFO - ============================================================
+2026-02-04 19:23:13,725 - __main__ - INFO - STEP 2: Extracting Concepts
+2026-02-04 19:23:13,725 - __main__ - INFO - ============================================================
+2026-02-04 19:23:14,841 - src.nlp_processor - INFO - Loaded spaCy model: en_core_web_sm
+2026-02-04 19:23:14,841 - __main__ - INFO - Processing 78 documents...
+2026-02-04 19:23:14,842 - src.nlp_processor - INFO - Processing 78 documents...
+2026-02-04 19:45:46,184 - src.nlp_processor - INFO - Processed 78 documents
+2026-02-04 19:45:46,192 - src.nlp_processor - INFO - Total sentences: 69382
+2026-02-04 19:45:46,192 - src.nlp_processor - INFO - Total concept tokens: 811637
+2026-02-04 19:45:46,192 - src.nlp_processor - INFO - Unique concepts: 65834
+2026-02-04 19:45:46,320 - __main__ - INFO -   PRIVATE: 2 documents
+2026-02-04 19:45:46,323 - __main__ - INFO -   EU: 76 documents
+2026-02-04 19:45:46,433 - __main__ - INFO - ============================================================
+2026-02-04 19:45:46,433 - __main__ - INFO - STEP 3: Building Semantic Networks
+2026-02-04 19:45:46,433 - __main__ - INFO - ============================================================
+2026-02-04 19:45:46,433 - __main__ - INFO - Parameters: window_size=8, threshold=2
+2026-02-04 19:45:46,435 - src.semantic_network - INFO - SemanticNetworkBuilder initialized: window_size=8, threshold=2
+2026-02-04 19:45:46,435 - __main__ - INFO - Building network for group: PRIVATE
+2026-02-04 19:45:46,437 - src.semantic_network - INFO - Counted 897 unique concept pairs
+2026-02-04 19:45:46,443 - src.semantic_network - INFO - Built graph: 53 nodes, 67 edges (threshold=2)
+2026-02-04 19:45:46,454 - __main__ - INFO -   PRIVATE: 53 nodes, 67 edges
+2026-02-04 19:45:46,454 - __main__ - INFO - Building network for group: EU
+2026-02-04 19:45:49,991 - src.semantic_network - INFO - Counted 1830229 unique concept pairs
+2026-02-04 19:45:51,800 - src.semantic_network - INFO - Built graph: 22046 nodes, 557121 edges (threshold=2)
+2026-02-04 19:45:52,149 - __main__ - INFO -   EU: 22046 nodes, 557121 edges
+2026-02-04 19:45:52,150 - src.semantic_network - INFO - Counted 619 unique concept pairs
+2026-02-04 19:45:52,150 - src.semantic_network - INFO - Built graph: 26 nodes, 30 edges (threshold=2)
+2026-02-04 19:45:52,227 - src.semantic_network - INFO - Counted 72151 unique concept pairs
+2026-02-04 19:45:52,257 - src.semantic_network - INFO - Built graph: 2012 nodes, 19482 edges (threshold=2)
+2026-02-04 19:45:52,299 - src.semantic_network - INFO - Counted 48872 unique concept pairs
+2026-02-04 19:45:52,317 - src.semantic_network - INFO - Built graph: 1655 nodes, 11965 edges (threshold=2)
+2026-02-04 19:45:52,487 - src.semantic_network - INFO - Counted 168046 unique concept pairs
+2026-02-04 19:45:52,570 - src.semantic_network - INFO - Built graph: 3696 nodes, 41453 edges (threshold=2)
+2026-02-04 19:45:52,619 - src.semantic_network - INFO - Counted 48763 unique concept pairs
+2026-02-04 19:45:52,635 - src.semantic_network - INFO - Built graph: 1708 nodes, 9670 edges (threshold=2)
+2026-02-04 19:45:52,686 - src.semantic_network - INFO - Counted 45520 unique concept pairs
+2026-02-04 19:45:52,709 - src.semantic_network - INFO - Built graph: 1773 nodes, 13860 edges (threshold=2)
+2026-02-04 19:45:52,717 - src.semantic_network - INFO - Counted 7100 unique concept pairs
+2026-02-04 19:45:52,720 - src.semantic_network - INFO - Built graph: 321 nodes, 1077 edges (threshold=2)
+2026-02-04 19:45:52,746 - src.semantic_network - INFO - Counted 30010 unique concept pairs
+2026-02-04 19:45:52,757 - src.semantic_network - INFO - Built graph: 1118 nodes, 5598 edges (threshold=2)
+2026-02-04 19:45:52,770 - src.semantic_network - INFO - Counted 10111 unique concept pairs
+2026-02-04 19:45:52,775 - src.semantic_network - INFO - Built graph: 473 nodes, 2388 edges (threshold=2)
+2026-02-04 19:45:52,809 - src.semantic_network - INFO - Counted 32636 unique concept pairs
+2026-02-04 19:45:52,820 - src.semantic_network - INFO - Built graph: 1143 nodes, 6196 edges (threshold=2)
+2026-02-04 19:45:52,849 - src.semantic_network - INFO - Counted 29818 unique concept pairs
+2026-02-04 19:45:52,858 - src.semantic_network - INFO - Built graph: 1298 nodes, 6026 edges (threshold=2)
+2026-02-04 19:45:52,919 - src.semantic_network - INFO - Counted 71698 unique concept pairs
+2026-02-04 19:45:52,947 - src.semantic_network - INFO - Built graph: 2553 nodes, 14979 edges (threshold=2)
+2026-02-04 19:45:52,997 - src.semantic_network - INFO - Counted 62769 unique concept pairs
+2026-02-04 19:45:53,027 - src.semantic_network - INFO - Built graph: 1903 nodes, 11138 edges (threshold=2)
+2026-02-04 19:45:53,134 - src.semantic_network - INFO - Counted 134066 unique concept pairs
+2026-02-04 19:45:53,180 - src.semantic_network - INFO - Built graph: 3398 nodes, 20820 edges (threshold=2)
+2026-02-04 19:45:53,258 - src.semantic_network - INFO - Counted 92002 unique concept pairs
+2026-02-04 19:45:53,292 - src.semantic_network - INFO - Built graph: 2428 nodes, 18024 edges (threshold=2)
+2026-02-04 19:45:53,316 - src.semantic_network - INFO - Counted 34311 unique concept pairs
+2026-02-04 19:45:53,325 - src.semantic_network - INFO - Built graph: 1191 nodes, 5652 edges (threshold=2)
+2026-02-04 19:45:53,328 - src.semantic_network - INFO - Counted 2438 unique concept pairs
+2026-02-04 19:45:53,328 - src.semantic_network - INFO - Built graph: 139 nodes, 235 edges (threshold=2)
+2026-02-04 19:45:53,384 - src.semantic_network - INFO - Counted 64396 unique concept pairs
+2026-02-04 19:45:53,412 - src.semantic_network - INFO - Built graph: 2216 nodes, 14020 edges (threshold=2)
+2026-02-04 19:45:53,416 - src.semantic_network - INFO - Counted 2461 unique concept pairs
+2026-02-04 19:45:53,417 - src.semantic_network - INFO - Built graph: 82 nodes, 79 edges (threshold=2)
+2026-02-04 19:45:53,418 - src.semantic_network - INFO - Counted 1903 unique concept pairs
+2026-02-04 19:45:53,418 - src.semantic_network - INFO - Built graph: 48 nodes, 76 edges (threshold=2)
+2026-02-04 19:45:53,459 - src.semantic_network - INFO - Counted 54220 unique concept pairs
+2026-02-04 19:45:53,475 - src.semantic_network - INFO - Built graph: 1834 nodes, 8539 edges (threshold=2)
+2026-02-04 19:45:53,484 - src.semantic_network - INFO - Counted 10813 unique concept pairs
+2026-02-04 19:45:53,487 - src.semantic_network - INFO - Built graph: 465 nodes, 1626 edges (threshold=2)
+2026-02-04 19:45:53,487 - src.semantic_network - INFO - Counted 279 unique concept pairs
+2026-02-04 19:45:53,487 - src.semantic_network - INFO - Built graph: 26 nodes, 36 edges (threshold=2)
+2026-02-04 19:45:53,533 - src.semantic_network - INFO - Counted 53741 unique concept pairs
+2026-02-04 19:45:53,553 - src.semantic_network - INFO - Built graph: 1593 nodes, 12377 edges (threshold=2)
+2026-02-04 19:45:53,646 - src.semantic_network - INFO - Counted 111900 unique concept pairs
+2026-02-04 19:45:53,676 - src.semantic_network - INFO - Built graph: 2595 nodes, 14319 edges (threshold=2)
+2026-02-04 19:45:53,802 - src.semantic_network - INFO - Counted 190575 unique concept pairs
+2026-02-04 19:45:53,842 - src.semantic_network - INFO - Built graph: 2733 nodes, 8508 edges (threshold=2)
+2026-02-04 19:45:53,849 - src.semantic_network - INFO - Counted 621 unique concept pairs
+2026-02-04 19:45:53,849 - src.semantic_network - INFO - Built graph: 67 nodes, 112 edges (threshold=2)
+2026-02-04 19:45:53,850 - src.semantic_network - INFO - Counted 958 unique concept pairs
+2026-02-04 19:45:53,850 - src.semantic_network - INFO - Built graph: 68 nodes, 128 edges (threshold=2)
+2026-02-04 19:45:53,887 - src.semantic_network - INFO - Counted 68433 unique concept pairs
+2026-02-04 19:45:53,895 - src.semantic_network - INFO - Built graph: 750 nodes, 1173 edges (threshold=2)
+2026-02-04 19:45:54,376 - src.semantic_network - INFO - Counted 313314 unique concept pairs
+2026-02-04 19:45:54,709 - src.semantic_network - INFO - Built graph: 6500 nodes, 151859 edges (threshold=2)
+2026-02-04 19:45:54,721 - src.semantic_network - INFO - Counted 2143 unique concept pairs
+2026-02-04 19:45:54,722 - src.semantic_network - INFO - Built graph: 120 nodes, 171 edges (threshold=2)
+2026-02-04 19:45:54,738 - src.semantic_network - INFO - Counted 23740 unique concept pairs
+2026-02-04 19:45:54,750 - src.semantic_network - INFO - Built graph: 932 nodes, 4623 edges (threshold=2)
+2026-02-04 19:45:54,802 - src.semantic_network - INFO - Counted 60743 unique concept pairs
+2026-02-04 19:45:54,829 - src.semantic_network - INFO - Built graph: 1856 nodes, 16947 edges (threshold=2)
+2026-02-04 19:45:54,834 - src.semantic_network - INFO - Counted 4238 unique concept pairs
+2026-02-04 19:45:54,834 - src.semantic_network - INFO - Built graph: 195 nodes, 490 edges (threshold=2)
+2026-02-04 19:45:54,852 - src.semantic_network - INFO - Counted 23412 unique concept pairs
+2026-02-04 19:45:54,859 - src.semantic_network - INFO - Built graph: 957 nodes, 4862 edges (threshold=2)
+2026-02-04 19:45:55,886 - src.semantic_network - INFO - Counted 659556 unique concept pairs
+2026-02-04 19:45:56,308 - src.semantic_network - INFO - Built graph: 9341 nodes, 203489 edges (threshold=2)
+2026-02-04 19:45:56,338 - __main__ - INFO - Built 36 institution networks
+2026-02-04 19:45:56,339 - __main__ - INFO - ============================================================
+2026-02-04 19:45:56,339 - __main__ - INFO - STEP 4: Exporting Networks
+2026-02-04 19:45:56,339 - __main__ - INFO - ============================================================
+2026-02-04 19:45:56,424 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\PRIVATE_group
+2026-02-04 19:45:56,424 - __main__ - INFO - Exported PRIVATE group network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\PRIVATE_group
+2026-02-04 19:46:08,764 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\EU_group
+2026-02-04 19:46:08,893 - __main__ - INFO - Exported EU group network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\EU_group
+2026-02-04 19:46:08,900 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_BlackBerry
+2026-02-04 19:46:09,185 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Brookings__Centre_for_European_Policy_Studies
+2026-02-04 19:46:09,376 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Bars_and_Law_Societies_of_Europe__CCBE_
+2026-02-04 19:46:10,024 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CAHAI_
+2026-02-04 19:46:10,558 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CDBIO_
+2026-02-04 19:46:10,752 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CDCJ_
+2026-02-04 19:46:10,785 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CDPC_
+2026-02-04 19:46:10,872 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CEPEJ_
+2026-02-04 19:46:10,917 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Commissioner_for_Human_Rights_
+2026-02-04 19:46:11,026 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Consultative_Committee_of_the_C
+2026-02-04 19:46:11,140 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__ECRI_
+2026-02-04 19:46:11,799 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Education_Department_
+2026-02-04 19:46:11,983 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Eurimages_
+2026-02-04 19:46:12,297 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__European_Audiovisual_Observator
+2026-02-04 19:46:12,963 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__MSI-AUT_
+2026-02-04 19:46:13,177 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__MSI-NET_
+2026-02-04 19:46:13,191 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Parliamentary_Assembly_
+2026-02-04 19:46:13,401 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Youth_Department_
+2026-02-04 19:46:13,416 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe_and_Croatian_Presidency_of_the_C
+2026-02-04 19:46:13,427 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe_and_Finnish_Presidency_of_the_Co
+2026-02-04 19:46:13,951 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__European_Commission_for_the_eff
+2026-02-04 19:46:13,992 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_the_European_Union
+2026-02-04 19:46:14,002 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Deutsche_Telekom
+2026-02-04 19:46:14,212 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_EUROCONTROL
+2026-02-04 19:46:14,443 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission
+2026-02-04 19:46:14,996 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__AI_HLEG_
+2026-02-04 19:46:15,006 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__DG_for_Education__Youth__Spor
+2026-02-04 19:46:15,016 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__European_network_of_legal_exp
+2026-02-04 19:46:15,050 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__Expert_group_on_liability_and
+2026-02-04 19:46:18,618 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__Joint_Research_Centre__AI_Wat
+2026-02-04 19:46:18,651 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__European_Group_on_Ethics_in_S
+2026-02-04 19:46:18,734 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__Joint_Research_Centre_
+2026-02-04 19:46:18,985 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__European_Investment_Bank
+2026-02-04 19:46:19,004 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Digital_Rights__EDRi_
+2026-02-04 19:46:19,096 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Law_Institute__ELI_
+2026-02-04 19:46:23,909 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Parliament
+2026-02-04 19:46:23,951 - __main__ - INFO - Exported 36 institution networks
+2026-02-04 19:46:23,951 - __main__ - INFO - ============================================================
+2026-02-04 19:46:23,951 - __main__ - INFO - STEP 5: Computing Overlaps
+2026-02-04 19:46:23,951 - __main__ - INFO - ============================================================
+2026-02-04 19:46:23,952 - src.semantic_network - INFO - Selected 4 top concepts (top 15% of 28 concepts with degree >= 2)
+2026-02-04 19:46:23,952 - __main__ - INFO - Selected 4 top concepts from PRIVATE network
+2026-02-04 19:46:23,960 - __main__ - INFO - Analyzing 4 concepts (present in both networks)
+2026-02-04 19:46:25,000 - src.concept_centered - INFO - Computed overlaps for 4 concepts, 4 with valid values
+2026-02-04 19:46:25,009 - __main__ - INFO - Saved overlaps to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\overlaps.csv
+2026-02-04 19:46:25,009 - __main__ - INFO - ============================================================
+2026-02-04 19:46:25,009 - __main__ - INFO - STEP 6: Generating Figures
+2026-02-04 19:46:25,009 - __main__ - INFO - ============================================================
+2026-02-04 19:46:25,020 - src.visualization - INFO - Plotting 4 concepts
+2026-02-04 19:46:27,437 - src.visualization - INFO - Saved scatter plot to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\figure3_overlap_scatter.png
+2026-02-04 19:46:27,437 - __main__ - INFO - Generated Figure 3: C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\figure3_overlap_scatter.png
+2026-02-04 19:46:27,481 - src.visualization - INFO - Selected 3 interesting concepts: ['article(n)', 'risk(n)', 'layer(n)']
+2026-02-04 19:46:27,482 - __main__ - INFO - Selected concepts for visualization: ['article(n)', 'risk(n)', 'layer(n)']
+2026-02-04 19:46:50,350 - src.visualization - INFO - Saved concept visualization to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\concept_article_n_unionlayout.png
+2026-02-04 19:46:51,619 - src.concept_centered - INFO - Exported concept-centered network for 'article(n)' (EU)
+2026-02-04 19:46:51,664 - src.concept_centered - INFO - Exported concept-centered network for 'article(n)' (PRIVATE)
+2026-02-04 19:47:50,507 - src.visualization - INFO - Saved concept visualization to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\concept_risk_n_unionlayout.png
+2026-02-04 19:47:53,293 - src.concept_centered - INFO - Exported concept-centered network for 'risk(n)' (EU)
+2026-02-04 19:47:53,381 - src.concept_centered - INFO - Exported concept-centered network for 'risk(n)' (PRIVATE)
+2026-02-04 19:47:55,957 - src.visualization - INFO - Saved concept visualization to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\concept_layer_n_unionlayout.png
+2026-02-04 19:47:56,044 - src.concept_centered - INFO - Exported concept-centered network for 'layer(n)' (EU)
+2026-02-04 19:47:56,049 - src.concept_centered - INFO - Exported concept-centered network for 'layer(n)' (PRIVATE)
+2026-02-04 19:47:56,098 - __main__ - INFO - Generated 3 concept visualizations
+2026-02-04 19:47:56,098 - __main__ - INFO - ============================================================
+2026-02-04 19:47:56,098 - __main__ - INFO - PIPELINE COMPLETE
+2026-02-04 19:47:56,098 - __main__ - INFO - ============================================================
+2026-02-04 19:47:56,098 - __main__ - INFO - Outputs saved to: C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs
+2026-02-04 19:47:56,098 - __main__ - INFO - Selected concepts: ['article(n)', 'risk(n)', 'layer(n)']
+2026-02-04 19:56:50,634 - __main__ - INFO - ============================================================
+2026-02-04 19:56:50,635 - __main__ - INFO - CONCEPT-CENTERED SEMANTIC NETWORK ANALYSIS
+2026-02-04 19:56:50,635 - __main__ - INFO - ============================================================
+2026-02-04 19:56:50,635 - __main__ - INFO - Window size: 8
+2026-02-04 19:56:50,635 - __main__ - INFO - Threshold: 2
+2026-02-04 19:56:50,635 - __main__ - INFO - Top percent: 0.15
+2026-02-04 19:56:50,635 - __main__ - INFO - Reference group: EU
+2026-02-04 19:56:50,635 - __main__ - INFO - Focal group: PRIVATE
+2026-02-04 19:56:50,635 - __main__ - INFO - 
+2026-02-04 19:56:50,637 - __main__ - INFO - ============================================================
+2026-02-04 19:56:50,637 - __main__ - INFO - STEP 1: Loading Dataset
+2026-02-04 19:56:50,637 - __main__ - INFO - ============================================================
+2026-02-04 19:56:50,661 - src.data_loader - INFO - Loaded 730 manifesto records
+2026-02-04 19:56:50,663 - src.data_loader - INFO - After status filter: 437 documents
+2026-02-04 19:56:50,666 - src.data_loader - INFO - Loaded 307 institution mappings
+2026-02-04 19:56:50,671 - src.data_loader - INFO - After group filter (['EU', 'PRIVATE']): 136 documents
+2026-02-04 19:56:50,671 - src.data_loader - INFO - Loading texts from C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\data\texts...
+2026-02-04 19:56:50,987 - src.data_loader - INFO - Loaded 105 documents with text (31 empty/short texts removed)
+2026-02-04 19:56:51,003 - __main__ - INFO - Dataset statistics:
+2026-02-04 19:56:51,003 - __main__ - INFO -   total_documents: 105
+2026-02-04 19:56:51,003 - __main__ - INFO -   unique_institutions: 44
+2026-02-04 19:56:51,004 - __main__ - INFO -   documents_by_group: {'EU': 85, 'PRIVATE': 20}
+2026-02-04 19:56:51,004 - __main__ - INFO -   institutions_by_group: {'EU': 36, 'PRIVATE': 8}
+2026-02-04 19:56:51,004 - __main__ - INFO -   total_text_chars: 18790758
+2026-02-04 19:56:51,004 - __main__ - INFO -   avg_text_length: 178959.6
+2026-02-04 19:56:51,022 - __main__ - INFO - ============================================================
+2026-02-04 19:56:51,022 - __main__ - INFO - STEP 2: Extracting Concepts
+2026-02-04 19:56:51,023 - __main__ - INFO - ============================================================
+2026-02-04 19:56:51,776 - src.nlp_processor - INFO - Loaded spaCy model: en_core_web_sm
+2026-02-04 19:56:51,776 - __main__ - INFO - Processing 105 documents...
+2026-02-04 19:56:51,776 - src.nlp_processor - INFO - Processing 105 documents...
+2026-02-04 20:20:54,773 - src.nlp_processor - INFO - Processed 105 documents
+2026-02-04 20:20:54,776 - src.nlp_processor - INFO - Total sentences: 81061
+2026-02-04 20:20:54,776 - src.nlp_processor - INFO - Total concept tokens: 942792
+2026-02-04 20:20:54,776 - src.nlp_processor - INFO - Unique concepts: 68950
+2026-02-04 20:20:54,868 - __main__ - INFO -   PRIVATE: 20 documents
+2026-02-04 20:20:54,872 - __main__ - INFO -   EU: 85 documents
+2026-02-04 20:20:55,061 - __main__ - INFO - ============================================================
+2026-02-04 20:20:55,061 - __main__ - INFO - STEP 3: Building Semantic Networks
+2026-02-04 20:20:55,061 - __main__ - INFO - ============================================================
+2026-02-04 20:20:55,061 - __main__ - INFO - Parameters: window_size=8, threshold=2
+2026-02-04 20:20:55,061 - src.semantic_network - INFO - SemanticNetworkBuilder initialized: window_size=8, threshold=2
+2026-02-04 20:20:55,061 - __main__ - INFO - Building network for group: PRIVATE
+2026-02-04 20:20:55,218 - src.semantic_network - INFO - Counted 158436 unique concept pairs
+2026-02-04 20:20:55,305 - src.semantic_network - INFO - Built graph: 3351 nodes, 35928 edges (threshold=2)
+2026-02-04 20:20:55,348 - __main__ - INFO -   PRIVATE: 3351 nodes, 35928 edges
+2026-02-04 20:20:55,348 - __main__ - INFO - Building network for group: EU
+2026-02-04 20:20:59,346 - src.semantic_network - INFO - Counted 1937130 unique concept pairs
+2026-02-04 20:21:00,615 - src.semantic_network - INFO - Built graph: 23107 nodes, 611405 edges (threshold=2)
+2026-02-04 20:21:01,024 - __main__ - INFO -   EU: 23107 nodes, 611405 edges
+2026-02-04 20:21:01,024 - src.semantic_network - INFO - Counted 619 unique concept pairs
+2026-02-04 20:21:01,024 - src.semantic_network - INFO - Built graph: 26 nodes, 30 edges (threshold=2)
+2026-02-04 20:21:01,098 - src.semantic_network - INFO - Counted 72151 unique concept pairs
+2026-02-04 20:21:01,137 - src.semantic_network - INFO - Built graph: 2012 nodes, 19482 edges (threshold=2)
+2026-02-04 20:21:01,184 - src.semantic_network - INFO - Counted 48872 unique concept pairs
+2026-02-04 20:21:01,205 - src.semantic_network - INFO - Built graph: 1655 nodes, 11965 edges (threshold=2)
+2026-02-04 20:21:01,389 - src.semantic_network - INFO - Counted 168046 unique concept pairs
+2026-02-04 20:21:01,482 - src.semantic_network - INFO - Built graph: 3696 nodes, 41453 edges (threshold=2)
+2026-02-04 20:21:01,533 - src.semantic_network - INFO - Counted 48763 unique concept pairs
+2026-02-04 20:21:01,553 - src.semantic_network - INFO - Built graph: 1708 nodes, 9670 edges (threshold=2)
+2026-02-04 20:21:01,607 - src.semantic_network - INFO - Counted 45520 unique concept pairs
+2026-02-04 20:21:01,632 - src.semantic_network - INFO - Built graph: 1773 nodes, 13860 edges (threshold=2)
+2026-02-04 20:21:01,640 - src.semantic_network - INFO - Counted 7100 unique concept pairs
+2026-02-04 20:21:01,641 - src.semantic_network - INFO - Built graph: 321 nodes, 1077 edges (threshold=2)
+2026-02-04 20:21:01,666 - src.semantic_network - INFO - Counted 30010 unique concept pairs
+2026-02-04 20:21:01,680 - src.semantic_network - INFO - Built graph: 1118 nodes, 5598 edges (threshold=2)
+2026-02-04 20:21:01,690 - src.semantic_network - INFO - Counted 10111 unique concept pairs
+2026-02-04 20:21:01,695 - src.semantic_network - INFO - Built graph: 473 nodes, 2388 edges (threshold=2)
+2026-02-04 20:21:01,723 - src.semantic_network - INFO - Counted 32636 unique concept pairs
+2026-02-04 20:21:01,736 - src.semantic_network - INFO - Built graph: 1143 nodes, 6196 edges (threshold=2)
+2026-02-04 20:21:01,762 - src.semantic_network - INFO - Counted 29818 unique concept pairs
+2026-02-04 20:21:01,775 - src.semantic_network - INFO - Built graph: 1298 nodes, 6026 edges (threshold=2)
+2026-02-04 20:21:01,839 - src.semantic_network - INFO - Counted 71698 unique concept pairs
+2026-02-04 20:21:01,865 - src.semantic_network - INFO - Built graph: 2553 nodes, 14979 edges (threshold=2)
+2026-02-04 20:21:01,931 - src.semantic_network - INFO - Counted 62769 unique concept pairs
+2026-02-04 20:21:01,958 - src.semantic_network - INFO - Built graph: 1903 nodes, 11138 edges (threshold=2)
+2026-02-04 20:21:02,072 - src.semantic_network - INFO - Counted 134066 unique concept pairs
+2026-02-04 20:21:02,121 - src.semantic_network - INFO - Built graph: 3398 nodes, 20820 edges (threshold=2)
+2026-02-04 20:21:02,202 - src.semantic_network - INFO - Counted 92002 unique concept pairs
+2026-02-04 20:21:02,238 - src.semantic_network - INFO - Built graph: 2428 nodes, 18024 edges (threshold=2)
+2026-02-04 20:21:02,264 - src.semantic_network - INFO - Counted 34311 unique concept pairs
+2026-02-04 20:21:02,275 - src.semantic_network - INFO - Built graph: 1191 nodes, 5652 edges (threshold=2)
+2026-02-04 20:21:02,277 - src.semantic_network - INFO - Counted 2438 unique concept pairs
+2026-02-04 20:21:02,278 - src.semantic_network - INFO - Built graph: 139 nodes, 235 edges (threshold=2)
+2026-02-04 20:21:02,341 - src.semantic_network - INFO - Counted 64396 unique concept pairs
+2026-02-04 20:21:02,369 - src.semantic_network - INFO - Built graph: 2216 nodes, 14020 edges (threshold=2)
+2026-02-04 20:21:02,373 - src.semantic_network - INFO - Counted 2461 unique concept pairs
+2026-02-04 20:21:02,373 - src.semantic_network - INFO - Built graph: 82 nodes, 79 edges (threshold=2)
+2026-02-04 20:21:02,374 - src.semantic_network - INFO - Counted 1903 unique concept pairs
+2026-02-04 20:21:02,374 - src.semantic_network - INFO - Built graph: 48 nodes, 76 edges (threshold=2)
+2026-02-04 20:21:02,463 - src.semantic_network - INFO - Counted 54220 unique concept pairs
+2026-02-04 20:21:02,498 - src.semantic_network - INFO - Built graph: 1834 nodes, 8539 edges (threshold=2)
+2026-02-04 20:21:02,518 - src.semantic_network - INFO - Counted 10813 unique concept pairs
+2026-02-04 20:21:02,523 - src.semantic_network - INFO - Built graph: 465 nodes, 1626 edges (threshold=2)
+2026-02-04 20:21:02,524 - src.semantic_network - INFO - Counted 279 unique concept pairs
+2026-02-04 20:21:02,524 - src.semantic_network - INFO - Built graph: 26 nodes, 36 edges (threshold=2)
+2026-02-04 20:21:02,596 - src.semantic_network - INFO - Counted 53741 unique concept pairs
+2026-02-04 20:21:02,624 - src.semantic_network - INFO - Built graph: 1593 nodes, 12377 edges (threshold=2)
+2026-02-04 20:21:02,707 - src.semantic_network - INFO - Counted 111900 unique concept pairs
+2026-02-04 20:21:02,743 - src.semantic_network - INFO - Built graph: 2595 nodes, 14319 edges (threshold=2)
+2026-02-04 20:21:02,877 - src.semantic_network - INFO - Counted 190575 unique concept pairs
+2026-02-04 20:21:02,915 - src.semantic_network - INFO - Built graph: 2733 nodes, 8508 edges (threshold=2)
+2026-02-04 20:21:02,922 - src.semantic_network - INFO - Counted 621 unique concept pairs
+2026-02-04 20:21:02,923 - src.semantic_network - INFO - Built graph: 67 nodes, 112 edges (threshold=2)
+2026-02-04 20:21:02,924 - src.semantic_network - INFO - Counted 958 unique concept pairs
+2026-02-04 20:21:02,924 - src.semantic_network - INFO - Built graph: 68 nodes, 128 edges (threshold=2)
+2026-02-04 20:21:02,974 - src.semantic_network - INFO - Counted 68433 unique concept pairs
+2026-02-04 20:21:02,984 - src.semantic_network - INFO - Built graph: 750 nodes, 1173 edges (threshold=2)
+2026-02-04 20:21:03,551 - src.semantic_network - INFO - Counted 336011 unique concept pairs
+2026-02-04 20:21:03,817 - src.semantic_network - INFO - Built graph: 6780 nodes, 160902 edges (threshold=2)
+2026-02-04 20:21:03,873 - src.semantic_network - INFO - Counted 56624 unique concept pairs
+2026-02-04 20:21:03,895 - src.semantic_network - INFO - Built graph: 1841 nodes, 10586 edges (threshold=2)
+2026-02-04 20:21:03,898 - src.semantic_network - INFO - Counted 2143 unique concept pairs
+2026-02-04 20:21:03,899 - src.semantic_network - INFO - Built graph: 120 nodes, 171 edges (threshold=2)
+2026-02-04 20:21:03,951 - src.semantic_network - INFO - Counted 60743 unique concept pairs
+2026-02-04 20:21:03,977 - src.semantic_network - INFO - Built graph: 1856 nodes, 16947 edges (threshold=2)
+2026-02-04 20:21:03,982 - src.semantic_network - INFO - Counted 4238 unique concept pairs
+2026-02-04 20:21:03,983 - src.semantic_network - INFO - Built graph: 195 nodes, 490 edges (threshold=2)
+2026-02-04 20:21:04,003 - src.semantic_network - INFO - Counted 23412 unique concept pairs
+2026-02-04 20:21:04,011 - src.semantic_network - INFO - Built graph: 957 nodes, 4862 edges (threshold=2)
+2026-02-04 20:21:05,279 - src.semantic_network - INFO - Counted 740391 unique concept pairs
+2026-02-04 20:21:05,771 - src.semantic_network - INFO - Built graph: 10479 nodes, 253814 edges (threshold=2)
+2026-02-04 20:21:05,804 - src.semantic_network - INFO - Counted 3632 unique concept pairs
+2026-02-04 20:21:05,805 - src.semantic_network - INFO - Built graph: 27 nodes, 37 edges (threshold=2)
+2026-02-04 20:21:05,863 - src.semantic_network - INFO - Counted 59073 unique concept pairs
+2026-02-04 20:21:05,880 - src.semantic_network - INFO - Built graph: 1603 nodes, 10005 edges (threshold=2)
+2026-02-04 20:21:05,895 - src.semantic_network - INFO - Counted 19187 unique concept pairs
+2026-02-04 20:21:05,900 - src.semantic_network - INFO - Built graph: 777 nodes, 2602 edges (threshold=2)
+2026-02-04 20:21:05,914 - src.semantic_network - INFO - Counted 15981 unique concept pairs
+2026-02-04 20:21:05,919 - src.semantic_network - INFO - Built graph: 668 nodes, 3110 edges (threshold=2)
+2026-02-04 20:21:05,986 - src.semantic_network - INFO - Counted 78573 unique concept pairs
+2026-02-04 20:21:06,019 - src.semantic_network - INFO - Built graph: 2288 nodes, 16261 edges (threshold=2)
+2026-02-04 20:21:06,024 - src.semantic_network - INFO - Counted 1839 unique concept pairs
+2026-02-04 20:21:06,025 - src.semantic_network - INFO - Built graph: 86 nodes, 142 edges (threshold=2)
+2026-02-04 20:21:06,026 - src.semantic_network - INFO - Counted 1335 unique concept pairs
+2026-02-04 20:21:06,026 - src.semantic_network - INFO - Built graph: 75 nodes, 173 edges (threshold=2)
+2026-02-04 20:21:06,055 - src.semantic_network - INFO - Counted 36991 unique concept pairs
+2026-02-04 20:21:06,068 - src.semantic_network - INFO - Built graph: 1230 nodes, 6418 edges (threshold=2)
+2026-02-04 20:21:06,071 - __main__ - INFO - Built 44 institution networks
+2026-02-04 20:21:06,071 - __main__ - INFO - ============================================================
+2026-02-04 20:21:06,071 - __main__ - INFO - STEP 4: Exporting Networks
+2026-02-04 20:21:06,071 - __main__ - INFO - ============================================================
+2026-02-04 20:21:07,116 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\PRIVATE_group
+2026-02-04 20:21:07,123 - __main__ - INFO - Exported PRIVATE group network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\PRIVATE_group
+2026-02-04 20:21:20,181 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\EU_group
+2026-02-04 20:21:20,332 - __main__ - INFO - Exported EU group network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\EU_group
+2026-02-04 20:21:20,340 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_BlackBerry
+2026-02-04 20:21:21,012 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Brookings__Centre_for_European_Policy_Studies
+2026-02-04 20:21:21,197 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Bars_and_Law_Societies_of_Europe__CCBE_
+2026-02-04 20:21:22,175 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CAHAI_
+2026-02-04 20:21:22,339 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CDBIO_
+2026-02-04 20:21:22,539 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CDCJ_
+2026-02-04 20:21:22,563 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CDPC_
+2026-02-04 20:21:22,651 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CEPEJ_
+2026-02-04 20:21:22,690 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Commissioner_for_Human_Rights_
+2026-02-04 20:21:23,207 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Consultative_Committee_of_the_C
+2026-02-04 20:21:23,321 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__ECRI_
+2026-02-04 20:21:23,783 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Education_Department_
+2026-02-04 20:21:24,132 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Eurimages_
+2026-02-04 20:21:25,226 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__European_Audiovisual_Observator
+2026-02-04 20:21:25,568 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__MSI-AUT_
+2026-02-04 20:21:25,700 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__MSI-NET_
+2026-02-04 20:21:25,713 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Parliamentary_Assembly_
+2026-02-04 20:21:26,493 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Youth_Department_
+2026-02-04 20:21:26,504 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe_and_Croatian_Presidency_of_the_C
+2026-02-04 20:21:26,517 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe_and_Finnish_Presidency_of_the_Co
+2026-02-04 20:21:26,684 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__European_Commission_for_the_eff
+2026-02-04 20:21:26,726 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_the_European_Union
+2026-02-04 20:21:26,735 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Deutsche_Telekom
+2026-02-04 20:21:26,959 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_EUROCONTROL
+2026-02-04 20:21:27,822 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission
+2026-02-04 20:21:28,051 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__AI_HLEG_
+2026-02-04 20:21:28,067 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__DG_for_Education__Youth__Spor
+2026-02-04 20:21:28,079 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__European_network_of_legal_exp
+2026-02-04 20:21:28,126 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__Expert_group_on_liability_and
+2026-02-04 20:21:32,718 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__Joint_Research_Centre__AI_Wat
+2026-02-04 20:21:32,965 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__Joint_Research_Centre_
+2026-02-04 20:21:32,980 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__European_Group_on_Ethics_in_S
+2026-02-04 20:21:33,287 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__European_Investment_Bank
+2026-02-04 20:21:33,308 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Digital_Rights__EDRi_
+2026-02-04 20:21:33,404 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Law_Institute__ELI_
+2026-02-04 20:21:40,982 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Parliament
+2026-02-04 20:21:41,087 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Union
+2026-02-04 20:21:41,370 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Google
+2026-02-04 20:21:41,424 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_IBM
+2026-02-04 20:21:41,486 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Intel_Corporation
+2026-02-04 20:21:41,785 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Microsoft
+2026-02-04 20:21:41,800 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Telefonica_Executive_Committee
+2026-02-04 20:21:41,811 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Telia_Company
+2026-02-04 20:21:41,944 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_The_Alan_Turing_Institute__Council_of_Europe
+2026-02-04 20:21:41,945 - __main__ - INFO - Exported 44 institution networks
+2026-02-04 20:21:41,945 - __main__ - INFO - ============================================================
+2026-02-04 20:21:41,945 - __main__ - INFO - STEP 5: Computing Overlaps
+2026-02-04 20:21:41,945 - __main__ - INFO - ============================================================
+2026-02-04 20:21:41,950 - src.semantic_network - INFO - Selected 373 top concepts (top 15% of 2490 concepts with degree >= 2)
+2026-02-04 20:21:41,950 - __main__ - INFO - Selected 373 top concepts from PRIVATE network
+2026-02-04 20:21:41,958 - __main__ - INFO - Analyzing 373 concepts (present in both networks)
+2026-02-04 20:23:41,860 - src.concept_centered - INFO - Computed overlaps for 373 concepts, 373 with valid values
+2026-02-04 20:23:41,883 - __main__ - INFO - Saved overlaps to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\overlaps.csv
+2026-02-04 20:23:41,883 - __main__ - INFO - ============================================================
+2026-02-04 20:23:41,883 - __main__ - INFO - STEP 6: Generating Figures
+2026-02-04 20:23:41,884 - __main__ - INFO - ============================================================
+2026-02-04 20:23:41,897 - src.visualization - INFO - Plotting 373 concepts
+2026-02-04 20:23:44,152 - src.visualization - INFO - Saved scatter plot to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\figure3_overlap_scatter.png
+2026-02-04 20:23:44,153 - __main__ - INFO - Generated Figure 3: C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\figure3_overlap_scatter.png
+2026-02-04 20:23:44,188 - src.visualization - INFO - Selected 3 interesting concepts: ['involve(v)', 'board(n)', 'customer(n)']
+2026-02-04 20:23:44,188 - __main__ - INFO - Selected concepts for visualization: ['involve(v)', 'board(n)', 'customer(n)']
+2026-02-04 20:24:09,484 - src.visualization - INFO - Saved concept visualization to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\concept_involve_v_unionlayout.png
+2026-02-04 20:24:11,440 - src.concept_centered - INFO - Exported concept-centered network for 'involve(v)' (EU)
+2026-02-04 20:24:11,508 - src.concept_centered - INFO - Exported concept-centered network for 'involve(v)' (PRIVATE)
+2026-02-04 20:24:14,341 - src.visualization - INFO - Saved concept visualization to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\concept_board_n_unionlayout.png
+2026-02-04 20:24:14,463 - src.concept_centered - INFO - Exported concept-centered network for 'board(n)' (EU)
+2026-02-04 20:24:14,474 - src.concept_centered - INFO - Exported concept-centered network for 'board(n)' (PRIVATE)
+2026-02-04 20:24:22,795 - src.visualization - INFO - Saved concept visualization to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\concept_customer_n_unionlayout.png
+2026-02-04 20:24:23,387 - src.concept_centered - INFO - Exported concept-centered network for 'customer(n)' (EU)
+2026-02-04 20:24:23,436 - src.concept_centered - INFO - Exported concept-centered network for 'customer(n)' (PRIVATE)
+2026-02-04 20:24:23,772 - __main__ - INFO - Generated 3 concept visualizations
+2026-02-04 20:24:23,772 - __main__ - INFO - ============================================================
+2026-02-04 20:24:23,772 - __main__ - INFO - PIPELINE COMPLETE
+2026-02-04 20:24:23,772 - __main__ - INFO - ============================================================
+2026-02-04 20:24:23,773 - __main__ - INFO - Outputs saved to: C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs
+2026-02-04 20:24:23,773 - __main__ - INFO - Selected concepts: ['involve(v)', 'board(n)', 'customer(n)']
+2026-02-05 01:55:27,673 - __main__ - INFO - ============================================================
+2026-02-05 01:55:27,674 - __main__ - INFO - CONCEPT-CENTERED SEMANTIC NETWORK ANALYSIS
+2026-02-05 01:55:27,674 - __main__ - INFO - ============================================================
+2026-02-05 01:55:27,674 - __main__ - INFO - Window size: 8
+2026-02-05 01:55:27,674 - __main__ - INFO - Threshold: 2
+2026-02-05 01:55:27,675 - __main__ - INFO - Top percent: 0.15
+2026-02-05 01:55:27,675 - __main__ - INFO - Reference group: EU
+2026-02-05 01:55:27,675 - __main__ - INFO - Focal group: PRIVATE
+2026-02-05 01:55:27,675 - __main__ - INFO - 
+2026-02-05 01:55:27,677 - __main__ - INFO - ============================================================
+2026-02-05 01:55:27,677 - __main__ - INFO - STEP 1: Loading Dataset
+2026-02-05 01:55:27,677 - __main__ - INFO - ============================================================
+2026-02-05 01:55:27,737 - src.data_loader - INFO - Loaded 730 manifesto records
+2026-02-05 01:55:27,744 - src.data_loader - INFO - After status filter: 437 documents
+2026-02-05 01:55:27,747 - src.data_loader - INFO - Loaded 307 institution mappings
+2026-02-05 01:55:27,770 - src.data_loader - INFO - After group filter (['EU', 'PRIVATE']): 136 documents
+2026-02-05 01:55:27,770 - src.data_loader - INFO - Loading texts from C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\data\texts...
+2026-02-05 01:55:28,033 - src.data_loader - INFO - Loaded 105 documents with text (31 empty/short texts removed)
+2026-02-05 01:55:28,046 - __main__ - INFO - Dataset statistics:
+2026-02-05 01:55:28,047 - __main__ - INFO -   total_documents: 105
+2026-02-05 01:55:28,047 - __main__ - INFO -   unique_institutions: 44
+2026-02-05 01:55:28,047 - __main__ - INFO -   documents_by_group: {'EU': 85, 'PRIVATE': 20}
+2026-02-05 01:55:28,047 - __main__ - INFO -   institutions_by_group: {'EU': 36, 'PRIVATE': 8}
+2026-02-05 01:55:28,047 - __main__ - INFO -   total_text_chars: 18790758
+2026-02-05 01:55:28,048 - __main__ - INFO -   avg_text_length: 178959.6
+2026-02-05 01:55:28,066 - __main__ - INFO - ============================================================
+2026-02-05 01:55:28,066 - __main__ - INFO - STEP 2: Extracting Concepts
+2026-02-05 01:55:28,066 - __main__ - INFO - ============================================================
+2026-02-05 01:55:28,787 - src.nlp_processor - INFO - Loaded spaCy model: en_core_web_sm
+2026-02-05 01:55:28,787 - __main__ - INFO - Processing 105 documents...
+2026-02-05 01:55:28,787 - src.nlp_processor - INFO - Processing 105 documents...
+2026-02-05 02:18:31,539 - src.nlp_processor - INFO - Processed 105 documents
+2026-02-05 02:18:31,541 - src.nlp_processor - INFO - Total sentences: 81061
+2026-02-05 02:18:31,541 - src.nlp_processor - INFO - Total concept tokens: 942792
+2026-02-05 02:18:31,541 - src.nlp_processor - INFO - Unique concepts: 68950
+2026-02-05 02:18:31,619 - __main__ - INFO -   PRIVATE: 20 documents
+2026-02-05 02:18:31,625 - __main__ - INFO -   EU: 85 documents
+2026-02-05 02:18:31,828 - __main__ - INFO - ============================================================
+2026-02-05 02:18:31,828 - __main__ - INFO - STEP 3: Building Semantic Networks
+2026-02-05 02:18:31,828 - __main__ - INFO - ============================================================
+2026-02-05 02:18:31,828 - __main__ - INFO - Parameters: window_size=8, threshold=2
+2026-02-05 02:18:31,828 - src.semantic_network - INFO - SemanticNetworkBuilder initialized: window_size=8, threshold=2
+2026-02-05 02:18:31,828 - __main__ - INFO - Building network for group: PRIVATE
+2026-02-05 02:18:31,991 - src.semantic_network - INFO - Counted 158436 unique concept pairs
+2026-02-05 02:18:32,068 - src.semantic_network - INFO - Built graph: 3351 nodes, 35928 edges (threshold=2)
+2026-02-05 02:18:32,113 - __main__ - INFO -   PRIVATE: 3351 nodes, 35928 edges
+2026-02-05 02:18:32,113 - __main__ - INFO - Building network for group: EU
+2026-02-05 02:18:36,439 - src.semantic_network - INFO - Counted 1937130 unique concept pairs
+2026-02-05 02:18:37,771 - src.semantic_network - INFO - Built graph: 23107 nodes, 611405 edges (threshold=2)
+2026-02-05 02:18:38,211 - __main__ - INFO -   EU: 23107 nodes, 611405 edges
+2026-02-05 02:18:38,212 - src.semantic_network - INFO - Counted 619 unique concept pairs
+2026-02-05 02:18:38,212 - src.semantic_network - INFO - Built graph: 26 nodes, 30 edges (threshold=2)
+2026-02-05 02:18:38,293 - src.semantic_network - INFO - Counted 72151 unique concept pairs
+2026-02-05 02:18:38,328 - src.semantic_network - INFO - Built graph: 2012 nodes, 19482 edges (threshold=2)
+2026-02-05 02:18:38,378 - src.semantic_network - INFO - Counted 48872 unique concept pairs
+2026-02-05 02:18:38,405 - src.semantic_network - INFO - Built graph: 1655 nodes, 11965 edges (threshold=2)
+2026-02-05 02:18:38,593 - src.semantic_network - INFO - Counted 168046 unique concept pairs
+2026-02-05 02:18:38,706 - src.semantic_network - INFO - Built graph: 3696 nodes, 41453 edges (threshold=2)
+2026-02-05 02:18:38,752 - src.semantic_network - INFO - Counted 48763 unique concept pairs
+2026-02-05 02:18:38,784 - src.semantic_network - INFO - Built graph: 1708 nodes, 9670 edges (threshold=2)
+2026-02-05 02:18:38,859 - src.semantic_network - INFO - Counted 45520 unique concept pairs
+2026-02-05 02:18:38,888 - src.semantic_network - INFO - Built graph: 1773 nodes, 13860 edges (threshold=2)
+2026-02-05 02:18:38,895 - src.semantic_network - INFO - Counted 7100 unique concept pairs
+2026-02-05 02:18:38,897 - src.semantic_network - INFO - Built graph: 321 nodes, 1077 edges (threshold=2)
+2026-02-05 02:18:38,922 - src.semantic_network - INFO - Counted 30010 unique concept pairs
+2026-02-05 02:18:38,933 - src.semantic_network - INFO - Built graph: 1118 nodes, 5598 edges (threshold=2)
+2026-02-05 02:18:38,943 - src.semantic_network - INFO - Counted 10111 unique concept pairs
+2026-02-05 02:18:38,946 - src.semantic_network - INFO - Built graph: 473 nodes, 2388 edges (threshold=2)
+2026-02-05 02:18:38,975 - src.semantic_network - INFO - Counted 32636 unique concept pairs
+2026-02-05 02:18:38,986 - src.semantic_network - INFO - Built graph: 1143 nodes, 6196 edges (threshold=2)
+2026-02-05 02:18:39,013 - src.semantic_network - INFO - Counted 29818 unique concept pairs
+2026-02-05 02:18:39,024 - src.semantic_network - INFO - Built graph: 1298 nodes, 6026 edges (threshold=2)
+2026-02-05 02:18:39,100 - src.semantic_network - INFO - Counted 71698 unique concept pairs
+2026-02-05 02:18:39,142 - src.semantic_network - INFO - Built graph: 2553 nodes, 14979 edges (threshold=2)
+2026-02-05 02:18:39,196 - src.semantic_network - INFO - Counted 62769 unique concept pairs
+2026-02-05 02:18:39,221 - src.semantic_network - INFO - Built graph: 1903 nodes, 11138 edges (threshold=2)
+2026-02-05 02:18:39,332 - src.semantic_network - INFO - Counted 134066 unique concept pairs
+2026-02-05 02:18:39,377 - src.semantic_network - INFO - Built graph: 3398 nodes, 20820 edges (threshold=2)
+2026-02-05 02:18:39,466 - src.semantic_network - INFO - Counted 92002 unique concept pairs
+2026-02-05 02:18:39,502 - src.semantic_network - INFO - Built graph: 2428 nodes, 18024 edges (threshold=2)
+2026-02-05 02:18:39,532 - src.semantic_network - INFO - Counted 34311 unique concept pairs
+2026-02-05 02:18:39,543 - src.semantic_network - INFO - Built graph: 1191 nodes, 5652 edges (threshold=2)
+2026-02-05 02:18:39,546 - src.semantic_network - INFO - Counted 2438 unique concept pairs
+2026-02-05 02:18:39,546 - src.semantic_network - INFO - Built graph: 139 nodes, 235 edges (threshold=2)
+2026-02-05 02:18:39,607 - src.semantic_network - INFO - Counted 64396 unique concept pairs
+2026-02-05 02:18:39,635 - src.semantic_network - INFO - Built graph: 2216 nodes, 14020 edges (threshold=2)
+2026-02-05 02:18:39,639 - src.semantic_network - INFO - Counted 2461 unique concept pairs
+2026-02-05 02:18:39,639 - src.semantic_network - INFO - Built graph: 82 nodes, 79 edges (threshold=2)
+2026-02-05 02:18:39,640 - src.semantic_network - INFO - Counted 1903 unique concept pairs
+2026-02-05 02:18:39,641 - src.semantic_network - INFO - Built graph: 48 nodes, 76 edges (threshold=2)
+2026-02-05 02:18:39,686 - src.semantic_network - INFO - Counted 54220 unique concept pairs
+2026-02-05 02:18:39,704 - src.semantic_network - INFO - Built graph: 1834 nodes, 8539 edges (threshold=2)
+2026-02-05 02:18:39,713 - src.semantic_network - INFO - Counted 10813 unique concept pairs
+2026-02-05 02:18:39,716 - src.semantic_network - INFO - Built graph: 465 nodes, 1626 edges (threshold=2)
+2026-02-05 02:18:39,717 - src.semantic_network - INFO - Counted 279 unique concept pairs
+2026-02-05 02:18:39,717 - src.semantic_network - INFO - Built graph: 26 nodes, 36 edges (threshold=2)
+2026-02-05 02:18:39,768 - src.semantic_network - INFO - Counted 53741 unique concept pairs
+2026-02-05 02:18:39,791 - src.semantic_network - INFO - Built graph: 1593 nodes, 12377 edges (threshold=2)
+2026-02-05 02:18:39,886 - src.semantic_network - INFO - Counted 111900 unique concept pairs
+2026-02-05 02:18:39,917 - src.semantic_network - INFO - Built graph: 2595 nodes, 14319 edges (threshold=2)
+2026-02-05 02:18:40,057 - src.semantic_network - INFO - Counted 190575 unique concept pairs
+2026-02-05 02:18:40,104 - src.semantic_network - INFO - Built graph: 2733 nodes, 8508 edges (threshold=2)
+2026-02-05 02:18:40,112 - src.semantic_network - INFO - Counted 621 unique concept pairs
+2026-02-05 02:18:40,112 - src.semantic_network - INFO - Built graph: 67 nodes, 112 edges (threshold=2)
+2026-02-05 02:18:40,113 - src.semantic_network - INFO - Counted 958 unique concept pairs
+2026-02-05 02:18:40,113 - src.semantic_network - INFO - Built graph: 68 nodes, 128 edges (threshold=2)
+2026-02-05 02:18:40,159 - src.semantic_network - INFO - Counted 68433 unique concept pairs
+2026-02-05 02:18:40,166 - src.semantic_network - INFO - Built graph: 750 nodes, 1173 edges (threshold=2)
+2026-02-05 02:18:40,744 - src.semantic_network - INFO - Counted 336011 unique concept pairs
+2026-02-05 02:18:41,014 - src.semantic_network - INFO - Built graph: 6780 nodes, 160902 edges (threshold=2)
+2026-02-05 02:18:41,072 - src.semantic_network - INFO - Counted 56624 unique concept pairs
+2026-02-05 02:18:41,099 - src.semantic_network - INFO - Built graph: 1841 nodes, 10586 edges (threshold=2)
+2026-02-05 02:18:41,103 - src.semantic_network - INFO - Counted 2143 unique concept pairs
+2026-02-05 02:18:41,103 - src.semantic_network - INFO - Built graph: 120 nodes, 171 edges (threshold=2)
+2026-02-05 02:18:41,164 - src.semantic_network - INFO - Counted 60743 unique concept pairs
+2026-02-05 02:18:41,194 - src.semantic_network - INFO - Built graph: 1856 nodes, 16947 edges (threshold=2)
+2026-02-05 02:18:41,198 - src.semantic_network - INFO - Counted 4238 unique concept pairs
+2026-02-05 02:18:41,199 - src.semantic_network - INFO - Built graph: 195 nodes, 490 edges (threshold=2)
+2026-02-05 02:18:41,219 - src.semantic_network - INFO - Counted 23412 unique concept pairs
+2026-02-05 02:18:41,228 - src.semantic_network - INFO - Built graph: 957 nodes, 4862 edges (threshold=2)
+2026-02-05 02:18:42,569 - src.semantic_network - INFO - Counted 740391 unique concept pairs
+2026-02-05 02:18:43,079 - src.semantic_network - INFO - Built graph: 10479 nodes, 253814 edges (threshold=2)
+2026-02-05 02:18:43,109 - src.semantic_network - INFO - Counted 3632 unique concept pairs
+2026-02-05 02:18:43,110 - src.semantic_network - INFO - Built graph: 27 nodes, 37 edges (threshold=2)
+2026-02-05 02:18:43,159 - src.semantic_network - INFO - Counted 59073 unique concept pairs
+2026-02-05 02:18:43,180 - src.semantic_network - INFO - Built graph: 1603 nodes, 10005 edges (threshold=2)
+2026-02-05 02:18:43,197 - src.semantic_network - INFO - Counted 19187 unique concept pairs
+2026-02-05 02:18:43,203 - src.semantic_network - INFO - Built graph: 777 nodes, 2602 edges (threshold=2)
+2026-02-05 02:18:43,216 - src.semantic_network - INFO - Counted 15981 unique concept pairs
+2026-02-05 02:18:43,221 - src.semantic_network - INFO - Built graph: 668 nodes, 3110 edges (threshold=2)
+2026-02-05 02:18:43,295 - src.semantic_network - INFO - Counted 78573 unique concept pairs
+2026-02-05 02:18:43,329 - src.semantic_network - INFO - Built graph: 2288 nodes, 16261 edges (threshold=2)
+2026-02-05 02:18:43,333 - src.semantic_network - INFO - Counted 1839 unique concept pairs
+2026-02-05 02:18:43,333 - src.semantic_network - INFO - Built graph: 86 nodes, 142 edges (threshold=2)
+2026-02-05 02:18:43,334 - src.semantic_network - INFO - Counted 1335 unique concept pairs
+2026-02-05 02:18:43,335 - src.semantic_network - INFO - Built graph: 75 nodes, 173 edges (threshold=2)
+2026-02-05 02:18:43,364 - src.semantic_network - INFO - Counted 36991 unique concept pairs
+2026-02-05 02:18:43,378 - src.semantic_network - INFO - Built graph: 1230 nodes, 6418 edges (threshold=2)
+2026-02-05 02:18:43,379 - __main__ - INFO - Built 44 institution networks
+2026-02-05 02:18:43,379 - __main__ - INFO - ============================================================
+2026-02-05 02:18:43,379 - __main__ - INFO - STEP 4: Exporting Networks
+2026-02-05 02:18:43,379 - __main__ - INFO - ============================================================
+2026-02-05 02:18:44,410 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\PRIVATE_group
+2026-02-05 02:18:44,415 - __main__ - INFO - Exported PRIVATE group network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\PRIVATE_group
+2026-02-05 02:18:57,623 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\EU_group
+2026-02-05 02:18:57,750 - __main__ - INFO - Exported EU group network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\EU_group
+2026-02-05 02:18:57,758 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_BlackBerry
+2026-02-05 02:18:58,482 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Brookings__Centre_for_European_Policy_Studies
+2026-02-05 02:18:58,673 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Bars_and_Law_Societies_of_Europe__CCBE_
+2026-02-05 02:18:59,664 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CAHAI_
+2026-02-05 02:18:59,828 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CDBIO_
+2026-02-05 02:19:00,039 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CDCJ_
+2026-02-05 02:19:00,081 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CDPC_
+2026-02-05 02:19:00,180 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__CEPEJ_
+2026-02-05 02:19:00,224 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Commissioner_for_Human_Rights_
+2026-02-05 02:19:00,686 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Consultative_Committee_of_the_C
+2026-02-05 02:19:00,790 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__ECRI_
+2026-02-05 02:19:01,038 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Education_Department_
+2026-02-05 02:19:01,262 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Eurimages_
+2026-02-05 02:19:01,961 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__European_Audiovisual_Observator
+2026-02-05 02:19:02,245 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__MSI-AUT_
+2026-02-05 02:19:02,341 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__MSI-NET_
+2026-02-05 02:19:02,354 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Parliamentary_Assembly_
+2026-02-05 02:19:02,926 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__Youth_Department_
+2026-02-05 02:19:02,938 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe_and_Croatian_Presidency_of_the_C
+2026-02-05 02:19:02,946 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe_and_Finnish_Presidency_of_the_Co
+2026-02-05 02:19:03,086 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_Europe__European_Commission_for_the_eff
+2026-02-05 02:19:03,120 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Council_of_the_European_Union
+2026-02-05 02:19:03,127 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Deutsche_Telekom
+2026-02-05 02:19:03,329 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_EUROCONTROL
+2026-02-05 02:19:03,930 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission
+2026-02-05 02:19:04,094 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__AI_HLEG_
+2026-02-05 02:19:04,104 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__DG_for_Education__Youth__Spor
+2026-02-05 02:19:04,111 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__European_network_of_legal_exp
+2026-02-05 02:19:04,142 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__Expert_group_on_liability_and
+2026-02-05 02:19:07,878 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__Joint_Research_Centre__AI_Wat
+2026-02-05 02:19:08,072 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__Joint_Research_Centre_
+2026-02-05 02:19:08,091 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__European_Group_on_Ethics_in_S
+2026-02-05 02:19:08,374 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Commission__European_Investment_Bank
+2026-02-05 02:19:08,394 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Digital_Rights__EDRi_
+2026-02-05 02:19:08,477 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Law_Institute__ELI_
+2026-02-05 02:19:14,647 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Parliament
+2026-02-05 02:19:14,708 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_European_Union
+2026-02-05 02:19:14,863 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Google
+2026-02-05 02:19:14,919 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_IBM
+2026-02-05 02:19:14,977 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Intel_Corporation
+2026-02-05 02:19:15,247 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Microsoft
+2026-02-05 02:19:15,260 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Telefonica_Executive_Committee
+2026-02-05 02:19:15,269 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_Telia_Company
+2026-02-05 02:19:15,383 - src.semantic_network - INFO - Exported network to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\networks\institution_The_Alan_Turing_Institute__Council_of_Europe
+2026-02-05 02:19:15,384 - __main__ - INFO - Exported 44 institution networks
+2026-02-05 02:19:15,384 - __main__ - INFO - ============================================================
+2026-02-05 02:19:15,384 - __main__ - INFO - STEP 5: Computing Overlaps
+2026-02-05 02:19:15,385 - __main__ - INFO - ============================================================
+2026-02-05 02:19:15,389 - src.semantic_network - INFO - Selected 373 top concepts (top 15% of 2490 concepts with degree >= 2)
+2026-02-05 02:19:15,389 - __main__ - INFO - Selected 373 top concepts from PRIVATE network
+2026-02-05 02:19:15,396 - __main__ - INFO - Analyzing 373 concepts (present in both networks)
+2026-02-05 02:21:23,365 - src.concept_centered - INFO - Computed overlaps for 373 concepts, 373 with valid values
+2026-02-05 02:21:23,385 - __main__ - INFO - Saved overlaps to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\overlaps.csv
+2026-02-05 02:21:23,385 - __main__ - INFO - ============================================================
+2026-02-05 02:21:23,385 - __main__ - INFO - STEP 6: Generating Figures
+2026-02-05 02:21:23,385 - __main__ - INFO - ============================================================
+2026-02-05 02:21:23,400 - src.visualization - INFO - Plotting 373 concepts
+2026-02-05 02:21:26,947 - src.visualization - INFO - Saved scatter plot to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\figure3_overlap_scatter.png
+2026-02-05 02:21:26,947 - __main__ - INFO - Generated Figure 3: C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\figure3_overlap_scatter.png
+2026-02-05 02:21:26,983 - src.visualization - INFO - Selected 3 interesting concepts: ['involve(v)', 'board(n)', 'useful(a)']
+2026-02-05 02:21:26,983 - __main__ - INFO - Selected concepts for visualization: ['involve(v)', 'board(n)', 'useful(a)']
+2026-02-05 02:21:57,366 - src.visualization - INFO - Saved concept visualization to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\concept_involve_v_unionlayout.png
+2026-02-05 02:21:59,396 - src.visualization - INFO - Saved concept visualization to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\concept_board_n_unionlayout.png
+2026-02-05 02:22:08,343 - src.visualization - INFO - Saved concept visualization to C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\figures\concept_useful_a_unionlayout.png
+2026-02-05 02:22:08,344 - __main__ - INFO - Generated 3 concept visualizations
+2026-02-05 02:22:08,344 - __main__ - INFO - ============================================================
+2026-02-05 02:22:08,344 - __main__ - INFO - STEP 7: Exporting ALL Concept-Centered Networks
+2026-02-05 02:22:08,344 - __main__ - INFO - ============================================================
+2026-02-05 02:22:08,344 - __main__ - INFO - Exporting concept-centered networks for 373 concepts...
+2026-02-05 02:22:10,072 - src.concept_centered - INFO - Exported concept-centered network for 'question(n)' (EU)
+2026-02-05 02:22:10,153 - src.concept_centered - INFO - Exported concept-centered network for 'question(n)' (PRIVATE)
+2026-02-05 02:22:11,601 - src.concept_centered - INFO - Exported concept-centered network for 'useful(a)' (EU)
+2026-02-05 02:22:11,633 - src.concept_centered - INFO - Exported concept-centered network for 'useful(a)' (PRIVATE)
+2026-02-05 02:22:14,473 - src.concept_centered - INFO - Exported concept-centered network for 'important(a)' (EU)
+2026-02-05 02:22:14,604 - src.concept_centered - INFO - Exported concept-centered network for 'important(a)' (PRIVATE)
+2026-02-05 02:22:15,726 - src.concept_centered - INFO - Exported concept-centered network for 'tab(n)' (EU)
+2026-02-05 02:22:15,741 - src.concept_centered - INFO - Exported concept-centered network for 'tab(n)' (PRIVATE)
+2026-02-05 02:22:16,543 - src.concept_centered - INFO - Exported concept-centered network for 'demand(n)' (EU)
+2026-02-05 02:22:16,581 - src.concept_centered - INFO - Exported concept-centered network for 'demand(n)' (PRIVATE)
+2026-02-05 02:22:18,169 - src.concept_centered - INFO - Exported concept-centered network for 'encourage(v)' (EU)
+2026-02-05 02:22:18,219 - src.concept_centered - INFO - Exported concept-centered network for 'encourage(v)' (PRIVATE)
+2026-02-05 02:22:19,671 - src.concept_centered - INFO - Exported concept-centered network for 'search(n)' (EU)
+2026-02-05 02:22:19,703 - src.concept_centered - INFO - Exported concept-centered network for 'search(n)' (PRIVATE)
+2026-02-05 02:22:21,827 - src.concept_centered - INFO - Exported concept-centered network for 'human(n)' (EU)
+2026-02-05 02:22:21,895 - src.concept_centered - INFO - Exported concept-centered network for 'human(n)' (PRIVATE)
+2026-02-05 02:22:24,560 - src.concept_centered - INFO - Exported concept-centered network for 'privacy(n)' (EU)
+2026-02-05 02:22:24,693 - src.concept_centered - INFO - Exported concept-centered network for 'privacy(n)' (PRIVATE)
+2026-02-05 02:22:27,942 - src.concept_centered - INFO - Exported concept-centered network for 'help(v)' (EU)
+2026-02-05 02:22:28,112 - src.concept_centered - INFO - Exported concept-centered network for 'help(v)' (PRIVATE)
+2026-02-05 02:22:30,926 - src.concept_centered - INFO - Exported concept-centered network for 'deployment(n)' (EU)
+2026-02-05 02:22:30,977 - src.concept_centered - INFO - Exported concept-centered network for 'deployment(n)' (PRIVATE)
+2026-02-05 02:22:33,206 - src.concept_centered - INFO - Exported concept-centered network for 'creation(n)' (EU)
+2026-02-05 02:22:33,256 - src.concept_centered - INFO - Exported concept-centered network for 'creation(n)' (PRIVATE)
+2026-02-05 02:22:34,572 - src.concept_centered - INFO - Exported concept-centered network for 'report(v)' (EU)
+2026-02-05 02:22:34,595 - src.concept_centered - INFO - Exported concept-centered network for 'report(v)' (PRIVATE)
+2026-02-05 02:22:37,726 - src.concept_centered - INFO - Exported concept-centered network for 'require(v)' (EU)
+2026-02-05 02:22:37,853 - src.concept_centered - INFO - Exported concept-centered network for 'require(v)' (PRIVATE)
+2026-02-05 02:22:41,832 - src.concept_centered - INFO - Exported concept-centered network for 'need(n)' (EU)
+2026-02-05 02:22:41,943 - src.concept_centered - INFO - Exported concept-centered network for 'need(n)' (PRIVATE)
+2026-02-05 02:22:45,629 - src.concept_centered - INFO - Exported concept-centered network for 'algorithm(n)' (EU)
+2026-02-05 02:22:45,710 - src.concept_centered - INFO - Exported concept-centered network for 'algorithm(n)' (PRIVATE)
+2026-02-05 02:22:48,083 - src.concept_centered - INFO - Exported concept-centered network for 'likely(a)' (EU)
+2026-02-05 02:22:48,134 - src.concept_centered - INFO - Exported concept-centered network for 'likely(a)' (PRIVATE)
+2026-02-05 02:22:50,860 - src.concept_centered - INFO - Exported concept-centered network for 'content(n)' (EU)
+2026-02-05 02:22:50,937 - src.concept_centered - INFO - Exported concept-centered network for 'content(n)' (PRIVATE)
+2026-02-05 02:22:52,956 - src.concept_centered - INFO - Exported concept-centered network for 'medical(a)' (EU)
+2026-02-05 02:22:52,988 - src.concept_centered - INFO - Exported concept-centered network for 'medical(a)' (PRIVATE)
+2026-02-05 02:22:54,424 - src.concept_centered - INFO - Exported concept-centered network for 'surveillance(n)' (EU)
+2026-02-05 02:22:54,457 - src.concept_centered - INFO - Exported concept-centered network for 'surveillance(n)' (PRIVATE)
+2026-02-05 02:22:56,884 - src.concept_centered - INFO - Exported concept-centered network for 'education(n)' (EU)
+2026-02-05 02:22:56,954 - src.concept_centered - INFO - Exported concept-centered network for 'education(n)' (PRIVATE)
+2026-02-05 02:23:00,486 - src.concept_centered - INFO - Exported concept-centered network for 'need(v)' (EU)
+2026-02-05 02:23:00,630 - src.concept_centered - INFO - Exported concept-centered network for 'need(v)' (PRIVATE)
+2026-02-05 02:23:02,844 - src.concept_centered - INFO - Exported concept-centered network for 'societal(a)' (EU)
+2026-02-05 02:23:02,904 - src.concept_centered - INFO - Exported concept-centered network for 'societal(a)' (PRIVATE)
+2026-02-05 02:23:05,183 - src.concept_centered - INFO - Exported concept-centered network for 'problem(n)' (EU)
+2026-02-05 02:23:05,247 - src.concept_centered - INFO - Exported concept-centered network for 'problem(n)' (PRIVATE)
+2026-02-05 02:23:07,744 - src.concept_centered - INFO - Exported concept-centered network for 'set(n)' (EU)
+2026-02-05 02:23:07,816 - src.concept_centered - INFO - Exported concept-centered network for 'set(n)' (PRIVATE)
+2026-02-05 02:23:09,240 - src.concept_centered - INFO - Exported concept-centered network for 'choose(v)' (EU)
+2026-02-05 02:23:09,262 - src.concept_centered - INFO - Exported concept-centered network for 'choose(v)' (PRIVATE)
+2026-02-05 02:23:11,953 - src.concept_centered - INFO - Exported concept-centered network for 'available(a)' (EU)
+2026-02-05 02:23:12,063 - src.concept_centered - INFO - Exported concept-centered network for 'available(a)' (PRIVATE)
+2026-02-05 02:23:17,221 - src.concept_centered - INFO - Exported concept-centered network for 'such(a)' (EU)
+2026-02-05 02:23:17,432 - src.concept_centered - INFO - Exported concept-centered network for 'such(a)' (PRIVATE)
+2026-02-05 02:23:21,787 - src.concept_centered - INFO - Exported concept-centered network for 'principle(n)' (EU)
+2026-02-05 02:23:21,991 - src.concept_centered - INFO - Exported concept-centered network for 'principle(n)' (PRIVATE)
+2026-02-05 02:23:23,981 - src.concept_centered - INFO - Exported concept-centered network for 'reflect(v)' (EU)
+2026-02-05 02:23:24,016 - src.concept_centered - INFO - Exported concept-centered network for 'reflect(v)' (PRIVATE)
+2026-02-05 02:23:25,430 - src.concept_centered - INFO - Exported concept-centered network for 'input(n)' (EU)
+2026-02-05 02:23:25,466 - src.concept_centered - INFO - Exported concept-centered network for 'input(n)' (PRIVATE)
+2026-02-05 02:23:27,474 - src.concept_centered - INFO - Exported concept-centered network for 'effective(a)' (EU)
+2026-02-05 02:23:27,527 - src.concept_centered - INFO - Exported concept-centered network for 'effective(a)' (PRIVATE)
+2026-02-05 02:23:28,554 - src.concept_centered - INFO - Exported concept-centered network for 'easy(a)' (EU)
+2026-02-05 02:23:28,582 - src.concept_centered - INFO - Exported concept-centered network for 'easy(a)' (PRIVATE)
+2026-02-05 02:23:30,243 - src.concept_centered - INFO - Exported concept-centered network for 'accountability(n)' (EU)
+2026-02-05 02:23:30,299 - src.concept_centered - INFO - Exported concept-centered network for 'accountability(n)' (PRIVATE)
+2026-02-05 02:23:32,280 - src.concept_centered - INFO - Exported concept-centered network for 'broad(a)' (EU)
+2026-02-05 02:23:32,336 - src.concept_centered - INFO - Exported concept-centered network for 'broad(a)' (PRIVATE)
+2026-02-05 02:23:34,835 - src.concept_centered - INFO - Exported concept-centered network for 'potential(n)' (EU)
+2026-02-05 02:23:34,913 - src.concept_centered - INFO - Exported concept-centered network for 'potential(n)' (PRIVATE)
+2026-02-05 02:23:36,223 - src.concept_centered - INFO - Exported concept-centered network for 'safe(a)' (EU)
+2026-02-05 02:23:36,253 - src.concept_centered - INFO - Exported concept-centered network for 'safe(a)' (PRIVATE)
+2026-02-05 02:23:39,856 - src.concept_centered - INFO - Exported concept-centered network for 'sector(n)' (EU)
+2026-02-05 02:23:39,965 - src.concept_centered - INFO - Exported concept-centered network for 'sector(n)' (PRIVATE)
+2026-02-05 02:23:44,815 - src.concept_centered - INFO - Exported concept-centered network for 'develop(v)' (EU)
+2026-02-05 02:23:44,977 - src.concept_centered - INFO - Exported concept-centered network for 'develop(v)' (PRIVATE)
+2026-02-05 02:23:46,757 - src.concept_centered - INFO - Exported concept-centered network for 'enterprise(n)' (EU)
+2026-02-05 02:23:46,777 - src.concept_centered - INFO - Exported concept-centered network for 'enterprise(n)' (PRIVATE)
+2026-02-05 02:23:49,094 - src.concept_centered - INFO - Exported concept-centered network for 'personal(a)' (EU)
+2026-02-05 02:23:49,170 - src.concept_centered - INFO - Exported concept-centered network for 'personal(a)' (PRIVATE)
+2026-02-05 02:23:51,787 - src.concept_centered - INFO - Exported concept-centered network for 'future(a)' (EU)
+2026-02-05 02:23:51,844 - src.concept_centered - INFO - Exported concept-centered network for 'future(a)' (PRIVATE)
+2026-02-05 02:23:54,867 - src.concept_centered - INFO - Exported concept-centered network for 'country(n)' (EU)
+2026-02-05 02:23:54,932 - src.concept_centered - INFO - Exported concept-centered network for 'country(n)' (PRIVATE)
+2026-02-05 02:23:59,360 - src.concept_centered - INFO - Exported concept-centered network for 'base(v)' (EU)
+2026-02-05 02:23:59,513 - src.concept_centered - INFO - Exported concept-centered network for 'base(v)' (PRIVATE)
+2026-02-05 02:24:02,588 - src.concept_centered - INFO - Exported concept-centered network for 'method(n)' (EU)
+2026-02-05 02:24:02,643 - src.concept_centered - INFO - Exported concept-centered network for 'method(n)' (PRIVATE)
+2026-02-05 02:24:07,839 - src.concept_centered - INFO - Exported concept-centered network for 'system(n)' (EU)
+2026-02-05 02:24:08,105 - src.concept_centered - INFO - Exported concept-centered network for 'system(n)' (PRIVATE)
+2026-02-05 02:24:11,540 - src.concept_centered - INFO - Exported concept-centered network for 'reduce(v)' (EU)
+2026-02-05 02:24:11,602 - src.concept_centered - INFO - Exported concept-centered network for 'reduce(v)' (PRIVATE)
+2026-02-05 02:24:13,991 - src.concept_centered - INFO - Exported concept-centered network for 'affect(v)' (EU)
+2026-02-05 02:24:14,052 - src.concept_centered - INFO - Exported concept-centered network for 'affect(v)' (PRIVATE)
+2026-02-05 02:24:15,789 - src.concept_centered - INFO - Exported concept-centered network for 'low(a)' (EU)
+2026-02-05 02:24:15,820 - src.concept_centered - INFO - Exported concept-centered network for 'low(a)' (PRIVATE)
+2026-02-05 02:24:18,675 - src.concept_centered - INFO - Exported concept-centered network for 'private(a)' (EU)
+2026-02-05 02:24:18,756 - src.concept_centered - INFO - Exported concept-centered network for 'private(a)' (PRIVATE)
+2026-02-05 02:24:20,400 - src.concept_centered - INFO - Exported concept-centered network for 'organization(n)' (EU)
+2026-02-05 02:24:20,478 - src.concept_centered - INFO - Exported concept-centered network for 'organization(n)' (PRIVATE)
+2026-02-05 02:24:21,735 - src.concept_centered - INFO - Exported concept-centered network for 'making(n)' (EU)
+2026-02-05 02:24:21,770 - src.concept_centered - INFO - Exported concept-centered network for 'making(n)' (PRIVATE)
+2026-02-05 02:24:24,875 - src.concept_centered - INFO - Exported concept-centered network for 'business(n)' (EU)
+2026-02-05 02:24:25,026 - src.concept_centered - INFO - Exported concept-centered network for 'business(n)' (PRIVATE)
+2026-02-05 02:24:26,834 - src.concept_centered - INFO - Exported concept-centered network for 'deep(a)' (EU)
+2026-02-05 02:24:26,855 - src.concept_centered - INFO - Exported concept-centered network for 'deep(a)' (PRIVATE)
+2026-02-05 02:24:28,284 - src.concept_centered - INFO - Exported concept-centered network for 'discussion(n)' (EU)
+2026-02-05 02:24:28,325 - src.concept_centered - INFO - Exported concept-centered network for 'discussion(n)' (PRIVATE)
+2026-02-05 02:24:32,375 - src.concept_centered - INFO - Exported concept-centered network for 'new(a)' (EU)
+2026-02-05 02:24:32,599 - src.concept_centered - INFO - Exported concept-centered network for 'new(a)' (PRIVATE)
+2026-02-05 02:24:36,285 - src.concept_centered - INFO - Exported concept-centered network for 'training(n)' (EU)
+2026-02-05 02:24:36,394 - src.concept_centered - INFO - Exported concept-centered network for 'training(n)' (PRIVATE)
+2026-02-05 02:24:38,936 - src.concept_centered - INFO - Exported concept-centered network for 'able(a)' (EU)
+2026-02-05 02:24:38,997 - src.concept_centered - INFO - Exported concept-centered network for 'able(a)' (PRIVATE)
+2026-02-05 02:24:41,718 - src.concept_centered - INFO - Exported concept-centered network for 'current(a)' (EU)
+2026-02-05 02:24:41,836 - src.concept_centered - INFO - Exported concept-centered network for 'current(a)' (PRIVATE)
+2026-02-05 02:24:44,073 - src.concept_centered - INFO - Exported concept-centered network for 'great(a)' (EU)
+2026-02-05 02:24:44,129 - src.concept_centered - INFO - Exported concept-centered network for 'great(a)' (PRIVATE)
+2026-02-05 02:24:45,813 - src.concept_centered - INFO - Exported concept-centered network for 'understanding(n)' (EU)
+2026-02-05 02:24:45,860 - src.concept_centered - INFO - Exported concept-centered network for 'understanding(n)' (PRIVATE)
+2026-02-05 02:24:49,492 - src.concept_centered - INFO - Exported concept-centered network for 'impact(n)' (EU)
+2026-02-05 02:24:49,624 - src.concept_centered - INFO - Exported concept-centered network for 'impact(n)' (PRIVATE)
+2026-02-05 02:24:52,725 - src.concept_centered - INFO - Exported concept-centered network for 'protect(v)' (EU)
+2026-02-05 02:24:52,808 - src.concept_centered - INFO - Exported concept-centered network for 'protect(v)' (PRIVATE)
+2026-02-05 02:24:53,841 - src.concept_centered - INFO - Exported concept-centered network for 'assistant(n)' (EU)
+2026-02-05 02:24:53,867 - src.concept_centered - INFO - Exported concept-centered network for 'assistant(n)' (PRIVATE)
+2026-02-05 02:24:55,993 - src.concept_centered - INFO - Exported concept-centered network for 'automate(v)' (EU)
+2026-02-05 02:24:56,056 - src.concept_centered - INFO - Exported concept-centered network for 'automate(v)' (PRIVATE)
+2026-02-05 02:24:57,384 - src.concept_centered - INFO - Exported concept-centered network for 'say(v)' (EU)
+2026-02-05 02:24:57,406 - src.concept_centered - INFO - Exported concept-centered network for 'say(v)' (PRIVATE)
+2026-02-05 02:24:58,520 - src.concept_centered - INFO - Exported concept-centered network for 'fair(a)' (EU)
+2026-02-05 02:24:58,551 - src.concept_centered - INFO - Exported concept-centered network for 'fair(a)' (PRIVATE)
+2026-02-05 02:25:01,491 - src.concept_centered - INFO - Exported concept-centered network for 'government(n)' (EU)
+2026-02-05 02:25:01,628 - src.concept_centered - INFO - Exported concept-centered network for 'government(n)' (PRIVATE)
+2026-02-05 02:25:02,848 - src.concept_centered - INFO - Exported concept-centered network for 'behavior(n)' (EU)
+2026-02-05 02:25:02,862 - src.concept_centered - INFO - Exported concept-centered network for 'behavior(n)' (PRIVATE)
+2026-02-05 02:25:05,338 - src.concept_centered - INFO - Exported concept-centered network for 'action(n)' (EU)
+2026-02-05 02:25:05,424 - src.concept_centered - INFO - Exported concept-centered network for 'action(n)' (PRIVATE)
+2026-02-05 02:25:07,912 - src.concept_centered - INFO - Exported concept-centered network for 'computer(n)' (EU)
+2026-02-05 02:25:08,004 - src.concept_centered - INFO - Exported concept-centered network for 'computer(n)' (PRIVATE)
+2026-02-05 02:25:11,499 - src.concept_centered - INFO - Exported concept-centered network for 'framework(n)' (EU)
+2026-02-05 02:25:11,602 - src.concept_centered - INFO - Exported concept-centered network for 'framework(n)' (PRIVATE)
+2026-02-05 02:25:13,437 - src.concept_centered - INFO - Exported concept-centered network for 'us(n)' (EU)
+2026-02-05 02:25:13,474 - src.concept_centered - INFO - Exported concept-centered network for 'us(n)' (PRIVATE)
+2026-02-05 02:25:15,470 - src.concept_centered - INFO - Exported concept-centered network for 'open(a)' (EU)
+2026-02-05 02:25:15,533 - src.concept_centered - INFO - Exported concept-centered network for 'open(a)' (PRIVATE)
+2026-02-05 02:25:18,601 - src.concept_centered - INFO - Exported concept-centered network for 'study(n)' (EU)
+2026-02-05 02:25:18,691 - src.concept_centered - INFO - Exported concept-centered network for 'study(n)' (PRIVATE)
+2026-02-05 02:25:22,226 - src.concept_centered - INFO - Exported concept-centered network for 'standard(n)' (EU)
+2026-02-05 02:25:22,325 - src.concept_centered - INFO - Exported concept-centered network for 'standard(n)' (PRIVATE)
+2026-02-05 02:25:24,786 - src.concept_centered - INFO - Exported concept-centered network for 'outcome(n)' (EU)
+2026-02-05 02:25:24,842 - src.concept_centered - INFO - Exported concept-centered network for 'outcome(n)' (PRIVATE)
+2026-02-05 02:25:26,192 - src.concept_centered - INFO - Exported concept-centered network for 'explanation(n)' (EU)
+2026-02-05 02:25:26,240 - src.concept_centered - INFO - Exported concept-centered network for 'explanation(n)' (PRIVATE)
+2026-02-05 02:25:35,039 - src.concept_centered - INFO - Exported concept-centered network for 'risk(n)' (EU)
+2026-02-05 02:25:35,211 - src.concept_centered - INFO - Exported concept-centered network for 'risk(n)' (PRIVATE)
+2026-02-05 02:25:38,717 - src.concept_centered - INFO - Exported concept-centered network for 'necessary(a)' (EU)
+2026-02-05 02:25:38,791 - src.concept_centered - INFO - Exported concept-centered network for 'necessary(a)' (PRIVATE)
+2026-02-05 02:25:40,234 - src.concept_centered - INFO - Exported concept-centered network for 'speech(n)' (EU)
+2026-02-05 02:25:40,258 - src.concept_centered - INFO - Exported concept-centered network for 'speech(n)' (PRIVATE)
+2026-02-05 02:25:42,891 - src.concept_centered - INFO - Exported concept-centered network for 'health(n)' (EU)
+2026-02-05 02:25:42,967 - src.concept_centered - INFO - Exported concept-centered network for 'health(n)' (PRIVATE)
+2026-02-05 02:25:45,492 - src.concept_centered - INFO - Exported concept-centered network for 'worker(n)' (EU)
+2026-02-05 02:25:45,586 - src.concept_centered - INFO - Exported concept-centered network for 'worker(n)' (PRIVATE)
+2026-02-05 02:25:47,776 - src.concept_centered - INFO - Exported concept-centered network for 'drive(v)' (EU)
+2026-02-05 02:25:47,830 - src.concept_centered - INFO - Exported concept-centered network for 'drive(v)' (PRIVATE)
+2026-02-05 02:25:49,007 - src.concept_centered - INFO - Exported concept-centered network for 'deliver(v)' (EU)
+2026-02-05 02:25:49,038 - src.concept_centered - INFO - Exported concept-centered network for 'deliver(v)' (PRIVATE)
+2026-02-05 02:25:50,459 - src.concept_centered - INFO - Exported concept-centered network for 'determine(v)' (EU)
+2026-02-05 02:25:50,503 - src.concept_centered - INFO - Exported concept-centered network for 'determine(v)' (PRIVATE)
+2026-02-05 02:25:51,068 - src.concept_centered - INFO - Exported concept-centered network for 'skin(n)' (EU)
+2026-02-05 02:25:51,085 - src.concept_centered - INFO - Exported concept-centered network for 'skin(n)' (PRIVATE)
+2026-02-05 02:25:51,599 - src.concept_centered - INFO - Exported concept-centered network for 'team(n)' (EU)
+2026-02-05 02:25:51,676 - src.concept_centered - INFO - Exported concept-centered network for 'team(n)' (PRIVATE)
+2026-02-05 02:25:54,914 - src.concept_centered - INFO - Exported concept-centered network for 'way(n)' (EU)
+2026-02-05 02:25:55,060 - src.concept_centered - INFO - Exported concept-centered network for 'way(n)' (PRIVATE)
+2026-02-05 02:25:57,662 - src.concept_centered - INFO - Exported concept-centered network for 'guideline(n)' (EU)
+2026-02-05 02:25:57,742 - src.concept_centered - INFO - Exported concept-centered network for 'guideline(n)' (PRIVATE)
+2026-02-05 02:25:59,558 - src.concept_centered - INFO - Exported concept-centered network for 'critical(a)' (EU)
+2026-02-05 02:25:59,612 - src.concept_centered - INFO - Exported concept-centered network for 'critical(a)' (PRIVATE)
+2026-02-05 02:26:01,808 - src.concept_centered - INFO - Exported concept-centered network for 'resource(n)' (EU)
+2026-02-05 02:26:01,861 - src.concept_centered - INFO - Exported concept-centered network for 'resource(n)' (PRIVATE)
+2026-02-05 02:26:04,084 - src.concept_centered - INFO - Exported concept-centered network for 'future(n)' (EU)
+2026-02-05 02:26:04,132 - src.concept_centered - INFO - Exported concept-centered network for 'future(n)' (PRIVATE)
+2026-02-05 02:26:07,227 - src.concept_centered - INFO - Exported concept-centered network for 'platform(n)' (EU)
+2026-02-05 02:26:07,294 - src.concept_centered - INFO - Exported concept-centered network for 'platform(n)' (PRIVATE)
+2026-02-05 02:26:10,681 - src.concept_centered - INFO - Exported concept-centered network for 'field(n)' (EU)
+2026-02-05 02:26:10,758 - src.concept_centered - INFO - Exported concept-centered network for 'field(n)' (PRIVATE)
+2026-02-05 02:26:13,936 - src.concept_centered - INFO - Exported concept-centered network for 'apply(v)' (EU)
+2026-02-05 02:26:14,028 - src.concept_centered - INFO - Exported concept-centered network for 'apply(v)' (PRIVATE)
+2026-02-05 02:26:17,947 - src.concept_centered - INFO - Exported concept-centered network for 'intelligence(n)' (EU)
+2026-02-05 02:26:18,049 - src.concept_centered - INFO - Exported concept-centered network for 'intelligence(n)' (PRIVATE)
+2026-02-05 02:26:21,442 - src.concept_centered - INFO - Exported concept-centered network for 'opportunity(n)' (EU)
+2026-02-05 02:26:21,561 - src.concept_centered - INFO - Exported concept-centered network for 'opportunity(n)' (PRIVATE)
+2026-02-05 02:26:25,309 - src.concept_centered - INFO - Exported concept-centered network for 'area(n)' (EU)
+2026-02-05 02:26:25,428 - src.concept_centered - INFO - Exported concept-centered network for 'area(n)' (PRIVATE)
+2026-02-05 02:26:26,916 - src.concept_centered - INFO - Exported concept-centered network for 'study(v)' (EU)
+2026-02-05 02:26:26,930 - src.concept_centered - INFO - Exported concept-centered network for 'study(v)' (PRIVATE)
+2026-02-05 02:26:27,705 - src.concept_centered - INFO - Exported concept-centered network for 'video(n)' (EU)
+2026-02-05 02:26:27,730 - src.concept_centered - INFO - Exported concept-centered network for 'video(n)' (PRIVATE)
+2026-02-05 02:26:29,637 - src.concept_centered - INFO - Exported concept-centered network for 'stakeholder(n)' (EU)
+2026-02-05 02:26:29,696 - src.concept_centered - INFO - Exported concept-centered network for 'stakeholder(n)' (PRIVATE)
+2026-02-05 02:26:31,488 - src.concept_centered - INFO - Exported concept-centered network for 'collection(n)' (EU)
+2026-02-05 02:26:31,528 - src.concept_centered - INFO - Exported concept-centered network for 'collection(n)' (PRIVATE)
+2026-02-05 02:26:34,144 - src.concept_centered - INFO - Exported concept-centered network for 'same(a)' (EU)
+2026-02-05 02:26:34,220 - src.concept_centered - INFO - Exported concept-centered network for 'same(a)' (PRIVATE)
+2026-02-05 02:26:36,910 - src.concept_centered - INFO - Exported concept-centered network for 'achieve(v)' (EU)
+2026-02-05 02:26:37,002 - src.concept_centered - INFO - Exported concept-centered network for 'achieve(v)' (PRIVATE)
+2026-02-05 02:26:40,752 - src.concept_centered - INFO - Exported concept-centered network for 'people(n)' (EU)
+2026-02-05 02:26:40,976 - src.concept_centered - INFO - Exported concept-centered network for 'people(n)' (PRIVATE)
+2026-02-05 02:26:42,599 - src.concept_centered - INFO - Exported concept-centered network for 'right(a)' (EU)
+2026-02-05 02:26:42,615 - src.concept_centered - INFO - Exported concept-centered network for 'right(a)' (PRIVATE)
+2026-02-05 02:26:44,767 - src.concept_centered - INFO - Exported concept-centered network for 'define(v)' (EU)
+2026-02-05 02:26:44,828 - src.concept_centered - INFO - Exported concept-centered network for 'define(v)' (PRIVATE)
+2026-02-05 02:26:48,117 - src.concept_centered - INFO - Exported concept-centered network for 'individual(n)' (EU)
+2026-02-05 02:26:48,209 - src.concept_centered - INFO - Exported concept-centered network for 'individual(n)' (PRIVATE)
+2026-02-05 02:26:51,653 - src.concept_centered - INFO - Exported concept-centered network for 'practice(n)' (EU)
+2026-02-05 02:26:51,780 - src.concept_centered - INFO - Exported concept-centered network for 'practice(n)' (PRIVATE)
+2026-02-05 02:26:53,920 - src.concept_centered - INFO - Exported concept-centered network for 'science(n)' (EU)
+2026-02-05 02:26:53,962 - src.concept_centered - INFO - Exported concept-centered network for 'science(n)' (PRIVATE)
+2026-02-05 02:26:56,280 - src.concept_centered - INFO - Exported concept-centered network for 'control(n)' (EU)
+2026-02-05 02:26:56,351 - src.concept_centered - INFO - Exported concept-centered network for 'control(n)' (PRIVATE)
+2026-02-05 02:26:58,361 - src.concept_centered - INFO - Exported concept-centered network for 'complex(a)' (EU)
+2026-02-05 02:26:58,406 - src.concept_centered - INFO - Exported concept-centered network for 'complex(a)' (PRIVATE)
+2026-02-05 02:27:00,855 - src.concept_centered - INFO - Exported concept-centered network for 'life(n)' (EU)
+2026-02-05 02:27:00,930 - src.concept_centered - INFO - Exported concept-centered network for 'life(n)' (PRIVATE)
+2026-02-05 02:27:02,941 - src.concept_centered - INFO - Exported concept-centered network for 'suggest(v)' (EU)
+2026-02-05 02:27:02,986 - src.concept_centered - INFO - Exported concept-centered network for 'suggest(v)' (PRIVATE)
+2026-02-05 02:27:05,925 - src.concept_centered - INFO - Exported concept-centered network for 'relevant(a)' (EU)
+2026-02-05 02:27:06,010 - src.concept_centered - INFO - Exported concept-centered network for 'relevant(a)' (PRIVATE)
+2026-02-05 02:27:08,027 - src.concept_centered - INFO - Exported concept-centered network for 'draw(v)' (EU)
+2026-02-05 02:27:08,062 - src.concept_centered - INFO - Exported concept-centered network for 'draw(v)' (PRIVATE)
+2026-02-05 02:27:08,890 - src.concept_centered - INFO - Exported concept-centered network for 'violation(n)' (EU)
+2026-02-05 02:27:08,919 - src.concept_centered - INFO - Exported concept-centered network for 'violation(n)' (PRIVATE)
+2026-02-05 02:27:11,722 - src.concept_centered - INFO - Exported concept-centered network for 'value(n)' (EU)
+2026-02-05 02:27:11,827 - src.concept_centered - INFO - Exported concept-centered network for 'value(n)' (PRIVATE)
+2026-02-05 02:27:16,113 - src.concept_centered - INFO - Exported concept-centered network for 'level(n)' (EU)
+2026-02-05 02:27:16,227 - src.concept_centered - INFO - Exported concept-centered network for 'level(n)' (PRIVATE)
+2026-02-05 02:27:19,411 - src.concept_centered - INFO - Exported concept-centered network for 'security(n)' (EU)
+2026-02-05 02:27:19,490 - src.concept_centered - INFO - Exported concept-centered network for 'security(n)' (PRIVATE)
+2026-02-05 02:27:22,013 - src.concept_centered - INFO - Exported concept-centered network for 'generate(v)' (EU)
+2026-02-05 02:27:22,080 - src.concept_centered - INFO - Exported concept-centered network for 'generate(v)' (PRIVATE)
+2026-02-05 02:27:24,253 - src.concept_centered - INFO - Exported concept-centered network for 'capability(n)' (EU)
+2026-02-05 02:27:24,312 - src.concept_centered - INFO - Exported concept-centered network for 'capability(n)' (PRIVATE)
+2026-02-05 02:27:26,327 - src.concept_centered - INFO - Exported concept-centered network for 'effort(n)' (EU)
+2026-02-05 02:27:26,375 - src.concept_centered - INFO - Exported concept-centered network for 'effort(n)' (PRIVATE)
+2026-02-05 02:27:28,044 - src.concept_centered - INFO - Exported concept-centered network for 'subject(a)' (EU)
+2026-02-05 02:27:28,076 - src.concept_centered - INFO - Exported concept-centered network for 'subject(a)' (PRIVATE)
+2026-02-05 02:27:31,647 - src.concept_centered - INFO - Exported concept-centered network for 'law(n)' (EU)
+2026-02-05 02:27:31,766 - src.concept_centered - INFO - Exported concept-centered network for 'law(n)' (PRIVATE)
+2026-02-05 02:27:34,668 - src.concept_centered - INFO - Exported concept-centered network for 'skill(n)' (EU)
+2026-02-05 02:27:34,753 - src.concept_centered - INFO - Exported concept-centered network for 'skill(n)' (PRIVATE)
+2026-02-05 02:27:36,436 - src.concept_centered - INFO - Exported concept-centered network for 'output(n)' (EU)
+2026-02-05 02:27:36,470 - src.concept_centered - INFO - Exported concept-centered network for 'output(n)' (PRIVATE)
+2026-02-05 02:27:39,064 - src.concept_centered - INFO - Exported concept-centered network for 'innovation(n)' (EU)
+2026-02-05 02:27:39,160 - src.concept_centered - INFO - Exported concept-centered network for 'innovation(n)' (PRIVATE)
+2026-02-05 02:27:42,296 - src.concept_centered - INFO - Exported concept-centered network for 'requirement(n)' (EU)
+2026-02-05 02:27:42,365 - src.concept_centered - INFO - Exported concept-centered network for 'requirement(n)' (PRIVATE)
+2026-02-05 02:27:44,394 - src.concept_centered - INFO - Exported concept-centered network for 'full(a)' (EU)
+2026-02-05 02:27:44,440 - src.concept_centered - INFO - Exported concept-centered network for 'full(a)' (PRIVATE)
+2026-02-05 02:27:46,694 - src.concept_centered - INFO - Exported concept-centered network for 'common(a)' (EU)
+2026-02-05 02:27:46,748 - src.concept_centered - INFO - Exported concept-centered network for 'common(a)' (PRIVATE)
+2026-02-05 02:27:50,127 - src.concept_centered - INFO - Exported concept-centered network for 'enable(v)' (EU)
+2026-02-05 02:27:50,276 - src.concept_centered - INFO - Exported concept-centered network for 'enable(v)' (PRIVATE)
+2026-02-05 02:27:53,465 - src.concept_centered - INFO - Exported concept-centered network for 'design(n)' (EU)
+2026-02-05 02:27:53,569 - src.concept_centered - INFO - Exported concept-centered network for 'design(n)' (PRIVATE)
+2026-02-05 02:27:57,405 - src.concept_centered - INFO - Exported concept-centered network for 'approach(n)' (EU)
+2026-02-05 02:27:57,536 - src.concept_centered - INFO - Exported concept-centered network for 'approach(n)' (PRIVATE)
+2026-02-05 02:27:59,686 - src.concept_centered - INFO - Exported concept-centered network for 'prepare(v)' (EU)
+2026-02-05 02:27:59,713 - src.concept_centered - INFO - Exported concept-centered network for 'prepare(v)' (PRIVATE)
+2026-02-05 02:28:01,112 - src.concept_centered - INFO - Exported concept-centered network for 'interaction(n)' (EU)
+2026-02-05 02:28:01,163 - src.concept_centered - INFO - Exported concept-centered network for 'interaction(n)' (PRIVATE)
+2026-02-05 02:28:03,455 - src.concept_centered - INFO - Exported concept-centered network for 'technique(n)' (EU)
+2026-02-05 02:28:03,516 - src.concept_centered - INFO - Exported concept-centered network for 'technique(n)' (PRIVATE)
+2026-02-05 02:28:04,661 - src.concept_centered - INFO - Exported concept-centered network for 'employer(n)' (EU)
+2026-02-05 02:28:04,692 - src.concept_centered - INFO - Exported concept-centered network for 'employer(n)' (PRIVATE)
+2026-02-05 02:28:06,181 - src.concept_centered - INFO - Exported concept-centered network for 'emerge(v)' (EU)
+2026-02-05 02:28:06,238 - src.concept_centered - INFO - Exported concept-centered network for 'emerge(v)' (PRIVATE)
+2026-02-05 02:28:11,380 - src.concept_centered - INFO - Exported concept-centered network for 'datum(n)' (EU)
+2026-02-05 02:28:11,620 - src.concept_centered - INFO - Exported concept-centered network for 'datum(n)' (PRIVATE)
+2026-02-05 02:28:14,087 - src.concept_centered - INFO - Exported concept-centered network for 'explainability(n)' (EU)
+2026-02-05 02:28:14,109 - src.concept_centered - INFO - Exported concept-centered network for 'explainability(n)' (PRIVATE)
+2026-02-05 02:28:18,110 - src.concept_centered - INFO - Exported concept-centered network for 'public(a)' (EU)
+2026-02-05 02:28:18,255 - src.concept_centered - INFO - Exported concept-centered network for 'public(a)' (PRIVATE)
+2026-02-05 02:28:20,286 - src.concept_centered - INFO - Exported concept-centered network for 'today(n)' (EU)
+2026-02-05 02:28:20,313 - src.concept_centered - INFO - Exported concept-centered network for 'today(n)' (PRIVATE)
+2026-02-05 02:28:23,339 - src.concept_centered - INFO - Exported concept-centered network for 'more(a)' (EU)
+2026-02-05 02:28:23,525 - src.concept_centered - INFO - Exported concept-centered network for 'more(a)' (PRIVATE)
+2026-02-05 02:28:28,037 - src.concept_centered - INFO - Exported concept-centered network for 'legal(a)' (EU)
+2026-02-05 02:28:28,137 - src.concept_centered - INFO - Exported concept-centered network for 'legal(a)' (PRIVATE)
+2026-02-05 02:28:29,667 - src.concept_centered - INFO - Exported concept-centered network for 'app(n)' (EU)
+2026-02-05 02:28:29,682 - src.concept_centered - INFO - Exported concept-centered network for 'app(n)' (PRIVATE)
+2026-02-05 02:28:30,858 - src.concept_centered - INFO - Exported concept-centered network for 'perspective(n)' (EU)
+2026-02-05 02:28:30,900 - src.concept_centered - INFO - Exported concept-centered network for 'perspective(n)' (PRIVATE)
+2026-02-05 02:28:33,112 - src.concept_centered - INFO - Exported concept-centered network for 'year(n)' (EU)
+2026-02-05 02:28:33,203 - src.concept_centered - INFO - Exported concept-centered network for 'year(n)' (PRIVATE)
+2026-02-05 02:28:34,321 - src.concept_centered - INFO - Exported concept-centered network for 'workforce(n)' (EU)
+2026-02-05 02:28:34,359 - src.concept_centered - INFO - Exported concept-centered network for 'workforce(n)' (PRIVATE)
+2026-02-05 02:28:35,978 - src.concept_centered - INFO - Exported concept-centered network for 'similar(a)' (EU)
+2026-02-05 02:28:36,033 - src.concept_centered - INFO - Exported concept-centered network for 'similar(a)' (PRIVATE)
+2026-02-05 02:28:38,789 - src.concept_centered - INFO - Exported concept-centered network for 'potential(a)' (EU)
+2026-02-05 02:28:38,878 - src.concept_centered - INFO - Exported concept-centered network for 'potential(a)' (PRIVATE)
+2026-02-05 02:28:40,734 - src.concept_centered - INFO - Exported concept-centered network for 'few(a)' (EU)
+2026-02-05 02:28:40,767 - src.concept_centered - INFO - Exported concept-centered network for 'few(a)' (PRIVATE)
+2026-02-05 02:28:42,362 - src.concept_centered - INFO - Exported concept-centered network for 'image(n)' (EU)
+2026-02-05 02:28:42,416 - src.concept_centered - INFO - Exported concept-centered network for 'image(n)' (PRIVATE)
+2026-02-05 02:28:44,935 - src.concept_centered - INFO - Exported concept-centered network for 'type(n)' (EU)
+2026-02-05 02:28:44,994 - src.concept_centered - INFO - Exported concept-centered network for 'type(n)' (PRIVATE)
+2026-02-05 02:28:46,517 - src.concept_centered - INFO - Exported concept-centered network for 'guide(v)' (EU)
+2026-02-05 02:28:46,547 - src.concept_centered - INFO - Exported concept-centered network for 'guide(v)' (PRIVATE)
+2026-02-05 02:28:48,437 - src.concept_centered - INFO - Exported concept-centered network for 'task(n)' (EU)
+2026-02-05 02:28:48,497 - src.concept_centered - INFO - Exported concept-centered network for 'task(n)' (PRIVATE)
+2026-02-05 02:28:50,174 - src.concept_centered - INFO - Exported concept-centered network for 'factor(n)' (EU)
+2026-02-05 02:28:50,215 - src.concept_centered - INFO - Exported concept-centered network for 'factor(n)' (PRIVATE)
+2026-02-05 02:28:53,629 - src.concept_centered - INFO - Exported concept-centered network for 'data(n)' (EU)
+2026-02-05 02:28:53,741 - src.concept_centered - INFO - Exported concept-centered network for 'data(n)' (PRIVATE)
+2026-02-05 02:28:55,851 - src.concept_centered - INFO - Exported concept-centered network for 'device(n)' (EU)
+2026-02-05 02:28:55,876 - src.concept_centered - INFO - Exported concept-centered network for 'device(n)' (PRIVATE)
+2026-02-05 02:28:58,469 - src.concept_centered - INFO - Exported concept-centered network for 'regulatory(a)' (EU)
+2026-02-05 02:28:58,541 - src.concept_centered - INFO - Exported concept-centered network for 'regulatory(a)' (PRIVATE)
+2026-02-05 02:29:01,623 - src.concept_centered - INFO - Exported concept-centered network for 'good(a)' (EU)
+2026-02-05 02:29:01,726 - src.concept_centered - INFO - Exported concept-centered network for 'good(a)' (PRIVATE)
+2026-02-05 02:29:06,039 - src.concept_centered - INFO - Exported concept-centered network for 'decision(n)' (EU)
+2026-02-05 02:29:06,188 - src.concept_centered - INFO - Exported concept-centered network for 'decision(n)' (PRIVATE)
+2026-02-05 02:29:08,845 - src.concept_centered - INFO - Exported concept-centered network for 'category(n)' (EU)
+2026-02-05 02:29:08,889 - src.concept_centered - INFO - Exported concept-centered network for 'category(n)' (PRIVATE)
+2026-02-05 02:29:10,811 - src.concept_centered - INFO - Exported concept-centered network for 'deploy(v)' (EU)
+2026-02-05 02:29:10,874 - src.concept_centered - INFO - Exported concept-centered network for 'deploy(v)' (PRIVATE)
+2026-02-05 02:29:14,813 - src.concept_centered - INFO - Exported concept-centered network for 'service(n)' (EU)
+2026-02-05 02:29:14,955 - src.concept_centered - INFO - Exported concept-centered network for 'service(n)' (PRIVATE)
+2026-02-05 02:29:18,596 - src.concept_centered - INFO - Exported concept-centered network for 'result(n)' (EU)
+2026-02-05 02:29:18,687 - src.concept_centered - INFO - Exported concept-centered network for 'result(n)' (PRIVATE)
+2026-02-05 02:29:20,269 - src.concept_centered - INFO - Exported concept-centered network for 'accuracy(n)' (EU)
+2026-02-05 02:29:20,308 - src.concept_centered - INFO - Exported concept-centered network for 'accuracy(n)' (PRIVATE)
+2026-02-05 02:29:21,684 - src.concept_centered - INFO - Exported concept-centered network for 'small(a)' (EU)
+2026-02-05 02:29:21,716 - src.concept_centered - INFO - Exported concept-centered network for 'small(a)' (PRIVATE)
+2026-02-05 02:29:24,245 - src.concept_centered - INFO - Exported concept-centered network for 'become(v)' (EU)
+2026-02-05 02:29:24,328 - src.concept_centered - INFO - Exported concept-centered network for 'become(v)' (PRIVATE)
+2026-02-05 02:29:28,636 - src.concept_centered - INFO - Exported concept-centered network for 'right(n)' (EU)
+2026-02-05 02:29:28,742 - src.concept_centered - INFO - Exported concept-centered network for 'right(n)' (PRIVATE)
+2026-02-05 02:29:32,654 - src.concept_centered - INFO - Exported concept-centered network for 'strategy(n)' (EU)
+2026-02-05 02:29:32,731 - src.concept_centered - INFO - Exported concept-centered network for 'strategy(n)' (PRIVATE)
+2026-02-05 02:29:35,543 - src.concept_centered - INFO - Exported concept-centered network for 'recognition(n)' (EU)
+2026-02-05 02:29:35,626 - src.concept_centered - INFO - Exported concept-centered network for 'recognition(n)' (PRIVATE)
+2026-02-05 02:29:44,898 - src.concept_centered - INFO - Exported concept-centered network for 'product(n)' (EU)
+2026-02-05 02:29:45,070 - src.concept_centered - INFO - Exported concept-centered network for 'product(n)' (PRIVATE)
+2026-02-05 02:29:46,380 - src.concept_centered - INFO - Exported concept-centered network for 'unfair(a)' (EU)
+2026-02-05 02:29:46,402 - src.concept_centered - INFO - Exported concept-centered network for 'unfair(a)' (PRIVATE)
+2026-02-05 02:29:49,491 - src.concept_centered - INFO - Exported concept-centered network for 'model(n)' (EU)
+2026-02-05 02:29:49,655 - src.concept_centered - INFO - Exported concept-centered network for 'model(n)' (PRIVATE)
+2026-02-05 02:29:52,841 - src.concept_centered - INFO - Exported concept-centered network for 'implement(v)' (EU)
+2026-02-05 02:29:52,912 - src.concept_centered - INFO - Exported concept-centered network for 'implement(v)' (PRIVATE)
+2026-02-05 02:29:55,870 - src.concept_centered - INFO - Exported concept-centered network for 'improve(v)' (EU)
+2026-02-05 02:29:55,969 - src.concept_centered - INFO - Exported concept-centered network for 'improve(v)' (PRIVATE)
+2026-02-05 02:29:57,986 - src.concept_centered - INFO - Exported concept-centered network for 'list(n)' (EU)
+2026-02-05 02:29:58,027 - src.concept_centered - INFO - Exported concept-centered network for 'list(n)' (PRIVATE)
+2026-02-05 02:30:00,704 - src.concept_centered - INFO - Exported concept-centered network for 'person(n)' (EU)
+2026-02-05 02:30:00,771 - src.concept_centered - INFO - Exported concept-centered network for 'person(n)' (PRIVATE)
+2026-02-05 02:30:03,574 - src.concept_centered - INFO - Exported concept-centered network for 'implementation(n)' (EU)
+2026-02-05 02:30:03,633 - src.concept_centered - INFO - Exported concept-centered network for 'implementation(n)' (PRIVATE)
+2026-02-05 02:30:05,207 - src.concept_centered - INFO - Exported concept-centered network for 'guidance(n)' (EU)
+2026-02-05 02:30:05,243 - src.concept_centered - INFO - Exported concept-centered network for 'guidance(n)' (PRIVATE)
+2026-02-05 02:30:06,406 - src.concept_centered - INFO - Exported concept-centered network for 'evaluate(v)' (EU)
+2026-02-05 02:30:06,441 - src.concept_centered - INFO - Exported concept-centered network for 'evaluate(v)' (PRIVATE)
+2026-02-05 02:30:09,685 - src.concept_centered - INFO - Exported concept-centered network for 'work(n)' (EU)
+2026-02-05 02:30:09,846 - src.concept_centered - INFO - Exported concept-centered network for 'work(n)' (PRIVATE)
+2026-02-05 02:30:11,799 - src.concept_centered - INFO - Exported concept-centered network for 'paper(n)' (EU)
+2026-02-05 02:30:11,826 - src.concept_centered - INFO - Exported concept-centered network for 'paper(n)' (PRIVATE)
+2026-02-05 02:30:13,226 - src.concept_centered - INFO - Exported concept-centered network for 'ability(n)' (EU)
+2026-02-05 02:30:13,279 - src.concept_centered - INFO - Exported concept-centered network for 'ability(n)' (PRIVATE)
+2026-02-05 02:30:16,476 - src.concept_centered - INFO - Exported concept-centered network for 'exist(v)' (EU)
+2026-02-05 02:30:16,574 - src.concept_centered - INFO - Exported concept-centered network for 'exist(v)' (PRIVATE)
+2026-02-05 02:30:19,116 - src.concept_centered - INFO - Exported concept-centered network for 'share(v)' (EU)
+2026-02-05 02:30:19,190 - src.concept_centered - INFO - Exported concept-centered network for 'share(v)' (PRIVATE)
+2026-02-05 02:30:19,969 - src.concept_centered - INFO - Exported concept-centered network for 'percent(n)' (EU)
+2026-02-05 02:30:19,994 - src.concept_centered - INFO - Exported concept-centered network for 'percent(n)' (PRIVATE)
+2026-02-05 02:30:22,694 - src.concept_centered - INFO - Exported concept-centered network for 'challenge(n)' (EU)
+2026-02-05 02:30:22,784 - src.concept_centered - INFO - Exported concept-centered network for 'challenge(n)' (PRIVATE)
+2026-02-05 02:30:26,547 - src.concept_centered - INFO - Exported concept-centered network for 'protection(n)' (EU)
+2026-02-05 02:30:26,640 - src.concept_centered - INFO - Exported concept-centered network for 'protection(n)' (PRIVATE)
+2026-02-05 02:30:30,285 - src.concept_centered - INFO - Exported concept-centered network for 'establish(v)' (EU)
+2026-02-05 02:30:30,356 - src.concept_centered - INFO - Exported concept-centered network for 'establish(v)' (PRIVATE)
+2026-02-05 02:30:34,051 - src.concept_centered - INFO - Exported concept-centered network for 'possible(a)' (EU)
+2026-02-05 02:30:34,138 - src.concept_centered - INFO - Exported concept-centered network for 'possible(a)' (PRIVATE)
+2026-02-05 02:30:36,338 - src.concept_centered - INFO - Exported concept-centered network for 'seek(v)' (EU)
+2026-02-05 02:30:36,393 - src.concept_centered - INFO - Exported concept-centered network for 'seek(v)' (PRIVATE)
+2026-02-05 02:30:38,043 - src.concept_centered - INFO - Exported concept-centered network for 'feature(n)' (EU)
+2026-02-05 02:30:38,081 - src.concept_centered - INFO - Exported concept-centered network for 'feature(n)' (PRIVATE)
+2026-02-05 02:30:38,712 - src.concept_centered - INFO - Exported concept-centered network for 'board(n)' (EU)
+2026-02-05 02:30:38,725 - src.concept_centered - INFO - Exported concept-centered network for 'board(n)' (PRIVATE)
+2026-02-05 02:30:38,818 - src.concept_centered - INFO - Exported concept-centered network for 'tone(n)' (EU)
+2026-02-05 02:30:38,830 - src.concept_centered - INFO - Exported concept-centered network for 'tone(n)' (PRIVATE)
+2026-02-05 02:30:40,165 - src.concept_centered - INFO - Exported concept-centered network for 'member(n)' (EU)
+2026-02-05 02:30:40,211 - src.concept_centered - INFO - Exported concept-centered network for 'member(n)' (PRIVATE)
+2026-02-05 02:30:42,042 - src.concept_centered - INFO - Exported concept-centered network for 'language(n)' (EU)
+2026-02-05 02:30:42,096 - src.concept_centered - INFO - Exported concept-centered network for 'language(n)' (PRIVATE)
+2026-02-05 02:30:44,384 - src.concept_centered - INFO - Exported concept-centered network for 'mechanism(n)' (EU)
+2026-02-05 02:30:44,444 - src.concept_centered - INFO - Exported concept-centered network for 'mechanism(n)' (PRIVATE)
+2026-02-05 02:30:47,795 - src.concept_centered - INFO - Exported concept-centered network for 'ethical(a)' (EU)
+2026-02-05 02:30:47,900 - src.concept_centered - INFO - Exported concept-centered network for 'ethical(a)' (PRIVATE)
+2026-02-05 02:30:50,697 - src.concept_centered - INFO - Exported concept-centered network for 'responsibility(n)' (EU)
+2026-02-05 02:30:50,763 - src.concept_centered - INFO - Exported concept-centered network for 'responsibility(n)' (PRIVATE)
+2026-02-05 02:30:54,255 - src.concept_centered - INFO - Exported concept-centered network for 'machine(n)' (EU)
+2026-02-05 02:30:54,365 - src.concept_centered - INFO - Exported concept-centered network for 'machine(n)' (PRIVATE)
+2026-02-05 02:30:56,128 - src.concept_centered - INFO - Exported concept-centered network for 'impact(v)' (EU)
+2026-02-05 02:30:56,163 - src.concept_centered - INFO - Exported concept-centered network for 'impact(v)' (PRIVATE)
+2026-02-05 02:31:00,110 - src.concept_centered - INFO - Exported concept-centered network for 'human(a)' (EU)
+2026-02-05 02:31:00,284 - src.concept_centered - INFO - Exported concept-centered network for 'human(a)' (PRIVATE)
+2026-02-05 02:31:04,874 - src.concept_centered - INFO - Exported concept-centered network for 'ensure(v)' (EU)
+2026-02-05 02:31:05,027 - src.concept_centered - INFO - Exported concept-centered network for 'ensure(v)' (PRIVATE)
+2026-02-05 02:31:08,990 - src.concept_centered - INFO - Exported concept-centered network for 'rule(n)' (EU)
+2026-02-05 02:31:09,073 - src.concept_centered - INFO - Exported concept-centered network for 'rule(n)' (PRIVATE)
+2026-02-05 02:31:11,919 - src.concept_centered - INFO - Exported concept-centered network for 'change(n)' (EU)
+2026-02-05 02:31:11,987 - src.concept_centered - INFO - Exported concept-centered network for 'change(n)' (PRIVATE)
+2026-02-05 02:31:15,984 - src.concept_centered - INFO - Exported concept-centered network for 'example(n)' (EU)
+2026-02-05 02:31:16,135 - src.concept_centered - INFO - Exported concept-centered network for 'example(n)' (PRIVATE)
+2026-02-05 02:31:19,847 - src.concept_centered - INFO - Exported concept-centered network for 'learning(n)' (EU)
+2026-02-05 02:31:19,934 - src.concept_centered - INFO - Exported concept-centered network for 'learning(n)' (PRIVATE)
+2026-02-05 02:31:21,853 - src.concept_centered - INFO - Exported concept-centered network for 'testing(n)' (EU)
+2026-02-05 02:31:21,898 - src.concept_centered - INFO - Exported concept-centered network for 'testing(n)' (PRIVATE)
+2026-02-05 02:31:24,272 - src.concept_centered - INFO - Exported concept-centered network for 'condition(n)' (EU)
+2026-02-05 02:31:24,333 - src.concept_centered - INFO - Exported concept-centered network for 'condition(n)' (PRIVATE)
+2026-02-05 02:31:27,628 - src.concept_centered - INFO - Exported concept-centered network for 'regulation(n)' (EU)
+2026-02-05 02:31:27,711 - src.concept_centered - INFO - Exported concept-centered network for 'regulation(n)' (PRIVATE)
+2026-02-05 02:31:30,731 - src.concept_centered - INFO - Exported concept-centered network for 'focus(v)' (EU)
+2026-02-05 02:31:30,823 - src.concept_centered - INFO - Exported concept-centered network for 'focus(v)' (PRIVATE)
+2026-02-05 02:31:35,141 - src.concept_centered - INFO - Exported concept-centered network for 'application(n)' (EU)
+2026-02-05 02:31:35,300 - src.concept_centered - INFO - Exported concept-centered network for 'application(n)' (PRIVATE)
+2026-02-05 02:31:36,804 - src.concept_centered - INFO - Exported concept-centered network for 'executive(n)' (EU)
+2026-02-05 02:31:36,820 - src.concept_centered - INFO - Exported concept-centered network for 'executive(n)' (PRIVATE)
+2026-02-05 02:31:37,537 - src.concept_centered - INFO - Exported concept-centered network for 'external(a)' (EU)
+2026-02-05 02:31:37,561 - src.concept_centered - INFO - Exported concept-centered network for 'external(a)' (PRIVATE)
+2026-02-05 02:31:39,531 - src.concept_centered - INFO - Exported concept-centered network for 'operation(n)' (EU)
+2026-02-05 02:31:39,601 - src.concept_centered - INFO - Exported concept-centered network for 'operation(n)' (PRIVATE)
+2026-02-05 02:31:42,645 - src.concept_centered - INFO - Exported concept-centered network for 'part(n)' (EU)
+2026-02-05 02:31:42,719 - src.concept_centered - INFO - Exported concept-centered network for 'part(n)' (PRIVATE)
+2026-02-05 02:31:46,018 - src.concept_centered - INFO - Exported concept-centered network for 'context(n)' (EU)
+2026-02-05 02:31:46,109 - src.concept_centered - INFO - Exported concept-centered network for 'context(n)' (PRIVATE)
+2026-02-05 02:31:48,094 - src.concept_centered - INFO - Exported concept-centered network for 'independent(a)' (EU)
+2026-02-05 02:31:48,128 - src.concept_centered - INFO - Exported concept-centered network for 'independent(a)' (PRIVATE)
+2026-02-05 02:31:49,208 - src.concept_centered - INFO - Exported concept-centered network for 'gender(n)' (EU)
+2026-02-05 02:31:49,248 - src.concept_centered - INFO - Exported concept-centered network for 'gender(n)' (PRIVATE)
+2026-02-05 02:31:51,347 - src.concept_centered - INFO - Exported concept-centered network for 'robot(n)' (EU)
+2026-02-05 02:31:51,401 - src.concept_centered - INFO - Exported concept-centered network for 'robot(n)' (PRIVATE)
+2026-02-05 02:31:54,396 - src.concept_centered - INFO - Exported concept-centered network for 'industry(n)' (EU)
+2026-02-05 02:31:54,495 - src.concept_centered - INFO - Exported concept-centered network for 'industry(n)' (PRIVATE)
+2026-02-05 02:31:57,476 - src.concept_centered - INFO - Exported concept-centered network for 'source(n)' (EU)
+2026-02-05 02:31:57,549 - src.concept_centered - INFO - Exported concept-centered network for 'source(n)' (PRIVATE)
+2026-02-05 02:32:01,390 - src.concept_centered - INFO - Exported concept-centered network for 'tool(n)' (EU)
+2026-02-05 02:32:01,528 - src.concept_centered - INFO - Exported concept-centered network for 'tool(n)' (PRIVATE)
+2026-02-05 02:32:03,658 - src.concept_centered - INFO - Exported concept-centered network for 'test(v)' (EU)
+2026-02-05 02:32:03,702 - src.concept_centered - INFO - Exported concept-centered network for 'test(v)' (PRIVATE)
+2026-02-05 02:32:05,351 - src.concept_centered - INFO - Exported concept-centered network for 'scale(n)' (EU)
+2026-02-05 02:32:05,404 - src.concept_centered - INFO - Exported concept-centered network for 'scale(n)' (PRIVATE)
+2026-02-05 02:32:07,633 - src.concept_centered - INFO - Exported concept-centered network for 'addition(n)' (EU)
+2026-02-05 02:32:07,715 - src.concept_centered - INFO - Exported concept-centered network for 'addition(n)' (PRIVATE)
+2026-02-05 02:32:10,250 - src.concept_centered - INFO - Exported concept-centered network for 'concern(n)' (EU)
+2026-02-05 02:32:10,323 - src.concept_centered - INFO - Exported concept-centered network for 'concern(n)' (PRIVATE)
+2026-02-05 02:32:14,369 - src.concept_centered - INFO - Exported concept-centered network for 'process(n)' (EU)
+2026-02-05 02:32:14,485 - src.concept_centered - INFO - Exported concept-centered network for 'process(n)' (PRIVATE)
+2026-02-05 02:32:19,226 - src.concept_centered - INFO - Exported concept-centered network for 'digital(a)' (EU)
+2026-02-05 02:32:19,338 - src.concept_centered - INFO - Exported concept-centered network for 'digital(a)' (PRIVATE)
+2026-02-05 02:32:22,012 - src.concept_centered - INFO - Exported concept-centered network for 'responsible(a)' (EU)
+2026-02-05 02:32:22,140 - src.concept_centered - INFO - Exported concept-centered network for 'responsible(a)' (PRIVATE)
+2026-02-05 02:32:23,908 - src.concept_centered - INFO - Exported concept-centered network for 'own(a)' (EU)
+2026-02-05 02:32:23,964 - src.concept_centered - INFO - Exported concept-centered network for 'own(a)' (PRIVATE)
+2026-02-05 02:32:26,726 - src.concept_centered - INFO - Exported concept-centered network for 'key(a)' (EU)
+2026-02-05 02:32:26,807 - src.concept_centered - INFO - Exported concept-centered network for 'key(a)' (PRIVATE)
+2026-02-05 02:32:30,254 - src.concept_centered - INFO - Exported concept-centered network for 'address(v)' (EU)
+2026-02-05 02:32:30,379 - src.concept_centered - INFO - Exported concept-centered network for 'address(v)' (PRIVATE)
+2026-02-05 02:32:32,118 - src.concept_centered - INFO - Exported concept-centered network for 'customer(n)' (EU)
+2026-02-05 02:32:32,161 - src.concept_centered - INFO - Exported concept-centered network for 'customer(n)' (PRIVATE)
+2026-02-05 02:32:34,329 - src.concept_centered - INFO - Exported concept-centered network for 'citizen(n)' (EU)
+2026-02-05 02:32:34,397 - src.concept_centered - INFO - Exported concept-centered network for 'citizen(n)' (PRIVATE)
+2026-02-05 02:32:36,486 - src.concept_centered - INFO - Exported concept-centered network for 'job(n)' (EU)
+2026-02-05 02:32:36,563 - src.concept_centered - INFO - Exported concept-centered network for 'job(n)' (PRIVATE)
+2026-02-05 02:32:40,219 - src.concept_centered - INFO - Exported concept-centered network for 'different(a)' (EU)
+2026-02-05 02:32:40,331 - src.concept_centered - INFO - Exported concept-centered network for 'different(a)' (PRIVATE)
+2026-02-05 02:32:43,257 - src.concept_centered - INFO - Exported concept-centered network for 'consumer(n)' (EU)
+2026-02-05 02:32:43,317 - src.concept_centered - INFO - Exported concept-centered network for 'consumer(n)' (PRIVATE)
+2026-02-05 02:32:46,955 - src.concept_centered - INFO - Exported concept-centered network for 'technical(a)' (EU)
+2026-02-05 02:32:47,080 - src.concept_centered - INFO - Exported concept-centered network for 'technical(a)' (PRIVATE)
+2026-02-05 02:32:49,422 - src.concept_centered - INFO - Exported concept-centered network for 'consideration(n)' (EU)
+2026-02-05 02:32:49,474 - src.concept_centered - INFO - Exported concept-centered network for 'consideration(n)' (PRIVATE)
+2026-02-05 02:32:50,932 - src.concept_centered - INFO - Exported concept-centered network for 'evaluation(n)' (EU)
+2026-02-05 02:32:50,975 - src.concept_centered - INFO - Exported concept-centered network for 'evaluation(n)' (PRIVATE)
+2026-02-05 02:32:52,402 - src.concept_centered - INFO - Exported concept-centered network for 'train(v)' (EU)
+2026-02-05 02:32:52,441 - src.concept_centered - INFO - Exported concept-centered network for 'train(v)' (PRIVATE)
+2026-02-05 02:32:54,854 - src.concept_centered - INFO - Exported concept-centered network for 'network(n)' (EU)
+2026-02-05 02:32:54,912 - src.concept_centered - INFO - Exported concept-centered network for 'network(n)' (PRIVATE)
+2026-02-05 02:32:57,125 - src.concept_centered - INFO - Exported concept-centered network for 'community(n)' (EU)
+2026-02-05 02:32:57,187 - src.concept_centered - INFO - Exported concept-centered network for 'community(n)' (PRIVATE)
+2026-02-05 02:33:00,506 - src.concept_centered - INFO - Exported concept-centered network for 'relate(v)' (EU)
+2026-02-05 02:33:00,611 - src.concept_centered - INFO - Exported concept-centered network for 'relate(v)' (PRIVATE)
+2026-02-05 02:33:02,447 - src.concept_centered - INFO - Exported concept-centered network for 'mitigate(v)' (EU)
+2026-02-05 02:33:02,484 - src.concept_centered - INFO - Exported concept-centered network for 'mitigate(v)' (PRIVATE)
+2026-02-05 02:33:04,286 - src.concept_centered - INFO - Exported concept-centered network for 'most(a)' (EU)
+2026-02-05 02:33:04,339 - src.concept_centered - INFO - Exported concept-centered network for 'most(a)' (PRIVATE)
+2026-02-05 02:33:07,310 - src.concept_centered - INFO - Exported concept-centered network for 'project(n)' (EU)
+2026-02-05 02:33:07,382 - src.concept_centered - INFO - Exported concept-centered network for 'project(n)' (PRIVATE)
+2026-02-05 02:33:10,100 - src.concept_centered - INFO - Exported concept-centered network for 'economic(a)' (EU)
+2026-02-05 02:33:10,161 - src.concept_centered - INFO - Exported concept-centered network for 'economic(a)' (PRIVATE)
+2026-02-05 02:33:12,606 - src.concept_centered - INFO - Exported concept-centered network for 'assess(v)' (EU)
+2026-02-05 02:33:12,670 - src.concept_centered - INFO - Exported concept-centered network for 'assess(v)' (PRIVATE)
+2026-02-05 02:33:14,932 - src.concept_centered - INFO - Exported concept-centered network for 'liability(n)' (EU)
+2026-02-05 02:33:14,980 - src.concept_centered - INFO - Exported concept-centered network for 'liability(n)' (PRIVATE)
+2026-02-05 02:33:18,895 - src.concept_centered - INFO - Exported concept-centered network for 'research(n)' (EU)
+2026-02-05 02:33:19,063 - src.concept_centered - INFO - Exported concept-centered network for 'research(n)' (PRIVATE)
+2026-02-05 02:33:23,026 - src.concept_centered - INFO - Exported concept-centered network for 'issue(n)' (EU)
+2026-02-05 02:33:23,268 - src.concept_centered - INFO - Exported concept-centered network for 'issue(n)' (PRIVATE)
+2026-02-05 02:33:26,485 - src.concept_centered - INFO - Exported concept-centered network for 'role(n)' (EU)
+2026-02-05 02:33:26,563 - src.concept_centered - INFO - Exported concept-centered network for 'role(n)' (PRIVATE)
+2026-02-05 02:33:28,824 - src.concept_centered - INFO - Exported concept-centered network for 'economy(n)' (EU)
+2026-02-05 02:33:28,890 - src.concept_centered - INFO - Exported concept-centered network for 'economy(n)' (PRIVATE)
+2026-02-05 02:33:30,430 - src.concept_centered - INFO - Exported concept-centered network for 'engage(v)' (EU)
+2026-02-05 02:33:30,468 - src.concept_centered - INFO - Exported concept-centered network for 'engage(v)' (PRIVATE)
+2026-02-05 02:33:33,482 - src.concept_centered - INFO - Exported concept-centered network for 'term(n)' (EU)
+2026-02-05 02:33:33,573 - src.concept_centered - INFO - Exported concept-centered network for 'term(n)' (PRIVATE)
+2026-02-05 02:33:36,326 - src.concept_centered - INFO - Exported concept-centered network for 'significant(a)' (EU)
+2026-02-05 02:33:36,380 - src.concept_centered - INFO - Exported concept-centered network for 'significant(a)' (PRIVATE)
+2026-02-05 02:33:38,027 - src.concept_centered - INFO - Exported concept-centered network for 'look(v)' (EU)
+2026-02-05 02:33:38,068 - src.concept_centered - INFO - Exported concept-centered network for 'look(v)' (PRIVATE)
+2026-02-05 02:33:40,935 - src.concept_centered - INFO - Exported concept-centered network for 'purpose(n)' (EU)
+2026-02-05 02:33:41,008 - src.concept_centered - INFO - Exported concept-centered network for 'purpose(n)' (PRIVATE)
+2026-02-05 02:33:43,192 - src.concept_centered - INFO - Exported concept-centered network for 'trust(n)' (EU)
+2026-02-05 02:33:43,239 - src.concept_centered - INFO - Exported concept-centered network for 'trust(n)' (PRIVATE)
+2026-02-05 02:33:44,388 - src.concept_centered - INFO - Exported concept-centered network for 'multiple(a)' (EU)
+2026-02-05 02:33:44,414 - src.concept_centered - INFO - Exported concept-centered network for 'multiple(a)' (PRIVATE)
+2026-02-05 02:33:46,226 - src.concept_centered - INFO - Exported concept-centered network for 'raise(v)' (EU)
+2026-02-05 02:33:46,284 - src.concept_centered - INFO - Exported concept-centered network for 'raise(v)' (PRIVATE)
+2026-02-05 02:33:48,938 - src.concept_centered - INFO - Exported concept-centered network for 'measure(n)' (EU)
+2026-02-05 02:33:48,998 - src.concept_centered - INFO - Exported concept-centered network for 'measure(n)' (PRIVATE)
+2026-02-05 02:33:53,064 - src.concept_centered - INFO - Exported concept-centered network for 'case(n)' (EU)
+2026-02-05 02:33:53,186 - src.concept_centered - INFO - Exported concept-centered network for 'case(n)' (PRIVATE)
+2026-02-05 02:33:56,422 - src.concept_centered - INFO - Exported concept-centered network for 'benefit(n)' (EU)
+2026-02-05 02:33:56,516 - src.concept_centered - INFO - Exported concept-centered network for 'benefit(n)' (PRIVATE)
+2026-02-05 02:33:58,956 - src.concept_centered - INFO - Exported concept-centered network for 'wide(a)' (EU)
+2026-02-05 02:33:59,046 - src.concept_centered - INFO - Exported concept-centered network for 'wide(a)' (PRIVATE)
+2026-02-05 02:34:01,392 - src.concept_centered - INFO - Exported concept-centered network for 'other(n)' (EU)
+2026-02-05 02:34:01,473 - src.concept_centered - INFO - Exported concept-centered network for 'other(n)' (PRIVATE)
+2026-02-05 02:34:08,837 - src.concept_centered - INFO - Exported concept-centered network for 'designer(n)' (EU)
+2026-02-05 02:34:08,863 - src.concept_centered - INFO - Exported concept-centered network for 'designer(n)' (PRIVATE)
+2026-02-05 02:34:09,646 - src.concept_centered - INFO - Exported concept-centered network for 'program(n)' (EU)
+2026-02-05 02:34:09,696 - src.concept_centered - INFO - Exported concept-centered network for 'program(n)' (PRIVATE)
+2026-02-05 02:34:11,939 - src.concept_centered - INFO - Exported concept-centered network for 'quality(n)' (EU)
+2026-02-05 02:34:12,005 - src.concept_centered - INFO - Exported concept-centered network for 'quality(n)' (PRIVATE)
+2026-02-05 02:34:13,254 - src.concept_centered - INFO - Exported concept-centered network for 'norm(n)' (EU)
+2026-02-05 02:34:13,282 - src.concept_centered - INFO - Exported concept-centered network for 'norm(n)' (PRIVATE)
+2026-02-05 02:34:14,612 - src.concept_centered - INFO - Exported concept-centered network for 'essential(a)' (EU)
+2026-02-05 02:34:14,654 - src.concept_centered - INFO - Exported concept-centered network for 'essential(a)' (PRIVATE)
+2026-02-05 02:34:16,256 - src.concept_centered - INFO - Exported concept-centered network for 'collaboration(n)' (EU)
+2026-02-05 02:34:16,301 - src.concept_centered - INFO - Exported concept-centered network for 'collaboration(n)' (PRIVATE)
+2026-02-05 02:34:17,206 - src.concept_centered - INFO - Exported concept-centered network for 'inclusive(a)' (EU)
+2026-02-05 02:34:17,223 - src.concept_centered - INFO - Exported concept-centered network for 'inclusive(a)' (PRIVATE)
+2026-02-05 02:34:19,302 - src.concept_centered - INFO - Exported concept-centered network for 'software(n)' (EU)
+2026-02-05 02:34:19,361 - src.concept_centered - INFO - Exported concept-centered network for 'software(n)' (PRIVATE)
+2026-02-05 02:34:21,124 - src.concept_centered - INFO - Exported concept-centered network for 'recent(a)' (EU)
+2026-02-05 02:34:21,157 - src.concept_centered - INFO - Exported concept-centered network for 'recent(a)' (PRIVATE)
+2026-02-05 02:34:23,304 - src.concept_centered - INFO - Exported concept-centered network for 'global(a)' (EU)
+2026-02-05 02:34:23,373 - src.concept_centered - INFO - Exported concept-centered network for 'global(a)' (PRIVATE)
+2026-02-05 02:34:26,826 - src.concept_centered - INFO - Exported concept-centered network for 'increase(v)' (EU)
+2026-02-05 02:34:26,930 - src.concept_centered - INFO - Exported concept-centered network for 'increase(v)' (PRIVATE)
+2026-02-05 02:34:28,510 - src.concept_centered - INFO - Exported concept-centered network for 'sensitive(a)' (EU)
+2026-02-05 02:34:28,533 - src.concept_centered - INFO - Exported concept-centered network for 'sensitive(a)' (PRIVATE)
+2026-02-05 02:34:29,107 - src.concept_centered - INFO - Exported concept-centered network for 'day(n)' (EU)
+2026-02-05 02:34:29,123 - src.concept_centered - INFO - Exported concept-centered network for 'day(n)' (PRIVATE)
+2026-02-05 02:34:29,424 - src.concept_centered - INFO - Exported concept-centered network for 'bot(n)' (EU)
+2026-02-05 02:34:29,463 - src.concept_centered - INFO - Exported concept-centered network for 'bot(n)' (PRIVATE)
+2026-02-05 02:34:31,448 - src.concept_centered - INFO - Exported concept-centered network for 'recommendation(n)' (EU)
+2026-02-05 02:34:31,515 - src.concept_centered - INFO - Exported concept-centered network for 'recommendation(n)' (PRIVATE)
+2026-02-05 02:34:36,392 - src.concept_centered - INFO - Exported concept-centered network for 'technology(n)' (EU)
+2026-02-05 02:34:36,619 - src.concept_centered - INFO - Exported concept-centered network for 'technology(n)' (PRIVATE)
+2026-02-05 02:34:39,710 - src.concept_centered - INFO - Exported concept-centered network for 'clear(a)' (EU)
+2026-02-05 02:34:39,765 - src.concept_centered - INFO - Exported concept-centered network for 'clear(a)' (PRIVATE)
+2026-02-05 02:34:42,431 - src.concept_centered - INFO - Exported concept-centered network for 'developer(n)' (EU)
+2026-02-05 02:34:42,498 - src.concept_centered - INFO - Exported concept-centered network for 'developer(n)' (PRIVATE)
+2026-02-05 02:34:45,366 - src.concept_centered - INFO - Exported concept-centered network for 'healthcare(n)' (EU)
+2026-02-05 02:34:45,436 - src.concept_centered - INFO - Exported concept-centered network for 'healthcare(n)' (PRIVATE)
+2026-02-05 02:34:48,002 - src.concept_centered - INFO - Exported concept-centered network for 'dataset(n)' (EU)
+2026-02-05 02:34:48,127 - src.concept_centered - INFO - Exported concept-centered network for 'dataset(n)' (PRIVATE)
+2026-02-05 02:34:49,380 - src.concept_centered - INFO - Exported concept-centered network for 'feedback(n)' (EU)
+2026-02-05 02:34:49,418 - src.concept_centered - INFO - Exported concept-centered network for 'feedback(n)' (PRIVATE)
+2026-02-05 02:34:49,713 - src.concept_centered - INFO - Exported concept-centered network for 'labor(n)' (EU)
+2026-02-05 02:34:49,743 - src.concept_centered - INFO - Exported concept-centered network for 'labor(n)' (PRIVATE)
+2026-02-05 02:34:51,184 - src.concept_centered - INFO - Exported concept-centered network for 'fairness(n)' (EU)
+2026-02-05 02:34:51,272 - src.concept_centered - INFO - Exported concept-centered network for 'fairness(n)' (PRIVATE)
+2026-02-05 02:34:53,259 - src.concept_centered - INFO - Exported concept-centered network for 'explore(v)' (EU)
+2026-02-05 02:34:53,320 - src.concept_centered - INFO - Exported concept-centered network for 'explore(v)' (PRIVATE)
+2026-02-05 02:34:57,220 - src.concept_centered - INFO - Exported concept-centered network for 'policy(n)' (EU)
+2026-02-05 02:34:57,373 - src.concept_centered - INFO - Exported concept-centered network for 'policy(n)' (PRIVATE)
+2026-02-05 02:35:01,480 - src.concept_centered - INFO - Exported concept-centered network for 'company(n)' (EU)
+2026-02-05 02:35:01,597 - src.concept_centered - INFO - Exported concept-centered network for 'company(n)' (PRIVATE)
+2026-02-05 02:35:03,668 - src.concept_centered - INFO - Exported concept-centered network for 'progress(n)' (EU)
+2026-02-05 02:35:03,702 - src.concept_centered - INFO - Exported concept-centered network for 'progress(n)' (PRIVATE)
+2026-02-05 02:35:06,458 - src.concept_centered - INFO - Exported concept-centered network for 'environment(n)' (EU)
+2026-02-05 02:35:06,532 - src.concept_centered - INFO - Exported concept-centered network for 'environment(n)' (PRIVATE)
+2026-02-05 02:35:09,645 - src.concept_centered - INFO - Exported concept-centered network for 'governance(n)' (EU)
+2026-02-05 02:35:09,725 - src.concept_centered - INFO - Exported concept-centered network for 'governance(n)' (PRIVATE)
+2026-02-05 02:35:13,516 - src.concept_centered - INFO - Exported concept-centered network for 'identify(v)' (EU)
+2026-02-05 02:35:13,638 - src.concept_centered - INFO - Exported concept-centered network for 'identify(v)' (PRIVATE)
+2026-02-05 02:35:15,469 - src.concept_centered - INFO - Exported concept-centered network for 'student(n)' (EU)
+2026-02-05 02:35:15,496 - src.concept_centered - INFO - Exported concept-centered network for 'student(n)' (PRIVATE)
+2026-02-05 02:35:17,140 - src.concept_centered - INFO - Exported concept-centered network for 'contribute(v)' (EU)
+2026-02-05 02:35:17,191 - src.concept_centered - INFO - Exported concept-centered network for 'contribute(v)' (PRIVATE)
+2026-02-05 02:35:19,538 - src.concept_centered - INFO - Exported concept-centered network for 'mean(v)' (EU)
+2026-02-05 02:35:19,592 - src.concept_centered - INFO - Exported concept-centered network for 'mean(v)' (PRIVATE)
+2026-02-05 02:35:21,032 - src.concept_centered - INFO - Exported concept-centered network for 'update(v)' (EU)
+2026-02-05 02:35:21,068 - src.concept_centered - INFO - Exported concept-centered network for 'update(v)' (PRIVATE)
+2026-02-05 02:35:21,867 - src.concept_centered - INFO - Exported concept-centered network for 'participant(n)' (EU)
+2026-02-05 02:35:21,906 - src.concept_centered - INFO - Exported concept-centered network for 'participant(n)' (PRIVATE)
+2026-02-05 02:35:23,709 - src.concept_centered - INFO - Exported concept-centered network for 'automation(n)' (EU)
+2026-02-05 02:35:23,761 - src.concept_centered - INFO - Exported concept-centered network for 'automation(n)' (PRIVATE)
+2026-02-05 02:35:25,495 - src.concept_centered - INFO - Exported concept-centered network for 'implication(n)' (EU)
+2026-02-05 02:35:25,533 - src.concept_centered - INFO - Exported concept-centered network for 'implication(n)' (PRIVATE)
+2026-02-05 02:35:27,881 - src.concept_centered - INFO - Exported concept-centered network for 'involve(v)' (EU)
+2026-02-05 02:35:27,946 - src.concept_centered - INFO - Exported concept-centered network for 'involve(v)' (PRIVATE)
+2026-02-05 02:35:29,481 - src.concept_centered - INFO - Exported concept-centered network for 'employee(n)' (EU)
+2026-02-05 02:35:29,524 - src.concept_centered - INFO - Exported concept-centered network for 'employee(n)' (PRIVATE)
+2026-02-05 02:35:31,010 - src.concept_centered - INFO - Exported concept-centered network for 'range(n)' (EU)
+2026-02-05 02:35:31,057 - src.concept_centered - INFO - Exported concept-centered network for 'range(n)' (PRIVATE)
+2026-02-05 02:35:32,911 - src.concept_centered - INFO - Exported concept-centered network for 'performance(n)' (EU)
+2026-02-05 02:35:32,964 - src.concept_centered - INFO - Exported concept-centered network for 'performance(n)' (PRIVATE)
+2026-02-05 02:35:35,344 - src.concept_centered - INFO - Exported concept-centered network for 'promote(v)' (EU)
+2026-02-05 02:35:35,420 - src.concept_centered - INFO - Exported concept-centered network for 'promote(v)' (PRIVATE)
+2026-02-05 02:35:36,656 - src.concept_centered - INFO - Exported concept-centered network for 'advance(v)' (EU)
+2026-02-05 02:35:36,674 - src.concept_centered - INFO - Exported concept-centered network for 'advance(v)' (PRIVATE)
+2026-02-05 02:35:39,434 - src.concept_centered - INFO - Exported concept-centered network for 'solution(n)' (EU)
+2026-02-05 02:35:39,539 - src.concept_centered - INFO - Exported concept-centered network for 'solution(n)' (PRIVATE)
+2026-02-05 02:35:42,312 - src.concept_centered - INFO - Exported concept-centered network for 'appropriate(a)' (EU)
+2026-02-05 02:35:42,382 - src.concept_centered - INFO - Exported concept-centered network for 'appropriate(a)' (PRIVATE)
+2026-02-05 02:35:43,891 - src.concept_centered - INFO - Exported concept-centered network for 'demonstrate(v)' (EU)
+2026-02-05 02:35:43,923 - src.concept_centered - INFO - Exported concept-centered network for 'demonstrate(v)' (PRIVATE)
+2026-02-05 02:35:44,728 - src.concept_centered - INFO - Exported concept-centered network for 'location(n)' (EU)
+2026-02-05 02:35:44,749 - src.concept_centered - INFO - Exported concept-centered network for 'location(n)' (PRIVATE)
+2026-02-05 02:35:45,512 - src.concept_centered - INFO - Exported concept-centered network for 'advance(n)' (EU)
+2026-02-05 02:35:45,537 - src.concept_centered - INFO - Exported concept-centered network for 'advance(n)' (PRIVATE)
+2026-02-05 02:35:48,584 - src.concept_centered - INFO - Exported concept-centered network for 'group(n)' (EU)
+2026-02-05 02:35:48,662 - src.concept_centered - INFO - Exported concept-centered network for 'group(n)' (PRIVATE)
+2026-02-05 02:35:50,931 - src.concept_centered - INFO - Exported concept-centered network for 'step(n)' (EU)
+2026-02-05 02:35:50,976 - src.concept_centered - INFO - Exported concept-centered network for 'step(n)' (PRIVATE)
+2026-02-05 02:35:53,511 - src.concept_centered - INFO - Exported concept-centered network for 'knowledge(n)' (EU)
+2026-02-05 02:35:53,563 - src.concept_centered - INFO - Exported concept-centered network for 'knowledge(n)' (PRIVATE)
+2026-02-05 02:35:55,682 - src.concept_centered - INFO - Exported concept-centered network for 'harm(n)' (EU)
+2026-02-05 02:35:55,734 - src.concept_centered - INFO - Exported concept-centered network for 'harm(n)' (PRIVATE)
+2026-02-05 02:35:58,373 - src.concept_centered - INFO - Exported concept-centered network for 'instance(n)' (EU)
+2026-02-05 02:35:58,429 - src.concept_centered - INFO - Exported concept-centered network for 'instance(n)' (PRIVATE)
+2026-02-05 02:36:00,538 - src.concept_centered - INFO - Exported concept-centered network for 'line(n)' (EU)
+2026-02-05 02:36:00,578 - src.concept_centered - INFO - Exported concept-centered network for 'line(n)' (PRIVATE)
+2026-02-05 02:36:02,175 - src.concept_centered - INFO - Exported concept-centered network for 'text(n)' (EU)
+2026-02-05 02:36:02,211 - src.concept_centered - INFO - Exported concept-centered network for 'text(n)' (PRIVATE)
+2026-02-05 02:36:05,707 - src.concept_centered - INFO - Exported concept-centered network for 'artificial(a)' (EU)
+2026-02-05 02:36:05,775 - src.concept_centered - INFO - Exported concept-centered network for 'artificial(a)' (PRIVATE)
+2026-02-05 02:36:07,926 - src.concept_centered - INFO - Exported concept-centered network for 'expertise(n)' (EU)
+2026-02-05 02:36:07,965 - src.concept_centered - INFO - Exported concept-centered network for 'expertise(n)' (PRIVATE)
+2026-02-05 02:36:09,786 - src.concept_centered - INFO - Exported concept-centered network for 'researcher(n)' (EU)
+2026-02-05 02:36:09,884 - src.concept_centered - INFO - Exported concept-centered network for 'researcher(n)' (PRIVATE)
+2026-02-05 02:36:13,286 - src.concept_centered - INFO - Exported concept-centered network for 'many(a)' (EU)
+2026-02-05 02:36:13,384 - src.concept_centered - INFO - Exported concept-centered network for 'many(a)' (PRIVATE)
+2026-02-05 02:36:15,385 - src.concept_centered - INFO - Exported concept-centered network for 'internal(a)' (EU)
+2026-02-05 02:36:15,424 - src.concept_centered - INFO - Exported concept-centered network for 'internal(a)' (PRIVATE)
+2026-02-05 02:36:17,217 - src.concept_centered - INFO - Exported concept-centered network for 'review(n)' (EU)
+2026-02-05 02:36:17,278 - src.concept_centered - INFO - Exported concept-centered network for 'review(n)' (PRIVATE)
+2026-02-05 02:36:21,012 - src.concept_centered - INFO - Exported concept-centered network for 'user(n)' (EU)
+2026-02-05 02:36:21,216 - src.concept_centered - INFO - Exported concept-centered network for 'user(n)' (PRIVATE)
+2026-02-05 02:36:25,595 - src.concept_centered - INFO - Exported concept-centered network for 'social(a)' (EU)
+2026-02-05 02:36:25,694 - src.concept_centered - INFO - Exported concept-centered network for 'social(a)' (PRIVATE)
+2026-02-05 02:36:28,234 - src.concept_centered - INFO - Exported concept-centered network for 'facial(a)' (EU)
+2026-02-05 02:36:28,278 - src.concept_centered - INFO - Exported concept-centered network for 'facial(a)' (PRIVATE)
+2026-02-05 02:36:30,835 - src.concept_centered - INFO - Exported concept-centered network for 'adopt(v)' (EU)
+2026-02-05 02:36:30,886 - src.concept_centered - INFO - Exported concept-centered network for 'adopt(v)' (PRIVATE)
+2026-02-05 02:36:33,228 - src.concept_centered - INFO - Exported concept-centered network for 'place(n)' (EU)
+2026-02-05 02:36:33,280 - src.concept_centered - INFO - Exported concept-centered network for 'place(n)' (PRIVATE)
+2026-02-05 02:36:35,842 - src.concept_centered - INFO - Exported concept-centered network for 'expert(n)' (EU)
+2026-02-05 02:36:35,900 - src.concept_centered - INFO - Exported concept-centered network for 'expert(n)' (PRIVATE)
+2026-02-05 02:36:40,219 - src.concept_centered - INFO - Exported concept-centered network for 'time(n)' (EU)
+2026-02-05 02:36:40,374 - src.concept_centered - INFO - Exported concept-centered network for 'time(n)' (PRIVATE)
+2026-02-05 02:36:42,387 - src.concept_centered - INFO - Exported concept-centered network for 'face(n)' (EU)
+2026-02-05 02:36:42,401 - src.concept_centered - INFO - Exported concept-centered network for 'face(n)' (PRIVATE)
+2026-02-05 02:36:43,011 - src.concept_centered - INFO - Exported concept-centered network for 'secure(a)' (EU)
+2026-02-05 02:36:43,029 - src.concept_centered - INFO - Exported concept-centered network for 'secure(a)' (PRIVATE)
+2026-02-05 02:36:44,762 - src.concept_centered - INFO - Exported concept-centered network for 'ethic(n)' (EU)
+2026-02-05 02:36:44,829 - src.concept_centered - INFO - Exported concept-centered network for 'ethic(n)' (PRIVATE)
+2026-02-05 02:36:45,858 - src.concept_centered - INFO - Exported concept-centered network for 'diverse(a)' (EU)
+2026-02-05 02:36:45,879 - src.concept_centered - INFO - Exported concept-centered network for 'diverse(a)' (PRIVATE)
+2026-02-05 02:36:48,651 - src.concept_centered - INFO - Exported concept-centered network for 'number(n)' (EU)
+2026-02-05 02:36:48,705 - src.concept_centered - INFO - Exported concept-centered network for 'number(n)' (PRIVATE)
+2026-02-05 02:36:51,439 - src.concept_centered - INFO - Exported concept-centered network for 'design(v)' (EU)
+2026-02-05 02:36:51,522 - src.concept_centered - INFO - Exported concept-centered network for 'design(v)' (PRIVATE)
+2026-02-05 02:36:53,813 - src.concept_centered - INFO - Exported concept-centered network for 'goal(n)' (EU)
+2026-02-05 02:36:53,854 - src.concept_centered - INFO - Exported concept-centered network for 'goal(n)' (PRIVATE)
+2026-02-05 02:36:55,592 - src.concept_centered - INFO - Exported concept-centered network for 'publish(v)' (EU)
+2026-02-05 02:36:55,635 - src.concept_centered - INFO - Exported concept-centered network for 'publish(v)' (PRIVATE)
+2026-02-05 02:36:58,088 - src.concept_centered - INFO - Exported concept-centered network for 'bias(n)' (EU)
+2026-02-05 02:36:58,198 - src.concept_centered - INFO - Exported concept-centered network for 'bias(n)' (PRIVATE)
+2026-02-05 02:37:01,161 - src.concept_centered - INFO - Exported concept-centered network for 'transparency(n)' (EU)
+2026-02-05 02:37:01,225 - src.concept_centered - INFO - Exported concept-centered network for 'transparency(n)' (PRIVATE)
+2026-02-05 02:37:05,963 - src.concept_centered - INFO - Exported concept-centered network for 'other(a)' (EU)
+2026-02-05 02:37:06,109 - src.concept_centered - INFO - Exported concept-centered network for 'other(a)' (PRIVATE)
+2026-02-05 02:37:09,118 - src.concept_centered - INFO - Exported concept-centered network for 'start(v)' (EU)
+2026-02-05 02:37:09,158 - src.concept_centered - INFO - Exported concept-centered network for 'start(v)' (PRIVATE)
+2026-02-05 02:37:11,986 - src.concept_centered - INFO - Exported concept-centered network for 'propose(v)' (EU)
+2026-02-05 02:37:12,040 - src.concept_centered - INFO - Exported concept-centered network for 'propose(v)' (PRIVATE)
+2026-02-05 02:37:15,915 - src.concept_centered - INFO - Exported concept-centered network for 'specific(a)' (EU)
+2026-02-05 02:37:16,003 - src.concept_centered - INFO - Exported concept-centered network for 'specific(a)' (PRIVATE)
+2026-02-05 02:37:17,364 - src.concept_centered - INFO - Exported concept-centered network for 'recognize(v)' (EU)
+2026-02-05 02:37:17,381 - src.concept_centered - INFO - Exported concept-centered network for 'recognize(v)' (PRIVATE)
+2026-02-05 02:37:19,885 - src.concept_centered - INFO - Exported concept-centered network for 'access(n)' (EU)
+2026-02-05 02:37:19,955 - src.concept_centered - INFO - Exported concept-centered network for 'access(n)' (PRIVATE)
+2026-02-05 02:37:23,598 - src.concept_centered - INFO - Exported concept-centered network for 'large(a)' (EU)
+2026-02-05 02:37:23,657 - src.concept_centered - INFO - Exported concept-centered network for 'large(a)' (PRIVATE)
+2026-02-05 02:37:27,053 - src.concept_centered - INFO - Exported concept-centered network for 'support(v)' (EU)
+2026-02-05 02:37:27,168 - src.concept_centered - INFO - Exported concept-centered network for 'support(v)' (PRIVATE)
+2026-02-05 02:37:30,000 - src.concept_centered - INFO - Exported concept-centered network for 'world(n)' (EU)
+2026-02-05 02:37:30,094 - src.concept_centered - INFO - Exported concept-centered network for 'world(n)' (PRIVATE)
+2026-02-05 02:37:32,758 - src.concept_centered - INFO - Exported concept-centered network for 'safety(n)' (EU)
+2026-02-05 02:37:32,844 - src.concept_centered - INFO - Exported concept-centered network for 'safety(n)' (PRIVATE)
+2026-02-05 02:37:35,988 - src.concept_centered - INFO - Exported concept-centered network for 'society(n)' (EU)
+2026-02-05 02:37:36,104 - src.concept_centered - INFO - Exported concept-centered network for 'society(n)' (PRIVATE)
+2026-02-05 02:37:37,452 - src.concept_centered - INFO - Exported concept-centered network for 'voice(n)' (EU)
+2026-02-05 02:37:37,471 - src.concept_centered - INFO - Exported concept-centered network for 'voice(n)' (PRIVATE)
+2026-02-05 02:37:39,879 - src.concept_centered - INFO - Exported concept-centered network for 'certain(a)' (EU)
+2026-02-05 02:37:39,936 - src.concept_centered - INFO - Exported concept-centered network for 'certain(a)' (PRIVATE)
+2026-02-05 02:37:44,504 - src.concept_centered - INFO - Exported concept-centered network for 'development(n)' (EU)
+2026-02-05 02:37:44,637 - src.concept_centered - INFO - Exported concept-centered network for 'development(n)' (PRIVATE)
+2026-02-05 02:37:48,552 - src.concept_centered - INFO - Exported concept-centered network for 'state(n)' (EU)
+2026-02-05 02:37:48,601 - src.concept_centered - INFO - Exported concept-centered network for 'state(n)' (PRIVATE)
+2026-02-05 02:37:50,483 - src.concept_centered - INFO - Exported concept-centered network for 'detect(v)' (EU)
+2026-02-05 02:37:50,513 - src.concept_centered - INFO - Exported concept-centered network for 'detect(v)' (PRIVATE)
+2026-02-05 02:37:53,374 - src.concept_centered - INFO - Exported concept-centered network for 'analysis(n)' (EU)
+2026-02-05 02:37:53,431 - src.concept_centered - INFO - Exported concept-centered network for 'analysis(n)' (PRIVATE)
+2026-02-05 02:37:55,646 - src.concept_centered - INFO - Exported concept-centered network for 'employment(n)' (EU)
+2026-02-05 02:37:55,681 - src.concept_centered - INFO - Exported concept-centered network for 'employment(n)' (PRIVATE)
+2026-02-05 02:37:59,521 - src.concept_centered - INFO - Exported concept-centered network for 'information(n)' (EU)
+2026-02-05 02:37:59,640 - src.concept_centered - INFO - Exported concept-centered network for 'information(n)' (PRIVATE)
+2026-02-05 02:38:02,002 - src.concept_centered - INFO - Exported concept-centered network for 'experience(n)' (EU)
+2026-02-05 02:38:02,051 - src.concept_centered - INFO - Exported concept-centered network for 'experience(n)' (PRIVATE)
+2026-02-05 02:38:03,107 - src.concept_centered - INFO - Exported concept-centered network for 'error(n)' (EU)
+2026-02-05 02:38:03,136 - src.concept_centered - INFO - Exported concept-centered network for 'error(n)' (PRIVATE)
+2026-02-05 02:38:07,187 - src.concept_centered - INFO - Exported concept-centered network for 'use(n)' (EU)
+2026-02-05 02:38:07,336 - src.concept_centered - INFO - Exported concept-centered network for 'use(n)' (PRIVATE)
+2026-02-05 02:38:12,524 - src.concept_centered - INFO - Exported concept-centered network for 'high(a)' (EU)
+2026-02-05 02:38:12,629 - src.concept_centered - INFO - Exported concept-centered network for 'high(a)' (PRIVATE)
+2026-02-05 02:38:15,841 - src.concept_centered - INFO - Exported concept-centered network for 'real(a)' (EU)
+2026-02-05 02:38:15,886 - src.concept_centered - INFO - Exported concept-centered network for 'real(a)' (PRIVATE)
+2026-02-05 02:38:16,597 - __main__ - INFO - Exported concept-centered networks for 373 concepts
+2026-02-05 02:38:16,597 - __main__ - INFO - Output directory: C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs\concept_centered
+2026-02-05 02:38:16,598 - __main__ - INFO - ============================================================
+2026-02-05 02:38:16,598 - __main__ - INFO - PIPELINE COMPLETE
+2026-02-05 02:38:16,598 - __main__ - INFO - ============================================================
+2026-02-05 02:38:16,598 - __main__ - INFO - Outputs saved to: C:\Users\Elgun\Downloads\PRJ_5DA14_TP-mapaie-semantic-networks\outputs
+2026-02-05 02:38:16,598 - __main__ - INFO - Selected concepts for visualization: ['involve(v)', 'board(n)', 'useful(a)']
+2026-02-05 02:38:16,598 - __main__ - INFO - Exported 373 concept-centered networks

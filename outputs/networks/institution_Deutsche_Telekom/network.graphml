@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="framework(n)" />
+    <node id="guideline(n)" />
+    <node id="customer(n)" />
+    <node id="transparency(n)" />
+    <node id="communicate(v)" />
+    <node id="regard(v)" />
+    <node id="use(n)" />
+    <node id="datum(n)" />
+    <node id="cooperative(a)" />
+    <node id="foster(v)" />
+    <node id="model(n)" />
+    <node id="article(n)" />
+    <node id="further(a)" />
+    <node id="profile(a)" />
+    <node id="define(v)" />
+    <node id="own(a)" />
+    <node id="policy(n)" />
+    <node id="artificial(a)" />
+    <node id="close(a)" />
+    <node id="i18n(n)" />
+    <node id="layer(n)" />
+    <node id="anchor(n)" />
+    <node id="top(n)" />
+    <node id="open(a)" />
+    <node id="error(n)" />
+    <node id="occur(v)" />
+    <edge source="framework(n)" target="guideline(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="transparency(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="communicate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="regard(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="customer(n)" target="datum(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="use(n)" target="further(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="use(n)" target="article(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cooperative(a)" target="foster(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cooperative(a)" target="model(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="article(n)" target="further(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="article(n)" target="profile(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="article(n)" target="define(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="article(n)" target="own(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="article(n)" target="policy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="article(n)" target="artificial(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="further(a)" target="profile(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="further(a)" target="define(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="further(a)" target="own(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="further(a)" target="policy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="close(a)" target="i18n(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="close(a)" target="layer(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="close(a)" target="anchor(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="close(a)" target="top(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="close(a)" target="open(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="close(a)" target="error(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="i18n(n)" target="layer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="layer(n)" target="anchor(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="layer(n)" target="top(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="layer(n)" target="open(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="layer(n)" target="error(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="layer(n)" target="occur(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="anchor(n)" target="error(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="top(n)" target="error(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="open(a)" target="error(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="error(n)" target="occur(v)">
+      <data key="d0">2</data>
+    </edge>
+  </graph>
+</graphml>

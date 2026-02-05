@@ -1,0 +1,9 @@
+concept,is_ego,degree
+error(n),False,6
+top(n),False,3
+i18n(n),False,2
+open(a),False,3
+layer(n),True,7
+occur(v),False,2
+anchor(n),False,3
+close(a),False,6

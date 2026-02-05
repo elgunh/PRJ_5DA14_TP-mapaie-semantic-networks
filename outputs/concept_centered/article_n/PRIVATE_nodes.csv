@@ -1,0 +1,9 @@
+concept,is_ego,degree
+define(v),False,2
+own(a),False,2
+article(n),True,7
+policy(n),False,2
+use(n),False,2
+further(a),False,6
+profile(a),False,2
+artificial(a),False,1

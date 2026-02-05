@@ -1,0 +1,409 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="human(n)" />
+    <node id="society(n)" />
+    <node id="age(n)" />
+    <node id="artificial(a)" />
+    <node id="intelligence(n)" />
+    <node id="browser(n)" />
+    <node id="well(a)" />
+    <node id="user(n)" />
+    <node id="experience(n)" />
+    <node id="update(v)" />
+    <node id="more(a)" />
+    <node id="website(n)" />
+    <node id="publication(n)" />
+    <node id="detail(n)" />
+    <node id="life(n)" />
+    <node id="transform(v)" />
+    <node id="most(a)" />
+    <node id="short(a)" />
+    <node id="ongoing(a)" />
+    <node id="discussion(n)" />
+    <node id="limit(v)" />
+    <node id="medium(a)" />
+    <node id="term(n)" />
+    <node id="effect(n)" />
+    <node id="comprehensive(a)" />
+    <node id="report(n)" />
+    <node id="immediate(a)" />
+    <node id="challenge(n)" />
+    <node id="explore(v)" />
+    <node id="long(a)" />
+    <node id="impact(n)" />
+    <node id="view(n)" />
+    <node id="citation(n)" />
+    <node id="format(n)" />
+    <node id="style(n)" />
+    <node id="language(n)" />
+    <node id="harvard(v)" />
+    <node id="language(v)" />
+    <node id="close(a)" />
+    <node id="available(a)" />
+    <node id="pdf(n)" />
+    <node id="relate(v)" />
+    <node id="publish(v)" />
+    <node id="corporate(a)" />
+    <node id="technology(n)" />
+    <node id="culture(n)" />
+    <node id="education(n)" />
+    <node id="social(a)" />
+    <node id="cognitive(a)" />
+    <node id="skill(n)" />
+    <node id="change(n)" />
+    <node id="smart(a)" />
+    <node id="technological(a)" />
+    <node id="isbn(v)" />
+    <node id="number(n)" />
+    <node id="release(v)" />
+    <node id="less(a)" />
+    <node id="viewer(n)" />
+    <node id="web(n)" />
+    <node id="version(n)" />
+    <node id="separate(a)" />
+    <node id="window(n)" />
+    <node id="annotation(n)" />
+    <node id="pop(v)" />
+    <node id="annotate(v)" />
+    <node id="document(n)" />
+    <node id="share(v)" />
+    <edge source="human(n)" target="society(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="human(n)" target="age(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(n)" target="artificial(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(n)" target="intelligence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="society(n)" target="age(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="society(n)" target="artificial(a)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="society(n)" target="intelligence(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="society(n)" target="detail(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="society(n)" target="publication(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="society(n)" target="life(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="society(n)" target="transform(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="age(n)" target="artificial(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="age(n)" target="intelligence(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="artificial(a)" target="intelligence(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="artificial(a)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="intelligence(n)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="browser(n)" target="well(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="browser(n)" target="user(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="browser(n)" target="experience(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="browser(n)" target="update(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="more(a)" target="website(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="more(a)" target="publication(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="more(a)" target="view(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="more(a)" target="number(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="website(n)" target="publication(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="website(n)" target="number(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="website(n)" target="view(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="detail(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="language(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="format(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="number(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="publication(n)" target="view(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="detail(n)" target="language(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="detail(n)" target="format(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="most(a)" target="short(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="short(a)" target="ongoing(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="short(a)" target="discussion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="short(a)" target="limit(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="short(a)" target="medium(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="short(a)" target="term(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="short(a)" target="effect(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="short(a)" target="comprehensive(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="short(a)" target="report(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="short(a)" target="immediate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="short(a)" target="challenge(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="term(n)" target="effect(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="term(n)" target="comprehensive(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="term(n)" target="report(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="term(n)" target="immediate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="term(n)" target="challenge(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="term(n)" target="explore(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="term(n)" target="long(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="report(n)" target="impact(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="report(n)" target="social(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="report(n)" target="change(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="impact(n)" target="social(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="impact(n)" target="change(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="impact(n)" target="number(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="isbn(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="number(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="view(n)" target="release(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="less(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="viewer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="web(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="version(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="separate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="view(n)" target="window(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="citation(n)" target="format(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="style(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="harvard(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="format(n)" target="language(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="format(n)" target="close(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="format(n)" target="available(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="format(n)" target="language(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="format(n)" target="pdf(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="format(n)" target="relate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="publish(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="format(n)" target="corporate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="style(n)" target="language(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="harvard(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="language(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="close(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="available(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="pdf(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="relate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="language(n)" target="publish(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="technology(n)" target="culture(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="technology(n)" target="education(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="technology(n)" target="social(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="technology(n)" target="change(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="education(n)" target="social(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="cognitive(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="skill(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="smart(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="change(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="social(a)" target="technological(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="isbn(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="social(a)" target="number(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="change(n)" target="smart(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="change(n)" target="technological(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="change(n)" target="isbn(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="change(n)" target="number(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="change(n)" target="release(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="technological(a)" target="number(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="isbn(v)" target="number(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="number(n)" target="release(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="number(n)" target="less(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="window(n)" target="annotation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="annotation(n)" target="pop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="annotation(n)" target="annotate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="annotation(n)" target="document(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="annotation(n)" target="share(v)">
+      <data key="d0">2</data>
+    </edge>
+  </graph>
+</graphml>

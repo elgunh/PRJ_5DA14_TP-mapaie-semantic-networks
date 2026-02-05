@@ -1,0 +1,3558 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="committee(n)" />
+    <node id="member(n)" />
+    <node id="problems(n)" />
+    <node id="concept(n)" />
+    <node id="paper(n)" />
+    <node id="project(n)" />
+    <node id="case(n)" />
+    <node id="area(n)" />
+    <node id="euro(n)" />
+    <node id="year(n)" />
+    <node id="table(n)" />
+    <node id="analysis(n)" />
+    <node id="problem(v)" />
+    <node id="assessment(n)" />
+    <node id="mat(v)" />
+    <node id="rationale(n)" />
+    <node id="self(n)" />
+    <node id="drive(v)" />
+    <node id="vehicle(n)" />
+    <node id="penal(a)" />
+    <node id="liability(n)" />
+    <node id="issue(n)" />
+    <node id="key(a)" />
+    <node id="co(n)" />
+    <node id="operation(n)" />
+    <node id="national(a)" />
+    <node id="criminal(a)" />
+    <node id="law(n)" />
+    <node id="international(a)" />
+    <node id="legal(a)" />
+    <node id="framework(n)" />
+    <node id="applicable(a)" />
+    <node id="automated(a)" />
+    <node id="other(a)" />
+    <node id="deployment(n)" />
+    <node id="output(n)" />
+    <node id="common(a)" />
+    <node id="standard(n)" />
+    <node id="relate(v)" />
+    <node id="harm(n)" />
+    <node id="cause(v)" />
+    <node id="instrument(n)" />
+    <node id="establish(v)" />
+    <node id="group(n)" />
+    <node id="5.1.4(a)" />
+    <node id="occasion(n)" />
+    <node id="adoption(n)" />
+    <node id="new(a)" />
+    <node id="responsibility(n)" />
+    <node id="automate(v)" />
+    <node id="need(v)" />
+    <node id="incident(n)" />
+    <node id="question(n)" />
+    <node id="raise(v)" />
+    <node id="responsible(a)" />
+    <node id="states2(n)" />
+    <node id="-learning(n)" />
+    <node id="car(n)" />
+    <node id="trend(n)" />
+    <node id="suggest(v)" />
+    <node id="development(n)" />
+    <node id="machine(n)" />
+    <node id="autonomous(a)" />
+    <node id="become(v)" />
+    <node id="functionality(n)" />
+    <node id="advanced(a)" />
+    <node id="regulatory(a)" />
+    <node id="jurisdiction(n)" />
+    <node id="technical(a)" />
+    <node id="driving(n)" />
+    <node id="special(a)" />
+    <node id="permit(n)" />
+    <node id="activity(n)" />
+    <node id="domestic(a)" />
+    <node id="position(n)" />
+    <node id="permission(n)" />
+    <node id="illegal.5(v)" />
+    <node id="cross(v)" />
+    <node id="interest(n)" />
+    <node id="foresee(v)" />
+    <node id="adapt(v)" />
+    <node id="ensure(v)" />
+    <node id="accident(n)" />
+    <node id="affect(v)" />
+    <node id="recognise(v)" />
+    <node id="system(n)" />
+    <node id="being(n)" />
+    <node id="human(a)" />
+    <node id="instance(n)" />
+    <node id="involve(v)" />
+    <node id="authority(n)" />
+    <node id="crash(n)" />
+    <node id="safe(a)" />
+    <node id="intelligent(a)" />
+    <node id="time(n)" />
+    <node id="present(v)" />
+    <node id="current(a)" />
+    <node id="next(a)" />
+    <node id="clear(a)" />
+    <node id="rule(n)" />
+    <node id="justice(n)" />
+    <node id="simple(a)" />
+    <node id="liable(a)" />
+    <node id="harmful(a)" />
+    <node id="consequence(n)" />
+    <node id="result(n)" />
+    <node id="decision(n)" />
+    <node id="-making(n)" />
+    <node id="process(n)" />
+    <node id="answer(n)" />
+    <node id="behaviour(n)" />
+    <node id="place(n)" />
+    <node id="gap(n)" />
+    <node id="aim(n)" />
+    <node id="regulation(n)" />
+    <node id="outcome(n)" />
+    <node id="determine(v)" />
+    <node id="situation(n)" />
+    <node id="consistent(a)" />
+    <node id="particular(a)" />
+    <node id="serious(a)" />
+    <node id="damage(n)" />
+    <node id="use(n)" />
+    <node id="effect(n)" />
+    <node id="technology(n)" />
+    <node id="specific(a)" />
+    <node id="utilisation(n)" />
+    <node id="principle(n)" />
+    <node id="develop(v)" />
+    <node id="unclear(a)" />
+    <node id="adequate(a)" />
+    <node id="ity(n)" />
+    <node id="help(v)" />
+    <node id="available(a)" />
+    <node id="such(a)" />
+    <node id="elf(n)" />
+    <node id="-driverles(n)" />
+    <node id="chinese(a)" />
+    <node id="-remote(a)" />
+    <node id="-control(n)" />
+    <node id="-brake(n)" />
+    <node id="audi(n)" />
+    <node id="form(n)" />
+    <node id="sell(v)" />
+    <node id="autonomy(n)" />
+    <node id="produce(v)" />
+    <node id="decade(n)" />
+    <node id="market(n)" />
+    <node id="annum(n)" />
+    <node id="smart(a)" />
+    <node id="face(v)" />
+    <node id="nature(n)" />
+    <node id="field(n)" />
+    <node id="address(v)" />
+    <node id="circumstance(n)" />
+    <node id="degree(n)" />
+    <node id="importance(n)" />
+    <node id="pertain(v)" />
+    <node id="facilitate(v)" />
+    <node id="concern(v)" />
+    <node id="comprehensive(a)" />
+    <node id="many(a)" />
+    <node id="matter(n)" />
+    <node id="order(n)" />
+    <node id="good(a)" />
+    <node id="several(a)" />
+    <node id="approach(n)" />
+    <node id="auto(n)" />
+    <node id="different(a)" />
+    <node id="translate(v)" />
+    <node id="permissible(a)" />
+    <node id="risk(n)" />
+    <node id="testing(n)" />
+    <node id="criminali(v)" />
+    <node id="se(v)" />
+    <node id="answer(v)" />
+    <node id="person(n)" />
+    <node id="similar(a)" />
+    <node id="corporation(n)" />
+    <node id="safety(n)" />
+    <node id="other(n)" />
+    <node id="transportation(n)" />
+    <node id="ministry(n)" />
+    <node id="road(n)" />
+    <node id="implement(v)" />
+    <node id="procedure(n)" />
+    <node id="compliance(n)" />
+    <node id="appropriate(a)" />
+    <node id="measure(n)" />
+    <node id="necessary(a)" />
+    <node id="basis(n)" />
+    <node id="resolve(v)" />
+    <node id="transborder(n)" />
+    <node id="mutual(a)" />
+    <node id="assistance(n)" />
+    <node id="traffic(n)" />
+    <node id="wp1(n)" />
+    <node id="global(a)" />
+    <node id="-of(n)" />
+    <node id="work(n)" />
+    <node id="meeting(n)" />
+    <node id="forum(n)" />
+    <node id="-and-(n)" />
+    <node id="event(n)" />
+    <node id="cause(n)" />
+    <node id="party(n)" />
+    <node id="typical(a)" />
+    <node id="vehicular(a)" />
+    <node id="fault(n)" />
+    <node id="challenge(v)" />
+    <node id="woman(n)" />
+    <node id="first(a)" />
+    <node id="-drive(v)" />
+    <node id="operator(n)" />
+    <node id="same(a)" />
+    <node id="people(n)" />
+    <node id="answ(n)" />
+    <node id="contrary(n)" />
+    <node id="easy(a)" />
+    <node id="identify(v)" />
+    <node id="more(a)" />
+    <node id="datum(n)" />
+    <node id="operate(v)" />
+    <node id="company(n)" />
+    <node id="own(v)" />
+    <node id="individual(n)" />
+    <node id="picture(n)" />
+    <node id="public(a)" />
+    <node id="exist(v)" />
+    <node id="actor(n)" />
+    <node id="natural(a)" />
+    <node id="intention(n)" />
+    <node id="act(v)" />
+    <node id="behalf(n)" />
+    <node id="corporate(a)" />
+    <node id="substantive(a)" />
+    <node id="stage(n)" />
+    <node id="result(v)" />
+    <node id="generation(n)" />
+    <node id="robot(n)" />
+    <node id="capable(a)" />
+    <node id="limited(a)" />
+    <node id="external(a)" />
+    <node id="difficult(a)" />
+    <node id="able(a)" />
+    <node id="challenge(n)" />
+    <node id="-learne(v)" />
+    <node id="causation(n)" />
+    <node id="beneficial(a)" />
+    <node id="problem(n)" />
+    <node id="co(a)" />
+    <node id="ordinating(a)" />
+    <node id="relevant(a)" />
+    <node id="partner(n)" />
+    <node id="private(a)" />
+    <node id="sector(n)" />
+    <node id="avoid(v)" />
+    <node id="unnecessary(a)" />
+    <node id="academia(n)" />
+    <node id="engineer(n)" />
+    <node id="ethicist(n)" />
+    <node id="scholar(n)" />
+    <node id="information(n)" />
+    <node id="lawyer(n)" />
+    <node id="agency(n)" />
+    <node id="civil(a)" />
+    <node id="military(a)" />
+    <node id="government(n)" />
+    <node id="infrastructural(a)" />
+    <node id="developer(n)" />
+    <node id="researcher(n)" />
+    <node id="firm(n)" />
+    <node id="relation(n)" />
+    <node id="objective(n)" />
+    <node id="examine(v)" />
+    <node id="scope(n)" />
+    <node id="substance(n)" />
+    <node id="legislation(n)" />
+    <node id="aspect(n)" />
+    <node id="main(a)" />
+    <node id="offence(n)" />
+    <node id="context(n)" />
+    <node id="structure(v)" />
+    <node id="reference(n)" />
+    <node id="mean(v)" />
+    <node id="non(a)" />
+    <node id="-military(a)" />
+    <node id="usage(n)" />
+    <node id="method(n)" />
+    <node id="working(n)" />
+    <node id="expert(n)" />
+    <node id="questionnaire(n)" />
+    <node id="compile(v)" />
+    <node id="analyse(v)" />
+    <node id="panel(n)" />
+    <node id="above(a)" />
+    <node id="conference(n)" />
+    <node id="organise(v)" />
+    <node id="lacunae(v)" />
+    <node id="solution(n)" />
+    <node id="whet(v)" />
+    <node id="input(n)" />
+    <node id="essential(a)" />
+    <node id="early(a)" />
+    <node id="direction(n)" />
+    <node id="content(n)" />
+    <node id="base(v)" />
+    <node id="conclusion(n)" />
+    <node id="ad(n)" />
+    <node id="draft(v)" />
+    <node id="-operation(n)" />
+    <node id="launch(v)" />
+    <node id="awareness(n)" />
+    <node id="existence(n)" />
+    <node id="lication(n)" />
+    <node id="provis(a)" />
+    <node id="ion(n)" />
+    <node id="state(n)" />
+    <node id="update(v)" />
+    <node id="line(n)" />
+    <node id="provision(n)" />
+    <edge source="committee(n)" target="member(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="problems(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="concept(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="paper(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="project(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="member(n)" target="case(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="member(n)" target="area(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="euro(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="year(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="table(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="need(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="automate(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="member(n)" target="vehicle(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="member(n)" target="question(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="activity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="standard(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="member(n)" target="ensure(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="member(n)" target="co(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="member(n)" target="facilitate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="development(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="operation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="criminal(a)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="member(n)" target="matter(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="several(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="approach(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="law(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="member(n)" target="actor(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="member(n)" target="international(a)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="member(n)" target="legal(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="member(n)" target="national(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="instrument(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="conference(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="member(n)" target="private(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="member(n)" target="sector(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="member(n)" target="working(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="member(n)" target="method(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="member(n)" target="non(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="member(n)" target="academia(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="member(n)" target="help(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="member(n)" target="common(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="member(n)" target="-operation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="national(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="project(n)" target="criminal(a)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="project(n)" target="law(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="project(n)" target="international(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="project(n)" target="legal(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="project(n)" target="framework(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="applicable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="aim(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="project(n)" target="outcome(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="project(n)" target="regulation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="concern(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="substantive(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="project(n)" target="stage(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="project(n)" target="objective(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="main(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="project(n)" target="output(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="project(n)" target="structure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="context(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="mean(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="expert(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="input(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="essential(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="aspect(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="early(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="direction(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="content(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="project(n)" target="base(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="case(n)" target="vehicle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="case(n)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="case(n)" target="accident(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="area(n)" target="standard(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="area(n)" target="criminal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="analysis(n)" target="problem(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="analysis(n)" target="assessment(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="analysis(n)" target="activity(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="analysis(n)" target="national(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="analysis(n)" target="international(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="analysis(n)" target="legal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="analysis(n)" target="approach(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="analysis(n)" target="instrument(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="analysis(n)" target="relevant(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="analysis(n)" target="conference(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="problem(v)" target="assessment(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="assessment(n)" target="automate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="assessment(n)" target="vehicle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="rationale(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="self(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="drive(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="vehicle(n)">
+      <data key="d0">12</data>
+    </edge>
+    <edge source="mat(v)" target="penal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="liability(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="mat(v)" target="issue(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="mat(v)" target="question(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="different(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="testing(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="auto(n)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="mat(v)" target="se(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="domestic(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="law(n)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="mat(v)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="legal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="criminal(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="mat(v)" target="traffic(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="international(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="mat(v)" target="other(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="mat(v)" target="deployment(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="mat(v)" target="harm(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mat(v)" target="cause(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rationale(n)" target="self(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rationale(n)" target="drive(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rationale(n)" target="vehicle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rationale(n)" target="penal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rationale(n)" target="liability(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="drive(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="self(n)" target="vehicle(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="self(n)" target="penal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="liability(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="-learning(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="car(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="-drive(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="self(n)" target="able(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="challenge(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="present(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="next(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="generation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="-learne(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="robot(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="establish(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="causation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="self(n)" target="difficult(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="drive(v)" target="vehicle(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="drive(v)" target="penal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="drive(v)" target="liability(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="drive(v)" target="automate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="drive(v)" target="question(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="drive(v)" target="car(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="drive(v)" target="criminal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="drive(v)" target="available(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="penal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="liability(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="vehicle(n)" target="key(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="issue(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="co(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="national(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="vehicle(n)" target="criminal(a)">
+      <data key="d0">14</data>
+    </edge>
+    <edge source="vehicle(n)" target="law(n)">
+      <data key="d0">16</data>
+    </edge>
+    <edge source="vehicle(n)" target="international(a)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="vehicle(n)" target="legal(a)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="vehicle(n)" target="framework(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="vehicle(n)" target="applicable(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="automated(a)">
+      <data key="d0">14</data>
+    </edge>
+    <edge source="vehicle(n)" target="other(a)">
+      <data key="d0">16</data>
+    </edge>
+    <edge source="vehicle(n)" target="deployment(n)">
+      <data key="d0">15</data>
+    </edge>
+    <edge source="vehicle(n)" target="output(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="common(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="vehicle(n)" target="standard(n)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="vehicle(n)" target="relate(v)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="vehicle(n)" target="harm(n)">
+      <data key="d0">11</data>
+    </edge>
+    <edge source="vehicle(n)" target="cause(v)">
+      <data key="d0">12</data>
+    </edge>
+    <edge source="vehicle(n)" target="instrument(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="vehicle(n)" target="establish(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="vehicle(n)" target="occasion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="adoption(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="new(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="responsibility(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="need(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="automate(v)">
+      <data key="d0">13</data>
+    </edge>
+    <edge source="vehicle(n)" target="question(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="trend(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="development(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="vehicle(n)" target="suggest(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="machine(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="autonomous(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="become(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="domestic(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="jurisdiction(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="activity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="interest(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="foresee(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="adapt(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="ensure(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="affect(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="authority(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="crash(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="car(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="vehicle(n)" target="time(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="current(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="next(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="utilisation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="principle(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="develop(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="ity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="situation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="form(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="autonomy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="produce(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="sell(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="vehicle(n)" target="decade(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="market(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="annum(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="pertain(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="regulatory(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="vehicle(n)" target="address(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="different(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="approach(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="testing(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="auto(n)">
+      <data key="d0">9</data>
+    </edge>
+    <edge source="vehicle(n)" target="technology(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="vehicle(n)" target="person(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="safety(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="rule(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="road(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="traffic(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="operate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="company(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="own(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="individual(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="picture(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="public(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="particular(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="vehicle(n)" target="use(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="vehicle(n)" target="offence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="vehicle(n)" target="exist(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="penal(a)" target="liability(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="issue(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="liability(n)" target="common(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="rule(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="liability(n)" target="criminal(a)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="liability(n)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="situation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="accident(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="cause(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="serious(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="damage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="harm(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="liability(n)" target="autonomous(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="traffic(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="principle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="natural(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liability(n)" target="person(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="liability(n)" target="legal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="issue(n)" target="key(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="issue(n)" target="co(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="issue(n)" target="operation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="issue(n)" target="specific(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="issue(n)" target="criminal(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="issue(n)" target="common(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="issue(n)" target="legal(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="issue(n)" target="matter(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="issue(n)" target="auto(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="co(n)" target="operation(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="co(n)" target="standard(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="co(n)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="co(n)" target="criminal(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="co(n)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="co(n)" target="appropriate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="co(n)" target="safe(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="co(n)" target="beneficial(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="co(n)" target="use(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="co(n)" target="global(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="co(n)" target="problem(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="co(n)" target="international(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="co(n)" target="common(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="operation(n)" target="safe(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="operation(n)" target="beneficial(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="operation(n)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="operation(n)" target="global(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="criminal(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="national(a)" target="law(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="national(a)" target="international(a)">
+      <data key="d0">12</data>
+    </edge>
+    <edge source="national(a)" target="legal(a)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="national(a)" target="framework(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="national(a)" target="automated(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="national(a)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="exist(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="relevant(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="national(a)" target="legislation(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="national(a)" target="regulatory(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="establish(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="national(a)" target="particular(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="automate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="output(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="national(a)" target="approach(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="instrument(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="national(a)" target="activity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="conference(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="national(a)" target="conclusion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="ad(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="national(a)" target="draft(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="law(n)">
+      <data key="d0">27</data>
+    </edge>
+    <edge source="criminal(a)" target="international(a)">
+      <data key="d0">12</data>
+    </edge>
+    <edge source="criminal(a)" target="legal(a)">
+      <data key="d0">14</data>
+    </edge>
+    <edge source="criminal(a)" target="framework(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="criminal(a)" target="applicable(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="criminal(a)" target="automated(a)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="criminal(a)" target="other(a)">
+      <data key="d0">9</data>
+    </edge>
+    <edge source="criminal(a)" target="deployment(n)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="criminal(a)" target="output(n)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="criminal(a)" target="common(a)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="criminal(a)" target="standard(n)">
+      <data key="d0">9</data>
+    </edge>
+    <edge source="criminal(a)" target="relate(v)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="criminal(a)" target="harm(n)">
+      <data key="d0">12</data>
+    </edge>
+    <edge source="criminal(a)" target="cause(v)">
+      <data key="d0">9</data>
+    </edge>
+    <edge source="criminal(a)" target="group(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="instrument(n)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="criminal(a)" target="establish(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="criminal(a)" target="question(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="intelligent(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="clear(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="rule(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="criminal(a)" target="justice(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="behaviour(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="being(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="place(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="criminal(a)" target="responsibility(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="outcome(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="regulation(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="situation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="particular(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="accident(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="serious(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="damage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="specific(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="development(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="utilisation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="automate(v)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="criminal(a)" target="human(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="help(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="criminal(a)" target="ensure(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="field(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="address(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="circumstance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="degree(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="importance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="concern(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="matter(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="person(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="facilitate(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="mutual(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="assistance(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="exist(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="criminal(a)" target="principle(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="natural(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="auto(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="regulatory(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="technology(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="autonomous(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="examine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="scope(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="criminal(a)" target="substance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="use(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="aspect(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="offence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="lacunae(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="criminal(a)" target="solution(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="whet(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="criminal(a)" target="expert(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="international(a)">
+      <data key="d0">10</data>
+    </edge>
+    <edge source="law(n)" target="legal(a)">
+      <data key="d0">11</data>
+    </edge>
+    <edge source="law(n)" target="framework(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="law(n)" target="applicable(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="law(n)" target="automated(a)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="law(n)" target="other(a)">
+      <data key="d0">10</data>
+    </edge>
+    <edge source="law(n)" target="deployment(n)">
+      <data key="d0">9</data>
+    </edge>
+    <edge source="law(n)" target="output(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="law(n)" target="common(a)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="law(n)" target="standard(n)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="law(n)" target="relate(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="law(n)" target="harm(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="law(n)" target="cause(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="law(n)" target="group(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="instrument(n)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="law(n)" target="establish(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="car(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="law(n)" target="question(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="law(n)" target="behaviour(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="place(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="law(n)" target="responsibility(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="concern(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="help(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="different(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="technology(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="law(n)" target="auto(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="law(n)" target="answer(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="person(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="law(n)" target="human(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="use(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="law(n)" target="principle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="appropriate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="exist(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="law(n)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="academia(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="engineer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="ethicist(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="scholar(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="information(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="lawyer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="scope(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="law(n)" target="substance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="aspect(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="automate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="lacunae(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="law(n)" target="solution(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="law(n)" target="whet(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="law(n)" target="expert(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="legal(a)">
+      <data key="d0">13</data>
+    </edge>
+    <edge source="international(a)" target="framework(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="international(a)" target="automated(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="international(a)" target="other(a)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="international(a)" target="deployment(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="international(a)" target="output(n)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="international(a)" target="occasion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="adoption(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="new(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="international(a)" target="instrument(n)">
+      <data key="d0">13</data>
+    </edge>
+    <edge source="international(a)" target="harm(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="international(a)" target="cause(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="international(a)" target="standard(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="international(a)" target="develop(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="international(a)" target="regulation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="ensure(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="international(a)" target="exist(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="scope(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="international(a)" target="substance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="relevant(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="international(a)" target="legislation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="use(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="international(a)" target="auto(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="common(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="international(a)" target="aspect(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="establish(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="international(a)" target="offence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="relate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="context(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="particular(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="automate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="approach(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="international(a)" target="activity(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="international(a)" target="above(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="conference(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="international(a)" target="organise(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="forum(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="private(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="sector(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="actor(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="conclusion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="ad(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="draft(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="group(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="expert(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="help(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="basis(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="international(a)" target="regulatory(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="framework(n)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="legal(a)" target="applicable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="automated(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="other(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="legal(a)" target="deployment(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="legal(a)" target="output(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="legal(a)" target="common(a)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="legal(a)" target="autonomous(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="advanced(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="regulatory(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="present(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="question(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="system(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="responsibility(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="legal(a)" target="automate(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="help(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="standard(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="legal(a)" target="comprehensive(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="person(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="legal(a)" target="human(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="technology(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="regulation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="use(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="appropriate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="measure(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="necessary(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="resolve(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="transborder(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="basis(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="legal(a)" target="facilitate(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="legal(a)" target="mutual(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="legal(a)" target="assistance(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="matter(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="natural(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="harm(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="ensure(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="principle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="cause(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="establish(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="legal(a)" target="instrument(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="legal(a)" target="relevant(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="approach(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legal(a)" target="activity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="framework(n)" target="applicable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="framework(n)" target="automated(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="framework(n)" target="other(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="framework(n)" target="deployment(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="framework(n)" target="output(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="framework(n)" target="common(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="framework(n)" target="regulatory(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="framework(n)" target="responsibility(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="framework(n)" target="automate(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="framework(n)" target="particular(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="applicable(a)" target="other(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="applicable(a)" target="deployment(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="applicable(a)" target="development(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="applicable(a)" target="utilisation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="other(a)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="automated(a)" target="deployment(n)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="automated(a)" target="output(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="automated(a)" target="common(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="automated(a)" target="standard(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="automated(a)" target="relate(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="automated(a)" target="harm(n)">
+      <data key="d0">9</data>
+    </edge>
+    <edge source="automated(a)" target="cause(v)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="automated(a)" target="instrument(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="automated(a)" target="establish(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="5.1.4(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="occasion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="adoption(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="new(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="responsibility(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="machine(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="autonomous(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="adequate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="ity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="regulatory(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="principle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automated(a)" target="particular(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="other(a)" target="deployment(n)">
+      <data key="d0">15</data>
+    </edge>
+    <edge source="other(a)" target="output(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="common(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="standard(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="other(a)" target="relate(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="other(a)" target="harm(n)">
+      <data key="d0">11</data>
+    </edge>
+    <edge source="other(a)" target="cause(v)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="other(a)" target="instrument(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="other(a)" target="establish(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="adoption(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="new(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="ensure(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="automate(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="other(a)" target="activity(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="development(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="principle(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="adequate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="ity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="rule(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="co(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="ordinating(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="relevant(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="partner(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="private(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="sector(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="work(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="avoid(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="unnecessary(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(a)" target="auto(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="other(a)" target="appropriate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="deployment(n)" target="output(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="deployment(n)" target="common(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="deployment(n)" target="standard(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="deployment(n)" target="relate(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="deployment(n)" target="harm(n)">
+      <data key="d0">10</data>
+    </edge>
+    <edge source="deployment(n)" target="cause(v)">
+      <data key="d0">9</data>
+    </edge>
+    <edge source="deployment(n)" target="instrument(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="deployment(n)" target="establish(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="deployment(n)" target="new(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="deployment(n)" target="development(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="deployment(n)" target="automate(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="deployment(n)" target="principle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="deployment(n)" target="ity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="deployment(n)" target="pertain(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="deployment(n)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="deployment(n)" target="auto(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="output(n)" target="common(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="output(n)" target="standard(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="output(n)" target="relate(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="output(n)" target="harm(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="output(n)" target="cause(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="output(n)" target="group(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="output(n)" target="instrument(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="output(n)" target="establish(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="output(n)" target="main(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="output(n)" target="outcome(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="output(n)" target="offence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="output(n)" target="structure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="common(a)" target="standard(n)">
+      <data key="d0">8</data>
+    </edge>
+    <edge source="common(a)" target="relate(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="common(a)" target="harm(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="common(a)" target="cause(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="common(a)" target="group(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="common(a)" target="instrument(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="common(a)" target="establish(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="common(a)" target="rule(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="common(a)" target="responsibility(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="common(a)" target="help(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="common(a)" target="regulatory(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="common(a)" target="basis(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="common(a)" target="facilitate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="common(a)" target="autonomous(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="common(a)" target="ensure(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="common(a)" target="activity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="relate(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="standard(n)" target="harm(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="standard(n)" target="cause(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="standard(n)" target="group(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="instrument(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="standard(n)" target="establish(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="standard(n)" target="automate(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="standard(n)" target="driving(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="jurisdiction(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="ensure(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="standard(n)" target="safe(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="responsibility(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="help(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="regulatory(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="standard(n)" target="many(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="safety(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="compliance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="standard(n)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="relate(v)" target="harm(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="relate(v)" target="cause(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="relate(v)" target="group(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="relate(v)" target="instrument(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="relate(v)" target="establish(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="relate(v)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="relate(v)" target="offence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="relate(v)" target="particular(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="cause(v)">
+      <data key="d0">11</data>
+    </edge>
+    <edge source="harm(n)" target="group(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="instrument(n)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="harm(n)" target="establish(v)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="harm(n)" target="5.1.4(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="occasion(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="harm(n)" target="adoption(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="harm(n)" target="new(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="responsibility(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="situation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="nature(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="principle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="natural(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="person(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="autonomous(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="particular(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="harm(n)" target="offence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harm(n)" target="auto(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="instrument(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="cause(v)" target="establish(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="cause(v)" target="5.1.4(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="occasion(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="cause(v)" target="adoption(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="cause(v)" target="new(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="cause(v)" target="automate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="accident(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="situation(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="cause(v)" target="particular(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="cause(v)" target="damage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="natural(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="person(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="autonomous(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="offence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="cause(v)" target="auto(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="group(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="instrument(n)" target="establish(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="instrument(n)" target="occasion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="adoption(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="new(a)">
+      <data key="d0">7</data>
+    </edge>
+    <edge source="instrument(n)" target="scope(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="aspect(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="offence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="particular(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="relevant(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="approach(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="expert(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="activity(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="instrument(n)" target="launch(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="raise(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="instrument(n)" target="awareness(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="instrument(n)" target="existence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="lication(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="information(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="provis(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="ion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instrument(n)" target="legislation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="establish(v)" target="group(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="establish(v)" target="clear(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="establish(v)" target="conclusion(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="establish(v)" target="expert(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="group(n)" target="expert(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="occasion(n)" target="adoption(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="occasion(n)" target="new(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="adoption(n)" target="new(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="raise(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="awareness(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="update(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="exist(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="legislation(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="new(a)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="line(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="new(a)" target="provision(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="responsibility(n)" target="gap(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="need(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="incident(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="states2(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="question(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="raise(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="responsible(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="jurisdiction(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="activity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="affect(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="time(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="automate(v)" target="current(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="development(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="automate(v)" target="principle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="regulatory(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="woman(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="first(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="particular(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="automate(v)" target="exist(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="need(v)" target="jurisdiction(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="incident(n)" target="question(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="incident(n)" target="raise(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="incident(n)" target="responsible(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="raise(v)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="question(n)" target="responsible(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="question(n)" target="car(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="simple(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="liable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="harmful(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="consequence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="machine(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="autonomous(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="decision(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="-making(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="different(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="auto(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="same(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="many(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="question(n)" target="time(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="question(n)" target="party(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="question(n)" target="clear(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="raise(v)" target="responsible(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="raise(v)" target="party(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="raise(v)" target="awareness(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="responsible(a)" target="party(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="car(n)" target="crash(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="car(n)" target="available(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="car(n)" target="time(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="car(n)" target="operator(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="trend(n)" target="suggest(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="suggest(v)" target="become(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="development(n)" target="utilisation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="development(n)" target="principle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="development(n)" target="private(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="development(n)" target="actor(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="autonomous(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="machine(n)" target="simple(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="machine(n)" target="liable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="harmful(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="consequence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="decision(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="-making(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="process(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="machine(n)" target="answer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="functionality(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="simple(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="autonomous(a)" target="liable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="harmful(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="consequence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="decision(n)">
+      <data key="d0">6</data>
+    </edge>
+    <edge source="autonomous(a)" target="-making(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="autonomous(a)" target="process(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="autonomous(a)" target="answer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="smart(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="autonomous(a)" target="technology(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="autonomous(a)" target="current(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="generation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="robot(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="capable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="limited(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="degree(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="external(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="effect(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="damage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="system(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="civil(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="relation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="particular(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="autonomous(a)" target="mean(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulatory(a)" target="system(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulatory(a)" target="process(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulatory(a)" target="authority(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="regulatory(a)" target="safety(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulatory(a)" target="other(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulatory(a)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulatory(a)" target="public(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulatory(a)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="technical(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="special(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="permit(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="driving(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="domestic(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="position(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="permission(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="activity(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="illegal.5(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="jurisdiction(n)" target="cross(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="activity(n)" target="relevant(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="activity(n)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="domestic(a)" target="auto(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="interest(n)" target="ensure(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="ensure(v)" target="accident(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="ensure(v)" target="adequate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="ensure(v)" target="rule(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="ensure(v)" target="help(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="ensure(v)" target="basis(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="accident(n)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="accident(n)" target="situation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="accident(n)" target="available(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="accident(n)" target="cause(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="accident(n)" target="party(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="recognise(v)" target="system(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="many(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="agency(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="own(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="civil(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="military(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="government(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="system(n)" target="infrastructural(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="being(n)" target="human(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="human(a)" target="person(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="instance(n)" target="involve(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="instance(n)" target="authority(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="authority(n)" target="such(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="authority(n)" target="transportation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="authority(n)" target="ministry(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="authority(n)" target="road(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="authority(n)" target="safety(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="authority(n)" target="other(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="authority(n)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="authority(n)" target="determine(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="authority(n)" target="public(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="crash(n)" target="time(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="crash(n)" target="operator(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="safe(a)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="time(n)" target="operator(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="time(n)" target="party(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="current(a)" target="order(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="clear(a)" target="many(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="clear(a)" target="people(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="clear(a)" target="answ(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="clear(a)" target="contrary(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="clear(a)" target="other(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="clear(a)" target="easy(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="rule(n)" target="principle(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="justice(n)" target="person(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="simple(a)" target="liable(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="simple(a)" target="harmful(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="simple(a)" target="consequence(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="simple(a)" target="result(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="simple(a)" target="decision(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="simple(a)" target="-making(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="simple(a)" target="process(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="simple(a)" target="answer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liable(a)" target="harmful(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liable(a)" target="consequence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liable(a)" target="decision(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liable(a)" target="-making(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="liable(a)" target="process(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harmful(a)" target="consequence(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="harmful(a)" target="decision(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harmful(a)" target="-making(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="harmful(a)" target="process(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="consequence(n)" target="decision(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="consequence(n)" target="-making(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="consequence(n)" target="process(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="consequence(n)" target="answer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="result(n)" target="expert(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="decision(n)" target="-making(n)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="decision(n)" target="process(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="decision(n)" target="answer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="decision(n)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="-making(n)" target="process(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="-making(n)" target="answer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="-making(n)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="process(n)" target="answer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="place(n)" target="situation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="aim(n)" target="regulation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulation(n)" target="situation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulation(n)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="regulation(n)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="determine(v)" target="situation(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="determine(v)" target="safety(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="determine(v)" target="party(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="determine(v)" target="fault(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="determine(v)" target="result(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="determine(v)" target="use(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="situation(n)" target="consistent(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="situation(n)" target="particular(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="situation(n)" target="serious(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="situation(n)" target="damage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="situation(n)" target="unclear(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="situation(n)" target="face(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="particular(a)" target="damage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="particular(a)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="particular(a)" target="offence(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="damage(n)" target="effect(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="damage(n)" target="technology(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="use(n)" target="appropriate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="technology(n)" target="auto(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="technology(n)" target="develop(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="principle(n)" target="natural(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="principle(n)" target="person(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="develop(v)" target="ministry(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="develop(v)" target="safety(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="develop(v)" target="appropriate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="develop(v)" target="legislation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="ity(n)" target="available(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="such(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="elf(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="-driverles(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="chinese(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="-remote(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="-control(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="-brake(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="audi(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="available(a)" target="party(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="form(n)" target="sell(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sell(v)" target="autonomy(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sell(v)" target="produce(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sell(v)" target="decade(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sell(v)" target="market(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sell(v)" target="annum(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="facilitate(v)" target="mutual(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="facilitate(v)" target="assistance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="facilitate(v)" target="matter(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="concern(v)" target="context(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="concern(v)" target="mean(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="comprehensive(a)" target="relevant(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="many(a)" target="party(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="matter(n)" target="order(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="matter(n)" target="good(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="matter(n)" target="mutual(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="matter(n)" target="assistance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="approach(n)" target="relevant(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="auto(n)" target="different(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="auto(n)" target="testing(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="auto(n)" target="criminali(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="auto(n)" target="se(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="different(a)" target="translate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="different(a)" target="permissible(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="different(a)" target="risk(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="person(n)" target="similar(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="person(n)" target="corporation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="person(n)" target="intention(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="person(n)" target="actor(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="person(n)" target="natural(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="person(n)" target="act(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="person(n)" target="behalf(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="person(n)" target="corporate(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="safety(n)" target="transportation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="safety(n)" target="ministry(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="safety(n)" target="road(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="safety(n)" target="other(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="safety(n)" target="implement(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="safety(n)" target="procedure(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="safety(n)" target="global(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="other(n)" target="party(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="road(n)" target="wp1(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="road(n)" target="global(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="road(n)" target="forum(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="road(n)" target="traffic(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="road(n)" target="-of(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="road(n)" target="work(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="road(n)" target="meeting(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="road(n)" target="-and-(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="road(n)" target="event(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mutual(a)" target="assistance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="traffic(n)" target="global(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="global(a)" target="-of(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="global(a)" target="work(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="global(a)" target="meeting(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="typical(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="vehicular(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="fault(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="challenge(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="same(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="answ(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="contrary(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="easy(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="identify(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="more(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="party(n)" target="datum(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="company(n)" target="private(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="exist(v)" target="scope(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="exist(v)" target="legislation(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="actor(n)" target="private(a)">
+      <data key="d0">5</data>
+    </edge>
+    <edge source="actor(n)" target="conference(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="actor(n)" target="sector(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="actor(n)" target="method(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="actor(n)" target="non(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="actor(n)" target="academia(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="substantive(a)" target="stage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="generation(n)" target="robot(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="robot(n)" target="difficult(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="relevant(a)" target="legislation(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="relevant(a)" target="conference(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="private(a)" target="sector(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="private(a)" target="developer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="private(a)" target="researcher(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="private(a)" target="firm(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="private(a)" target="conference(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="private(a)" target="working(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="private(a)" target="method(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="private(a)" target="non(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="private(a)" target="academia(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sector(n)" target="conference(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="sector(n)" target="working(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sector(n)" target="method(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sector(n)" target="non(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="sector(n)" target="academia(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="academia(n)" target="conference(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="academia(n)" target="non(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="civil(a)" target="context(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="civil(a)" target="mean(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="examine(v)" target="scope(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="examine(v)" target="substance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="scope(n)" target="substance(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legislation(n)" target="state(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legislation(n)" target="update(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legislation(n)" target="line(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="legislation(n)" target="provision(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="context(n)" target="reference(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="context(n)" target="mean(v)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="context(n)" target="non(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="context(n)" target="-military(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="context(n)" target="usage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="reference(n)" target="mean(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mean(v)" target="non(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mean(v)" target="-military(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mean(v)" target="usage(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="non(a)" target="working(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="non(a)" target="method(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="non(a)" target="conference(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="method(n)" target="working(n)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="method(n)" target="conference(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="working(n)" target="conference(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="expert(n)" target="questionnaire(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="expert(n)" target="compile(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="expert(n)" target="analyse(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="expert(n)" target="panel(n)">
+      <data key="d0">2</data>
+    </edge>
+  </graph>
+</graphml>

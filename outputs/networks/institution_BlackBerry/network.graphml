@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="communication(n)" />
+    <node id="require(v)" />
+    <node id="secure(a)" />
+    <node id="system(n)" />
+    <node id="verify(v)" />
+    <node id="identity(n)" />
+    <node id="trust(n)" />
+    <node id="global(a)" />
+    <node id="reveal(v)" />
+    <node id="sovereign(a)" />
+    <node id="essential(a)" />
+    <node id="explain(v)" />
+    <node id="risk(n)" />
+    <node id="real(a)" />
+    <node id="mitigate(v)" />
+    <node id="mobile(a)" />
+    <node id="threat(n)" />
+    <node id="underestimated(a)" />
+    <node id="insufficient(a)" />
+    <node id="infrastructure(n)" />
+    <node id="resilient(a)" />
+    <node id="security(n)" />
+    <node id="negotiable(a)" />
+    <node id="depend(v)" />
+    <node id="encrypted(a)" />
+    <node id="consumer(n)" />
+    <edge source="communication(n)" target="require(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="communication(n)" target="secure(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="communication(n)" target="system(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="communication(n)" target="verify(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="communication(n)" target="sovereign(a)">
+      <data key="d0">4</data>
+    </edge>
+    <edge source="communication(n)" target="essential(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="communication(n)" target="identity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="communication(n)" target="trust(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="communication(n)" target="infrastructure(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="communication(n)" target="resilient(a)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="communication(n)" target="security(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="communication(n)" target="negotiable(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="communication(n)" target="depend(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="communication(n)" target="encrypted(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="communication(n)" target="consumer(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="secure(a)" target="verify(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="secure(a)" target="identity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="verify(v)" target="identity(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="verify(v)" target="trust(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="identity(n)" target="trust(n)">
+      <data key="d0">3</data>
+    </edge>
+    <edge source="global(a)" target="reveal(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="explain(v)" target="risk(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="risk(n)" target="real(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="risk(n)" target="mitigate(v)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="risk(n)" target="mobile(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="risk(n)" target="threat(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="risk(n)" target="underestimated(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="risk(n)" target="insufficient(a)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="mobile(a)" target="threat(n)">
+      <data key="d0">2</data>
+    </edge>
+    <edge source="infrastructure(n)" target="resilient(a)">
+      <data key="d0">2</data>
+    </edge>
+  </graph>
+</graphml>
