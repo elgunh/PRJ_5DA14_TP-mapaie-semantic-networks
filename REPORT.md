@@ -1,14 +1,6 @@
-# Concept-Centered Semantic Network Analysis Report
+# Concept-Centered Semantic Network Analysis — Report
 
 **Author**: Elgun Hasanov  
-**INE**: 213046868FC  
-**Institution**: Institut Polytechnique de Paris, M1 Data & AI  
-**Course**: PRJ_5DA14_TP Research Project  
-**Supervisor**: Tiphaine Viard  
-
----
-
-**Project**: PRJ_5DA14_TP - Semantic Networks in AI Ethics  
 **Method**: Medeuov et al. (2020) *"Concept-centered comparison of semantic networks"*  
 **Dataset**: MapAIE AI Ethics Corpus  
 
@@ -105,17 +97,17 @@ LinkOverlap(c) = |E_EU_alt ∩ E_PRIV_alt| / min(|E_EU_alt|, |E_PRIV_alt|)
 
 Three concepts were automatically selected to illustrate different regions of the overlap space:
 
-### 5.1 `involve(v)` - High-High Region
+### 5.1 `involve(v)` — High-High Region
 - **Vertex Overlap**: 0.981
 - **Link Overlap**: 0.950
 - **Interpretation**: Process-related terminology highly shared across both groups; indicates convergence on how stakeholder involvement is discussed
 
-### 5.2 `board(n)` - Governance Concept
+### 5.2 `board(n)` — Governance Concept
 - **Vertex Overlap**: High
 - **Link Overlap**: High
 - **Interpretation**: Governance and organizational terminology shows strong alignment; both groups discuss boards in similar contexts (oversight, ethics boards, advisory boards)
 
-### 5.3 `useful(a)` - Qualitative Assessment
+### 5.3 `useful(a)` — Qualitative Assessment
 - **Vertex Overlap**: Moderate-High
 - **Link Overlap**: Moderate
 - **Interpretation**: Evaluative language shows some divergence in how "usefulness" is contextualized across AI ethics documents
@@ -124,7 +116,7 @@ Three concepts were automatically selected to illustrate different regions of th
 
 ## 6. Limitations
 
-1. **Data Imbalance**: 20 private company documents vs 85 EU documents (improved from initial 2)
+1. **Data Imbalance**: 20 private company documents vs 85 EU documents
 2. **Download Failures**: Some documents failed to download (HTTP errors, PDF parsing issues)
 3. **Threshold Sensitivity**: Results depend on threshold τ=2; different thresholds may reveal different patterns
 4. **Window Size**: Fixed at 8 concepts; larger windows might capture broader semantic relationships
@@ -167,22 +159,21 @@ These findings suggest that while both groups share a common vocabulary for AI e
 All outputs are available in the `outputs/` directory:
 
 ### Figures
-- `figures/figure3_overlap_scatter.png` - Main comparison plot (373 concepts)
-- `figures/concept_involve_v_unionlayout.png` - Involve concept visualization
-- `figures/concept_board_n_unionlayout.png` - Board concept visualization  
-- `figures/concept_useful_a_unionlayout.png` - Useful concept visualization
+- `figures/figure3_overlap_scatter.png` — Main comparison plot (373 concepts)
+- `figures/concept_involve_v_unionlayout.png` — Involve concept visualization
+- `figures/concept_board_n_unionlayout.png` — Board concept visualization  
+- `figures/concept_useful_a_unionlayout.png` — Useful concept visualization
 
 ### Networks
-- `networks/EU_group/` - Aggregated EU network (GraphML + CSV)
-- `networks/PRIVATE_group/` - Aggregated PRIVATE network (GraphML + CSV)
-- `networks/institution_*/` - 44 individual institution networks
+- `networks/EU_group/` — Aggregated EU network (GraphML + CSV)
+- `networks/PRIVATE_group/` — Aggregated PRIVATE network (GraphML + CSV)
+- `networks/institution_*/` — 44 individual institution networks
 
 ### Concept-Centered Analysis
-- `concept_centered/` - **375 concept directories**, each containing:
-  - `analysis.json` - Detailed overlap statistics
-  - `EU_nodes.csv`, `EU_edges.csv` - EU ego network
-  - `PRIVATE_nodes.csv`, `PRIVATE_edges.csv` - PRIVATE ego network
+- `concept_centered/` — **375 concept directories**, each containing:
+  - `analysis.json` — Detailed overlap statistics
+  - `EU_nodes.csv`, `EU_edges.csv` — EU ego network
+  - `PRIVATE_nodes.csv`, `PRIVATE_edges.csv` — PRIVATE ego network
 
 ### Summary Data
-- `overlaps.csv` - All 373 concept overlap metrics
-
+- `overlaps.csv` — All 373 concept overlap metrics

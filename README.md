@@ -1,25 +1,17 @@
 # Concept-Centered Semantic Network Analysis
 
-**Author**: Elgun Hasanov  
-**INE**: 213046868FC  
-**Institution**: Institut Polytechnique de Paris, M1 Data & AI  
-**Course**: PRJ_5DA14_TP Research Project  
-**Supervisor**: Tiphaine Viard  
-
----
-
 Implementation of **Medeuov et al. (2020)** *"Concept-centered comparison of semantic networks"* applied to the **MapAIE** AI ethics corpus.
 
 This project compares semantic networks between **EU institutions** and **private companies** to analyze how ethical concepts are used differently across these actor groups.
 
-## Project Overview
+## Overview
 
 ### Research Question
 How do EU institutions and private companies differ in their use of AI ethics concepts? Which concepts are shared vs. divergent in their semantic structures?
 
 ### Method
-Following the paper methodology:
-1. **Text → Concepts**: Extract lemma+POS concepts (e.g., `fairness(n)`, `regulate(v)`)
+Following the methodology from the paper:
+1. **Text to Concepts**: Extract lemma+POS concepts (e.g., `fairness(n)`, `regulate(v)`)
 2. **Co-occurrence Networks**: Build semantic networks using sliding window co-occurrence
 3. **Concept-Centered Analysis**: Extract ego networks and compute overlap metrics
 4. **Comparison**: Visualize vertex overlap vs. link overlap to identify shared/divergent concepts
@@ -34,10 +26,10 @@ Following the paper methodology:
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/elgunh/PRJ_5DA14_TP-mapaie-semantic-networks.git
 cd PRJ_5DA14_TP-mapaie-semantic-networks
 
-# Create virtual environment (optional but recommended)
+# Create virtual environment (recommended)
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
@@ -139,11 +131,11 @@ LinkOverlap(c) = |E_EU_alt ∩ E_PRIV_alt| / min(|E_EU_alt|, |E_PRIV_alt|)
 ## Project Structure
 
 ```
-PRJ_5DA14_TP-mapaie-semantic-networks/
-├── src/                           # Main implementation
+.
+├── src/                           # Core implementation
 │   ├── config.py                  # Configuration constants
 │   ├── data_loader.py             # Data loading utilities
-│   ├── nlp_processor.py           # NLP/concept extraction
+│   ├── nlp_processor.py           # NLP / concept extraction
 │   ├── semantic_network.py        # Network construction
 │   ├── concept_centered.py        # Overlap computation
 │   ├── visualization.py           # Figure generation
@@ -157,9 +149,8 @@ PRJ_5DA14_TP-mapaie-semantic-networks/
 │   └── texts/                     # Extracted document texts
 ├── outputs/                       # Generated outputs
 ├── resources/                     # Reference papers
-├── requirements.txt               # Python dependencies
-├── README.md                      # This file
-└── REPORT.md                      # Analysis report
+├── requirements.txt
+└── README.md
 ```
 
 ## Dependencies
@@ -178,19 +169,13 @@ PRJ_5DA14_TP-mapaie-semantic-networks/
 
 ## References
 
-- Medeuov, D., Roth, C., Puzyreva, K., & Basov, N. (2020). *Concept-centered comparison of semantic networks*. 
+- Medeuov, D., Roth, C., Puzyreva, K., & Basov, N. (2020). *Concept-centered comparison of semantic networks*.
 - MapAIE Dataset: AI Ethics policy documents corpus
 
 ## Author
 
-**Elgun Hasanov**  
-INE: 213046868FC  
-Institut Polytechnique de Paris  
-M1 Data & AI  
-PRJ_5DA14_TP Research Project  
-Supervisor: Tiphaine Viard
+**Elgun Hasanov** — [GitHub](https://github.com/elgunh)
 
 ## License
 
-Academic use only. See MapAIE dataset terms for data usage restrictions.
-
+MIT License. See MapAIE dataset terms for data usage restrictions.

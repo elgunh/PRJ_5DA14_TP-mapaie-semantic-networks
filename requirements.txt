@@ -1,5 +1,4 @@
 # Concept-Centered Semantic Network Analysis
-# Dependencies for PRJ_5DA14_TP
 
 # NLP Processing
 spacy>=3.0.0

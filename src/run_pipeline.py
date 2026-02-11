@@ -1,12 +1,6 @@
 """
 Main pipeline for concept-centered semantic network analysis.
 
-Author: Elgun Hasanov
-INE: 213046868FC
-Institution: Institut Polytechnique de Paris, M1 Data & AI
-Course: PRJ_5DA14_TP Research Project
-Supervisor: Tiphaine Viard
-
 Orchestrates the full analysis:
 1. Load MapAIE dataset (metadata + texts)
 2. Extract concepts using NLP
